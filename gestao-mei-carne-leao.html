@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestão MEI & Carnê-Leão CPF - Livro Caixa</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #64748b;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --primary-soft: #eff6ff;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+      --red: #b91c1c;
+      --red-soft: #fef2f2;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 48px;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .header-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .brand p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 24px auto;
+      padding: 0 20px;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+      background: var(--surface);
+      padding: 6px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      width: fit-content;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--surface);
+      padding: 14px 18px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    select, input {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: var(--surface);
+    }
+
+    select:focus, input:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 15px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover { background: var(--primary-hover); }
+
+    .btn-outline {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover { background: var(--surface-alt); }
+
+    .btn-danger {
+      background: var(--red-soft);
+      color: var(--red);
+      padding: 5px 10px;
+      font-size: 0.8rem;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-title {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .card-value {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .card-sub {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .progress-wrap {
+      width: 100%;
+      height: 8px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: var(--primary);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    .alert-box {
+      background: var(--amber-soft);
+      border: 1px solid #fde68a;
+      color: var(--amber);
+      padding: 12px 16px;
+      border-radius: var(--radius);
+      font-size: 0.86rem;
+      margin-bottom: 20px;
+    }
+
+    .table-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .table-header {
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .table-header h2 {
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .table-responsive {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+      min-width: 920px;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 600;
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    tr:hover td { background: #f8fafc; }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .badge-in { background: var(--green-soft); color: var(--green); }
+    .badge-out { background: var(--red-soft); color: var(--red); }
+    .badge-ded { background: var(--primary-soft); color: var(--primary); }
+    .badge-nonded { background: #f1f5f9; color: var(--muted); }
+
+    .text-green { color: var(--green); font-weight: 600; }
+    .text-red { color: var(--red); font-weight: 600; }
+    .text-right { text-align: right; }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--muted);
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal {
+      background: var(--surface);
+      border-radius: var(--radius);
+      width: 100%;
+      max-width: 560px;
+      max-height: 92vh;
+      overflow-y: auto;
+      padding: 22px;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+    }
+
+    .modal h3 {
+      font-size: 1.15rem;
+      margin-bottom: 16px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .form-full { grid-column: 1 / -1; }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .modal-footer {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .hidden { display: none !important; }
+
+    @media (max-width: 640px) {
+      .form-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <h1>Gestão MEI & Carnê-Leão (CPF)</h1>
+      <p>Livro Caixa em regime de caixa com separação de escopo CNPJ e CPF</p>
+    </div>
+    <div class="header-actions">
+      <button class="btn btn-outline" onclick="exportCSV()">Exportar CSV</button>
+      <button class="btn btn-outline" onclick="exportBackup()">Salvar Backup (.json)</button>
+      <label class="btn btn-outline" style="margin:0;">
+        Restaurar Backup
+        <input type="file" id="importFile" accept=".json" style="display:none" onchange="importBackup(event)" />
+      </label>
+      <button class="btn btn-primary" onclick="openModal()">+ Novo Lançamento</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <div class="tabs">
+    <button class="tab-btn active" id="tab-MEI" onclick="switchTab('MEI')">MEI (CNPJ)</button>
+    <button class="tab-btn" id="tab-CPF" onclick="switchTab('CPF')">CPF (Carnê-Leão & IRPF)</button>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-group">
+      <label for="filterYear">Ano:</label>
+      <select id="filterYear" onchange="render()"></select>
+
+      <label for="filterMonth">Mês de Apuração:</label>
+      <select id="filterMonth" onchange="render()">
+        <option value="ALL">Todos os meses (Ano)</option>
+        <option value="01">Janeiro</option>
+        <option value="02">Fevereiro</option>
+        <option value="03">Março</option>
+        <option value="04">Abril</option>
+        <option value="05">Maio</option>
+        <option value="06">Junho</option>
+        <option value="07">Julho</option>
+        <option value="08">Agosto</option>
+        <option value="09">Setembro</option>
+        <option value="10">Outubro</option>
+        <option value="11">Novembro</option>
+        <option value="12">Dezembro</option>
+      </select>
+
+      <label for="filterType">Tipo:</label>
+      <select id="filterType" onchange="render()">
+        <option value="ALL">Todos</option>
+        <option value="RECEITA">Receitas (Entradas)</option>
+        <option value="DESPESA">Despesas (Saídas)</option>
+      </select>
+    </div>
+
+    <div class="filter-group" id="meiActivityGroup">
+      <label for="meiActivity">Presunção Lucro MEI:</label>
+      <select id="meiActivity" onchange="render()">
+        <option value="0.32">Serviços em geral (32%)</option>
+        <option value="0.16">Transporte de passageiros (16%)</option>
+        <option value="0.08">Comércio / Indústria / Transporte cargas (8%)</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Painel MEI -->
+  <section id="dashboard-MEI">
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-title">Faturamento Bruto (MEI)</div>
+        <div class="card-value text-green" id="mei-receitas">R$ 0,00</div>
+        <div class="card-sub" id="mei-teto-info">Teto anual R$ 81.000,00 (0,0% usado)</div>
+        <div class="progress-wrap"><div class="progress-bar" id="mei-progress"></div></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Despesas do CNPJ</div>
+        <div class="card-value text-red" id="mei-despesas">R$ 0,00</div>
+        <div class="card-sub">DAS, insumos, taxas, internet e custeio PJ</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Lucro Líquido MEI</div>
+        <div class="card-value" id="mei-lucro">R$ 0,00</div>
+        <div class="card-sub">Faturamento menos despesas comprovadas</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Simulação IRPF (Lucro Distribuído)</div>
+        <div class="card-value" style="font-size:1.15rem;">
+          Isenta: <span class="text-green" id="mei-isenta">R$ 0,00</span><br/>
+          Tributável: <span class="text-red" id="mei-tributavel">R$ 0,00</span>
+        </div>
+        <div class="card-sub">Base legal sobre receita bruta sem escrituração contábil</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Painel CPF -->
+  <section id="dashboard-CPF" class="hidden">
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-title">Rendimentos Autônomo (CPF)</div>
+        <div class="card-value text-green" id="cpf-receitas">R$ 0,00</div>
+        <div class="card-sub">Recebimentos de Pessoa Física / Exterior</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Despesas Dedutíveis (Livro Caixa)</div>
+        <div class="card-value text-primary" id="cpf-dedutiveis-lc">R$ 0,00</div>
+        <div class="card-sub">Custeio indispensável à atividade no Carnê-Leão</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Base Líquida Carnê-Leão</div>
+        <div class="card-value" id="cpf-base-liquida">R$ 0,00</div>
+        <div class="card-sub">Rendimentos menos despesas de Livro Caixa</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Deduções Anuais IRPF + Não Dedutíveis</div>
+        <div class="card-value" style="font-size:1.15rem;">
+          Saúde/Educ./Prev.: <span class="text-green" id="cpf-ded-anuais">R$ 0,00</span><br/>
+          Não dedutíveis: <span class="text-red" id="cpf-nao-ded">R$ 0,00</span>
+        </div>
+        <div class="card-sub">Guarde recibos e notas fiscais por 5 anos</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="alert-box" id="scope-reminder">
+    <strong>Regra de ouro (MEI):</strong> Lance aqui apenas receitas e despesas vinculadas ao CNPJ. Transferências para sua conta pessoal não são despesa operacional do MEI.
+  </div>
+
+  <!-- Tabela Livro Caixa -->
+  <div class="table-card">
+    <div class="table-header">
+      <h2 id="table-title">Livro Caixa — MEI (CNPJ)</h2>
+      <span style="font-size:0.85rem; color:var(--muted);" id="record-count">0 lançamentos</span>
+    </div>
+    <div class="table-responsive">
+      <table>
+        <thead>
+          <tr>
+            <th>Data</th>
+            <th>Mês Apur.</th>
+            <th>Tipo</th>
+            <th>Categoria</th>
+            <th>Histórico / Descrição</th>
+            <th>Pagamento</th>
+            <th>Comprovante</th>
+            <th>Tratamento Fiscal</th>
+            <th class="text-right">Valor</th>
+            <th class="text-right">Saldo Acumulado</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody id="ledger-body"></tbody>
+      </table>
+    </div>
+  </div>
+</main>
+
+<!-- Modal Novo Lançamento -->
+<div class="modal-backdrop" id="entryModal">
+  <div class="modal">
+    <h3 id="modalTitle">Novo Lançamento</h3>
+    <form id="entryForm" onsubmit="saveEntry(event)">
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="fScope">Perfil / Escopo</label>
+          <select id="fScope" onchange="updateFormCategories()">
+            <option value="MEI">MEI (CNPJ)</option>
+            <option value="CPF">CPF (Carnê-Leão / IRPF)</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="fType">Tipo de Movimentação</label>
+          <select id="fType" onchange="updateFormCategories()">
+            <option value="RECEITA">Entrada (Receita)</option>
+            <option value="DESPESA">Saída (Despesa)</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="fDate">Data Efetiva (Regime de Caixa)</label>
+          <input type="date" id="fDate" required />
+        </div>
+
+        <div class="form-field">
+          <label for="fValue">Valor (R$)</label>
+          <input type="number" id="fValue" step="0.01" min="0.01" placeholder="0,00" required />
+        </div>
+
+        <div class="form-field">
+          <label for="fCategory">Categoria</label>
+          <select id="fCategory" onchange="autoSetFiscal()"></select>
+        </div>
+
+        <div class="form-field">
+          <label for="fFiscal">Tratamento Fiscal</label>
+          <select id="fFiscal">
+            <option value="PJ_OPERACIONAL">Operacional MEI (CNPJ)</option>
+            <option value="DEDUTIVEL_LC">Dedutível (Livro Caixa Carnê-Leão)</option>
+            <option value="DEDUTIVEL_IRPF">Dedutível na Declaração Anual IRPF</option>
+            <option value="NAO_DEDUTIVEL">Não dedutível</option>
+            <option value="RECEITA_TRIBUTAVEL">Receita / Rendimento</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="fPayment">Meio de Pagamento</label>
+          <select id="fPayment">
+            <option value="Pix">Pix</option>
+            <option value="Débito">Cartão de Débito</option>
+            <option value="Transferência">Transferência / TED</option>
+            <option value="Boleto">Boleto</option>
+            <option value="Dinheiro">Dinheiro</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="fDoc">Nº Comprovante / NF / Recibo</label>
+          <input type="text" id="fDoc" placeholder="Ex: NFS-e 104, Recibo 02, DAS-05" />
+        </div>
+
+        <div class="form-field form-full">
+          <label for="fDesc">Histórico / Descrição (Pagador ou Fornecedor)</label>
+          <input type="text" id="fDesc" placeholder="Ex: Prestação de serviço cliente João Silva" required />
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline" onclick="closeModal()">Cancelar</button>
+        <button type="submit" class="btn btn-primary">Salvar Lançamento</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+  const STORAGE_KEY = "gestao_mei_carne_leao_v1";
+  let currentTab = "MEI";
+  let entries = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+
+  const CATEGORIES = {
+    MEI: {
+      RECEITA: ["Prestação de Serviços (CNPJ)", "Venda de Mercadorias (CNPJ)", "Outras Receitas MEI"],
+      DESPESA: ["DAS MEI", "Insumos e Mercadorias", "Internet / Telefone / Energia PJ", "Aluguel Comercial", "Taxas / Softwares / Ferramentas", "Outras Despesas PJ"]
+    },
+    CPF: {
+      RECEITA: ["Serviço Prestado a Pessoa Física", "Rendimentos do Exterior", "Aluguéis Recebidos (PF)", "Outros Rendimentos Tributáveis"],
+      DESPESA: [
+        "Livro-Caixa: Aluguel / Condomínio / IPTU Profissional",
+        "Livro-Caixa: Água / Luz / Telefone / Internet Trabalho",
+        "Livro-Caixa: Material de Consumo / Expediente",
+        "Livro-Caixa: INSS Autônomo / Contribuição Previdenciária",
+        "IRPF Anual: Saúde (Médicos, Dentistas, Exames)",
+        "IRPF Anual: Educação (Ensino Regular/Superior)",
+        "IRPF Anual: Previdência Privada (PGBL)",
+        "IRPF Anual: Pensão Alimentícia Judicial",
+        "Outras Despesas (Não Dedutíveis)"
+      ]
+    }
+  };
+
+  function init() {
+    const yearSelect = document.getElementById("filterYear");
+    const currentYear = new Date().getFullYear();
+    for (let y = currentYear + 1; y >= currentYear - 4; y--) {
+      const opt = document.createElement("option");
+      opt.value = String(y);
+      opt.textContent = String(y);
+      if (y === currentYear) opt.selected = true;
+      yearSelect.appendChild(opt);
+    }
+    render();
+  }
+
+  function formatBRL(val) {
+    return val.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+  }
+
+  function formatDateBR(iso) {
+    if (!iso) return "";
+    const [y, m, d] = iso.split("-");
+    return `${d}/${m}/${y}`;
+  }
+
+  function switchTab(tab) {
+    currentTab = tab;
+    document.getElementById("tab-MEI").classList.toggle("active", tab === "MEI");
+    document.getElementById("tab-CPF").classList.toggle("active", tab === "CPF");
+    document.getElementById("dashboard-MEI").classList.toggle("hidden", tab !== "MEI");
+    document.getElementById("dashboard-CPF").classList.toggle("hidden", tab !== "CPF");
+    document.getElementById("meiActivityGroup").classList.toggle("hidden", tab !== "MEI");
+
+    const reminder = document.getElementById("scope-reminder");
+    if (tab === "MEI") {
+      reminder.innerHTML = "<strong>Regra de ouro (MEI):</strong> Lance aqui apenas receitas e despesas vinculadas ao CNPJ. Transferências para sua conta pessoal não são despesa operacional do MEI.";
+      document.getElementById("table-title").textContent = "Livro Caixa — MEI (CNPJ)";
+    } else {
+      reminder.innerHTML = "<strong>Regra de ouro (CPF / Carnê-Leão):</strong> Apenas despesas de custeio indispensáveis ao trabalho autônomo e com comprovante idôneo reduzem a base mensal do Carnê-Leão. Gastos pessoais ou compra de equipamentos entram como não dedutíveis.";
+      document.getElementById("table-title").textContent = "Livro Caixa — CPF (Carnê-Leão & IRPF)";
+    }
+    render();
+  }
+
+  function openModal() {
+    document.getElementById("fScope").value = currentTab;
+    document.getElementById("fType").value = "RECEITA";
+    document.getElementById("fDate").value = new Date().toISOString().split("T")[0];
+    document.getElementById("fValue").value = "";
+    document.getElementById("fDoc").value = "";
+    document.getElementById("fDesc").value = "";
+    updateFormCategories();
+    document.getElementById("entryModal").classList.add("open");
+  }
+
+  function closeModal() {
+    document.getElementById("entryModal").classList.remove("open");
+  }
+
+  function updateFormCategories() {
+    const scope = document.getElementById("fScope").value;
+    const type = document.getElementById("fType").value;
+    const catSelect = document.getElementById("fCategory");
+    catSelect.innerHTML = "";
+
+    CATEGORIES[scope][type].forEach(cat => {
+      const opt = document.createElement("option");
+      opt.value = cat;
+      opt.textContent = cat;
+      catSelect.appendChild(opt);
+    });
+    autoSetFiscal();
+  }
+
+  function autoSetFiscal() {
+    const scope = document.getElementById("fScope").value;
+    const type = document.getElementById("fType").value;
+    const cat = document.getElementById("fCategory").value;
+    const fiscalSelect = document.getElementById("fFiscal");
+
+    if (type === "RECEITA") {
+      fiscalSelect.value = "RECEITA_TRIBUTAVEL";
+    } else if (scope === "MEI") {
+      fiscalSelect.value = "PJ_OPERACIONAL";
+    } else {
+      if (cat.startsWith("Livro-Caixa:")) fiscalSelect.value = "DEDUTIVEL_LC";
+      else if (cat.startsWith("IRPF Anual:")) fiscalSelect.value = "DEDUTIVEL_IRPF";
+      else fiscalSelect.value = "NAO_DEDUTIVEL";
+    }
+  }
+
+  function saveEntry(e) {
+    e.preventDefault();
+    const date = document.getElementById("fDate").value;
+    const entry = {
+      id: Date.now(),
+      scope: document.getElementById("fScope").value,
+      type: document.getElementById("fType").value,
+      date: date,
+      month: date.slice(5, 7),
+      year: date.slice(0, 4),
+      value: parseFloat(document.getElementById("fValue").value),
+      category: document.getElementById("fCategory").value,
+      fiscal: document.getElementById("fFiscal").value,
+      payment: document.getElementById("fPayment").value,
+      doc: document.getElementById("fDoc").value.trim() || "—",
+      desc: document.getElementById("fDesc").value.trim()
+    };
+
+    entries.push(entry);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
+    closeModal();
+    if (entry.scope !== currentTab) switchTab(entry.scope);
+    else render();
+  }
+
+  function deleteEntry(id) {
+    if (!confirm("Deseja excluir este lançamento?")) return;
+    entries = entries.filter(item => item.id !== id);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
+    render();
+  }
+
+  function getFiscalBadge(fiscal) {
+    const map = {
+      PJ_OPERACIONAL: '<span class="badge badge-ded">Operacional CNPJ</span>',
+      DEDUTIVEL_LC: '<span class="badge badge-ded">Dedutível (Carnê-Leão)</span>',
+      DEDUTIVEL_IRPF: '<span class="badge badge-ded">Dedutível (IRPF Anual)</span>',
+      NAO_DEDUTIVEL: '<span class="badge badge-nonded">Não dedutível</span>',
+      RECEITA_TRIBUTAVEL: '<span class="badge badge-in">Receita</span>'
+    };
+    return map[fiscal] || fiscal;
+  }
+
+  function render() {
+    const year = document.getElementById("filterYear").value;
+    const month = document.getElementById("filterMonth").value;
+    const typeFilter = document.getElementById("filterType").value;
+
+    // Todos os lançamentos do escopo e ano ordenados cronologicamente para saldo acumulado real
+    const yearScopeEntries = entries
+      .filter(e => e.scope === currentTab && e.year === year)
+      .sort((a, b) => a.date.localeCompare(b.date) || a.id - b.id);
+
+    let runningBalance = 0;
+    const withBalance = yearScopeEntries.map(item => {
+      if (item.type === "RECEITA") runningBalance += item.value;
+      else runningBalance -= item.value;
+      return { ...item, balance: runningBalance };
+    });
+
+    // Filtrar pelo mês selecionado para os cartões e tabela
+    const periodEntries = withBalance.filter(item => month === "ALL" || item.month === month);
+
+    if (currentTab === "MEI") {
+      // Teto anual sempre considera o ano todo
+      const annualRev = yearScopeEntries
+        .filter(e => e.type === "RECEITA")
+        .reduce((acc, e) => acc + e.value, 0);
+
+      const periodRev = periodEntries
+        .filter(e => e.type === "RECEITA")
+        .reduce((acc, e) => acc + e.value, 0);
+
+      const periodExp = periodEntries
+        .filter(e => e.type === "DESPESA")
+        .reduce((acc, e) => acc + e.value, 0);
+
+      const lucro = periodRev - periodExp;
+      const rate = parseFloat(document.getElementById("meiActivity").value);
+      const isenta = Math.min(Math.max(lucro, 0), periodRev * rate);
+      const tributavel = Math.max(lucro - isenta, 0);
+
+      const pct = Math.min((annualRev / 81000) * 100, 100);
+      document.getElementById("mei-receitas").textContent = formatBRL(periodRev);
+      document.getElementById("mei-teto-info").textContent = `Acumulado no ano: ${formatBRL(annualRev)} de R$ 81.000,00 (${pct.toFixed(1)}%)`;
+      document.getElementById("mei-progress").style.width = `${pct}%`;
+      document.getElementById("mei-progress").style.background = pct > 85 ? "#b91c1c" : "#1d4ed8";
+
+      document.getElementById("mei-despesas").textContent = formatBRL(periodExp);
+      document.getElementById("mei-lucro").textContent = formatBRL(lucro);
+      document.getElementById("mei-isenta").textContent = formatBRL(isenta);
+      document.getElementById("mei-tributavel").textContent = formatBRL(tributavel);
+    } else {
+      const rev = periodEntries
+        .filter(e => e.type === "RECEITA")
+        .reduce((acc, e) => acc + e.value, 0);
+
+      const dedLC = periodEntries
+        .filter(e => e.type === "DESPESA" && e.fiscal === "DEDUTIVEL_LC")
+        .reduce((acc, e) => acc + e.value, 0);
+
+      const dedIRPF = periodEntries
+        .filter(e => e.type === "DESPESA" && e.fiscal === "DEDUTIVEL_IRPF")
+        .reduce((acc, e) => acc + e.value, 0);
+
+      const nonDed = periodEntries
+        .filter(e => e.type === "DESPESA" && e.fiscal === "NAO_DEDUTIVEL")
+        .reduce((acc, e) => acc + e.value, 0);
+
+      const baseLiquida = Math.max(rev - dedLC, 0);
+
+      document.getElementById("cpf-receitas").textContent = formatBRL(rev);
+      document.getElementById("cpf-dedutiveis-lc").textContent = formatBRL(dedLC);
+      document.getElementById("cpf-base-liquida").textContent = formatBRL(baseLiquida);
+      document.getElementById("cpf-ded-anuais").textContent = formatBRL(dedIRPF);
+      document.getElementById("cpf-nao-ded").textContent = formatBRL(nonDed);
+    }
+
+    const visibleRows = periodEntries.filter(item => typeFilter === "ALL" || item.type === typeFilter);
+    document.getElementById("record-count").textContent = `${visibleRows.length} lançamento(s)`;
+
+    const tbody = document.getElementById("ledger-body");
+    if (visibleRows.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="11" class="empty-state">Nenhum lançamento encontrado para este filtro. Clique em <strong>+ Novo Lançamento</strong> para começar.</td></tr>`;
+      return;
+    }
+
+    tbody.innerHTML = visibleRows.map(item => `
+      <tr>
+        <td>${formatDateBR(item.date)}</td>
+        <td>${item.month}/${item.year}</td>
+        <td>${item.type === "RECEITA" ? '<span class="badge badge-in">Entrada</span>' : '<span class="badge badge-out">Saída</span>'}</td>
+        <td>${item.category}</td>
+        <td><strong>${item.desc}</strong></td>
+        <td>${item.payment}</td>
+        <td>${item.doc}</td>
+        <td>${getFiscalBadge(item.fiscal)}</td>
+        <td class="text-right ${item.type === "RECEITA" ? "text-green" : "text-red"}">
+          ${item.type === "RECEITA" ? "+" : "-"} ${formatBRL(item.value)}
+        </td>
+        <td class="text-right"><strong>${formatBRL(item.balance)}</strong></td>
+        <td><button class="btn btn-danger" onclick="deleteEntry(${item.id})">Excluir</button></td>
+      </tr>
+    `).join("");
+  }
+
+  function exportCSV() {
+    if (entries.length === 0) {
+      alert("Não há lançamentos para exportar.");
+      return;
+    }
+    const headers = ["Data", "Mes_Apuracao", "Escopo", "Tipo", "Categoria", "Historico", "Meio_Pagamento", "Comprovante", "Tratamento_Fiscal", "Valor"];
+    const rows = entries.map(e => [
+      e.date,
+      `${e.month}/${e.year}`,
+      e.scope,
+      e.type,
+      `"${e.category.replace(/"/g, '""')}"`,
+      `"${e.desc.replace(/"/g, '""')}"`,
+      e.payment,
+      `"${e.doc.replace(/"/g, '""')}"`,
+      e.fiscal,
+      e.value.toFixed(2).replace(".", ",")
+    ]);
+    const csv = "﻿" + [headers.join(";"), ...rows.map(r => r.join(";"))].join("
+");
+    downloadBlob(csv, "livro-caixa-mei-cpf.csv", "text/csv;charset=utf-8;");
+  }
+
+  function exportBackup() {
+    const json = JSON.stringify(entries, null, 2);
+    downloadBlob(json, "backup-gestao-mei-cpf.json", "application/json");
+  }
+
+  function importBackup(event) {
+    const file = event.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      try {
+        const data = JSON.parse(e.target.result);
+        if (Array.isArray(data)) {
+          entries = data;
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
+          render();
+          alert("Backup restaurado com sucesso!");
+        }
+      } catch (err) {
+        alert("Arquivo de backup inválido.");
+      }
+    };
+    reader.readAsText(file);
+  }
+
+  function downloadBlob(content, filename, mime) {
+    const blob = new Blob([content], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  }
+
+  init();
+</script>
+</body>
+</html>

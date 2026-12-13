@@ -1,0 +1,5565 @@
+{
+ "v": 2,
+ "mei": [
+  {
+   "id": "mxloy424t2i",
+   "tipo": "receita",
+   "data": "2026-02-13",
+   "desc": "Implaminas",
+   "c": 612400
+  },
+  {
+   "id": "mxlphhrxos8",
+   "tipo": "receita",
+   "data": "2026-03-13",
+   "desc": "Implaminas",
+   "c": 583923
+  },
+  {
+   "id": "mxlphxfs59l",
+   "tipo": "receita",
+   "data": "2026-04-13",
+   "desc": "Implaminas",
+   "c": 740702
+  },
+  {
+   "id": "mxlpic2suqj",
+   "tipo": "receita",
+   "data": "2026-05-13",
+   "desc": "Implaminas",
+   "c": 1289599
+  },
+  {
+   "id": "mxlpirtqhzs",
+   "tipo": "receita",
+   "data": "2026-06-13",
+   "desc": "Implaminas",
+   "c": 621993
+  },
+  {
+   "id": "mxlpj4uypp8",
+   "tipo": "receita",
+   "data": "2026-07-13",
+   "desc": "Implaminas",
+   "c": 577554
+  },
+  {
+   "id": "mxlpjkxbfh4",
+   "tipo": "receita",
+   "data": "2026-08-13",
+   "desc": "Implaminas",
+   "c": 704984
+  },
+  {
+   "id": "mxlpjx7g1gh",
+   "tipo": "receita",
+   "data": "2026-09-13",
+   "desc": "Implaminas",
+   "c": 687010
+  },
+  {
+   "id": "mxlpkf3f6he",
+   "tipo": "receita",
+   "data": "2026-10-13",
+   "desc": "Implaminas",
+   "c": 957507
+  },
+  {
+   "id": "mxlpkvgv2ye",
+   "tipo": "receita",
+   "data": "2026-11-13",
+   "desc": "Implaminas",
+   "c": 793762
+  },
+  {
+   "id": "mxlx1j0gfao",
+   "tipo": "despesa",
+   "data": "2026-10-15",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 757,
+   "k": "nu:6ad1429d-044a-471d-8c6d-502e9b8f7cc3"
+  },
+  {
+   "id": "mxlx1j0gmh4",
+   "tipo": "despesa",
+   "data": "2026-11-17",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 866,
+   "k": "nu:6afc935a-176e-4b08-b9db-b19e45c14bcd"
+  },
+  {
+   "id": "mxlx1j0gfns",
+   "tipo": "despesa",
+   "data": "2026-11-18",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 520,
+   "k": "nu:6afe1d2b-18bf-4bf4-9aa4-4fdc5fe5aea9"
+  },
+  {
+   "id": "mxlx1j0gvgl",
+   "tipo": "despesa",
+   "data": "2026-11-19",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 550,
+   "k": "nu:6afeed31-520f-4384-8302-0eea0e40c3b5"
+  },
+  {
+   "id": "mxlx1j0g5g3",
+   "tipo": "despesa",
+   "data": "2026-11-19",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 200,
+   "k": "nu:6aff286d-627a-4792-af71-36e20610965f"
+  },
+  {
+   "id": "mxlx1j0gqr4",
+   "tipo": "despesa",
+   "data": "2026-11-24",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 250,
+   "k": "nu:6b058091-1ac2-4cc4-abda-7a2183eea770"
+  },
+  {
+   "id": "mxlx1j0gs7x",
+   "tipo": "despesa",
+   "data": "2026-11-27",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 400,
+   "k": "nu:6b09587a-3579-4472-b847-27e890b525d0"
+  },
+  {
+   "id": "mxlx1j0gbu3",
+   "tipo": "despesa",
+   "data": "2026-11-30",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 1795,
+   "k": "nu:6b0dd78b-f67a-4870-99b0-5ff3b8b9b9c2"
+  },
+  {
+   "id": "mxlx1j0hisw",
+   "tipo": "despesa",
+   "data": "2026-12-08",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 1675,
+   "k": "nu:6b180abf-1f7f-4606-86fb-5b1ef417650a"
+  },
+  {
+   "id": "mxlx4n6dn6j",
+   "tipo": "despesa",
+   "data": "2026-02-10",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 644,
+   "k": "nu:698baf6f-a5fb-4968-8ba8-99c5df138e86"
+  },
+  {
+   "id": "mxlx4n6dx4f",
+   "tipo": "despesa",
+   "data": "2026-02-26",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 1625,
+   "k": "nu:69a01f9e-2e5d-44f4-bc21-68bed326aaf6"
+  },
+  {
+   "id": "mxlx4n6dt1v",
+   "tipo": "despesa",
+   "data": "2026-02-27",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 1865,
+   "k": "nu:69a20589-023e-43ca-9bee-30404b4a3c56"
+  },
+  {
+   "id": "mxlxpjr2f16",
+   "tipo": "despesa",
+   "data": "2026-10-04",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 887,
+   "k": "nu:6ac2c386-6f58-4194-b717-9a8dccb95cff"
+  },
+  {
+   "id": "mxlxpjr2p7o",
+   "tipo": "despesa",
+   "data": "2026-10-08",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 1146,
+   "k": "nu:6ac7de16-8480-4647-b59e-f823bc7ef67a"
+  },
+  {
+   "id": "mxlxpjr2qk1",
+   "tipo": "despesa",
+   "data": "2026-10-18",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 827,
+   "k": "nu:6ad527b0-687a-4f14-99c9-dfec49a71485"
+  },
+  {
+   "id": "mxlxpjr3mqz",
+   "tipo": "despesa",
+   "data": "2026-10-27",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 200,
+   "k": "nu:6ae0ae68-5248-4762-b55f-12c645a9540a"
+  },
+  {
+   "id": "mxlxpjr3hgw",
+   "tipo": "despesa",
+   "data": "2026-10-29",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 747,
+   "k": "nu:6ae3cbe7-819f-4ba9-909d-869ccff37088"
+  },
+  {
+   "id": "mxlzpn2fc43",
+   "tipo": "despesa",
+   "data": "2026-01-03",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 1625,
+   "k": "nu:6959297e-2db2-4e8a-a790-fed1d7ff9436"
+  },
+  {
+   "id": "mxlzpn2fuos",
+   "tipo": "despesa",
+   "data": "2026-01-13",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 3790,
+   "k": "nu:69669a95-34d4-4c57-b7b3-5026bf4637f9"
+  },
+  {
+   "id": "mxlzpn2fhhk",
+   "tipo": "despesa",
+   "data": "2026-01-16",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 1625,
+   "k": "nu:696a2aa3-f453-4d73-a78b-287cedca8743"
+  },
+  {
+   "id": "mxlzpn2gtrq",
+   "tipo": "despesa",
+   "data": "2026-01-20",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 1745,
+   "k": "nu:696fd51d-0b0d-4555-aa90-3562bc457dd3"
+  }
+ ],
+ "cpf": [
+  {
+   "id": "mxlxc3uofft",
+   "cat": "livro",
+   "data": "2026-02-02",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 6875,
+   "anexo": false,
+   "k": "nu:69809676-e5ca-43b6-aac4-127dcf7f3d86"
+  },
+  {
+   "id": "mxlxc3uorly",
+   "cat": "livro",
+   "data": "2026-02-02",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 2500,
+   "anexo": false,
+   "k": "nu:6980c51c-db17-4d5d-97c0-f14925e1fe06"
+  },
+  {
+   "id": "mxlxc3uoi7k",
+   "cat": "livro",
+   "data": "2026-02-02",
+   "desc": "Transferência enviada pelo Pix - CAIXA INSTANTANEA S.A. - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6980c695-e84b-4efd-9806-1b04ca73d9ea"
+  },
+  {
+   "id": "mxlxc3uodyi",
+   "cat": "livro",
+   "data": "2026-02-02",
+   "desc": "Compra no débito - MP *VIAMEL",
+   "c": 1890,
+   "anexo": false,
+   "k": "nu:6980f974-2f1e-4ff3-bb1a-403a33cfd387"
+  },
+  {
+   "id": "mxlxc3uofkg",
+   "cat": "livro",
+   "data": "2026-02-03",
+   "desc": "Resgate RDB",
+   "c": 901,
+   "anexo": false,
+   "k": "nu:69826f10-1364-4715-8e14-889eda619753"
+  },
+  {
+   "id": "mxlxc3uooco",
+   "cat": "livro",
+   "data": "2026-02-04",
+   "desc": "Transferência recebida pelo Pix - ROGERIO DE PADUA DINIZ - •••.156.526-•• - 99PAY IP S.A. (0769) Agência: 1 Conta: 11964174-7",
+   "c": 1890,
+   "anexo": false,
+   "k": "nu:69836d45-dfa9-4887-ac6c-7dce76f73330"
+  },
+  {
+   "id": "mxlxc3uo24p",
+   "cat": "livro",
+   "data": "2026-02-04",
+   "desc": "Compra no débito - JEITO DE MINAS ALIMEN",
+   "c": 3160,
+   "anexo": false,
+   "k": "nu:6983748b-b070-421e-96eb-78056c596e4d"
+  },
+  {
+   "id": "mxlxc3uoned",
+   "cat": "livro",
+   "data": "2026-02-05",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 18418,
+   "anexo": false,
+   "k": "nu:6984afe9-77f4-4552-90ef-aab20c6c7413"
+  },
+  {
+   "id": "mxlxc3uoe5i",
+   "cat": "livro",
+   "data": "2026-02-05",
+   "desc": "Transferência enviada pelo Pix - Pagar Me Pagamentos - 18.727.053/0001-74 - STONE IP S.A. (0197) Agência: 1 Conta: 16714636-4",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6984b05c-1ace-4675-9ec6-0bcad82421fc"
+  },
+  {
+   "id": "mxlxc3uo1h8",
+   "cat": "livro",
+   "data": "2026-02-05",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:6984dd75-07f2-47f9-8daa-f235c6d8e5ae"
+  },
+  {
+   "id": "mxlxc3uorix",
+   "cat": "livro",
+   "data": "2026-02-05",
+   "desc": "Compra no débito - PANIFICADORA PLANALT",
+   "c": 2457,
+   "anexo": false,
+   "k": "nu:6984e220-c32f-4593-9388-c73ed67d2ef8"
+  },
+  {
+   "id": "mxlxc3uoxjg",
+   "cat": "livro",
+   "data": "2026-02-05",
+   "desc": "Transferência recebida pelo Pix - ROGERIO DE PADUA DINIZ - •••.156.526-•• - 99PAY IP S.A. (0769) Agência: 1 Conta: 11964174-7",
+   "c": 5634,
+   "anexo": false,
+   "k": "nu:6984f41a-049f-42fe-92ef-ffcadb07b376"
+  },
+  {
+   "id": "mxlxc3uo9mm",
+   "cat": "livro",
+   "data": "2026-02-05",
+   "desc": "Compra no débito - POSTO ESTACAO BH LTDA",
+   "c": 6000,
+   "anexo": false,
+   "k": "nu:6984f4d1-db59-4236-9bef-b69bc967141e"
+  },
+  {
+   "id": "mxlxc3uo7f4",
+   "cat": "livro",
+   "data": "2026-02-07",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 9435,
+   "anexo": false,
+   "k": "nu:6987abd6-758d-4f07-8566-f2e230ef5ec6"
+  },
+  {
+   "id": "mxlxc3uo4e2",
+   "cat": "livro",
+   "data": "2026-02-07",
+   "desc": "Transferência recebida pelo Pix - ROGERIO DE PADUA DINIZ - •••.156.526-•• - 99PAY IP S.A. (0769) Agência: 1 Conta: 11964174-7",
+   "c": 1240,
+   "anexo": false,
+   "k": "nu:6987adcf-40f5-4987-b42a-a5de5c037284"
+  },
+  {
+   "id": "mxlxc3uodj9",
+   "cat": "livro",
+   "data": "2026-02-07",
+   "desc": "Compra no débito - POSTO ESTACAO BH LTDA",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6987afca-f5e5-4441-a164-f9de0d147066"
+  },
+  {
+   "id": "mxlxc3uoff7",
+   "cat": "livro",
+   "data": "2026-02-07",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 6836,
+   "anexo": false,
+   "k": "nu:6987caa9-2c50-4edb-ac63-855c69d3253e"
+  },
+  {
+   "id": "mxlxc3uo1ec",
+   "cat": "livro",
+   "data": "2026-02-07",
+   "desc": "Compra no débito - MP *TRIGOPINHO",
+   "c": 1712,
+   "anexo": false,
+   "k": "nu:6987dca4-f869-49c8-b8dc-b287c476db56"
+  },
+  {
+   "id": "mxlxc3uo9j1",
+   "cat": "livro",
+   "data": "2026-02-07",
+   "desc": "Transferência enviada pelo Pix - CAIXA INSTANTANEA S.A. - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6987ea14-1de6-401c-9777-657bb933dbcf"
+  },
+  {
+   "id": "mxlxc3uo5vr",
+   "cat": "livro",
+   "data": "2026-02-08",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 3508,
+   "anexo": false,
+   "k": "nu:6988a147-b9e4-45b5-9ee7-86424c22c936"
+  },
+  {
+   "id": "mxlxc3uot2v",
+   "cat": "livro",
+   "data": "2026-02-08",
+   "desc": "Compra no débito - THE BEST CARNES ASSADA",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6988adf1-9938-4c0d-8332-3ba4c321b07b"
+  },
+  {
+   "id": "mxlxc3upx70",
+   "cat": "livro",
+   "data": "2026-02-08",
+   "desc": "Compra no débito - MP *EMPORIOLYONBE",
+   "c": 1440,
+   "anexo": false,
+   "k": "nu:6988aece-045c-4e40-9dda-9d8f6f591dbe"
+  },
+  {
+   "id": "mxlxc3upzpi",
+   "cat": "livro",
+   "data": "2026-02-09",
+   "desc": "Compra no débito - CHURRASCARIA BEIJA FLO",
+   "c": 400,
+   "anexo": false,
+   "k": "nu:6989f3d4-8389-410d-9238-92d056c3142d"
+  },
+  {
+   "id": "mxlxc3upmak",
+   "cat": "livro",
+   "data": "2026-02-09",
+   "desc": "Compra no débito - LANCHES DA JU",
+   "c": 1625,
+   "anexo": false,
+   "k": "nu:698a1e5e-3d9d-4c53-94d3-6748fb24faec"
+  },
+  {
+   "id": "mxlxc3up5ig",
+   "cat": "livro",
+   "data": "2026-02-10",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 10029,
+   "anexo": false,
+   "k": "nu:698ba7c9-13d6-4a5b-8345-6641fd89c7fa"
+  },
+  {
+   "id": "mxlxc3upim0",
+   "cat": "livro",
+   "data": "2026-02-10",
+   "desc": "Transferência enviada pelo Pix - FACILITA PAY - 10.789.035/0001-05 - BANCO GENIAL (0125) Agência: 1 Conta: 3833254-0",
+   "c": 3990,
+   "anexo": false,
+   "k": "nu:698ba950-5dd2-4947-8ee0-62ed740859f4"
+  },
+  {
+   "id": "mxlxc3upo1h",
+   "cat": "livro",
+   "data": "2026-02-10",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 1499,
+   "anexo": false,
+   "k": "nu:698bade0-4f36-4db1-b0e3-f435adcb3f0f"
+  },
+  {
+   "id": "mxlxc3upemx",
+   "cat": "livro",
+   "data": "2026-02-11",
+   "desc": "Transferência enviada pelo Pix - MULTIDISPLAY C E S T LTDA - 04.193.879/0001-96 - CLARO PAY S.A. IP Agência: 1 Conta: 2217906-2",
+   "c": 2500,
+   "anexo": false,
+   "k": "nu:698cdc7f-c041-4eee-a077-3ebf03dd3be3"
+  },
+  {
+   "id": "mxlxc3up4de",
+   "cat": "livro",
+   "data": "2026-02-11",
+   "desc": "Compra no débito - PANIFICADORA PLANALT",
+   "c": 1800,
+   "anexo": false,
+   "k": "nu:698d1dc6-0efe-43bb-b8f7-888244b26f0d"
+  },
+  {
+   "id": "mxlxc3upi1y",
+   "cat": "livro",
+   "data": "2026-02-12",
+   "desc": "Transferência recebida pelo Pix - A &amp; C COMERCIO, IMPORTACAO, EXPORTACAO E REPRESENTACAO DE PRODUTOS MEDICO HOSPITALAR LTDA - 08.051.684/0001-62 - ITAÚ UNIBANCO S.A. (0341) Agência: 689 Conta: 97295-8",
+   "c": 612400,
+   "anexo": false,
+   "k": "nu:698e0cba-db2c-426e-9d50-a67986b01f31"
+  },
+  {
+   "id": "mxlxc3up6sj",
+   "cat": "livro",
+   "data": "2026-02-12",
+   "desc": "Compra no débito - BURGER KING",
+   "c": 5180,
+   "anexo": false,
+   "k": "nu:698e3149-f127-4dea-9139-5abb51cbd9ca"
+  },
+  {
+   "id": "mxlxc3uppfb",
+   "cat": "livro",
+   "data": "2026-02-12",
+   "desc": "Compra no débito - KOPENHAGEN",
+   "c": 5340,
+   "anexo": false,
+   "k": "nu:698e4871-9b30-46d0-ba90-f754f8f08550"
+  },
+  {
+   "id": "mxlxc3uplj6",
+   "cat": "livro",
+   "data": "2026-02-12",
+   "desc": "Compra no débito - Direcao",
+   "c": 2100,
+   "anexo": false,
+   "k": "nu:698e502e-0a3f-44fa-9eb8-779ee0441634"
+  },
+  {
+   "id": "mxlxc3upgo7",
+   "cat": "livro",
+   "data": "2026-02-13",
+   "desc": "Resgate de empréstimo",
+   "c": 48107,
+   "anexo": false,
+   "k": "nu:698efdaa-4c25-4e4b-bd4b-5ce46ef563aa"
+  },
+  {
+   "id": "mxlxc3upadg",
+   "cat": "livro",
+   "data": "2026-02-13",
+   "desc": "Pagamento de fatura",
+   "c": 148674,
+   "anexo": false,
+   "k": "nu:698efdba-d6ef-418d-99ea-07897c30eec7"
+  },
+  {
+   "id": "mxlxc3updsb",
+   "cat": "livro",
+   "data": "2026-02-13",
+   "desc": "Transferência enviada pelo Pix - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 170700,
+   "anexo": false,
+   "k": "nu:698efe14-9395-42d1-ad73-8bddd02611dc"
+  },
+  {
+   "id": "mxlxc3upasu",
+   "cat": "livro",
+   "data": "2026-02-13",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 125000,
+   "anexo": false,
+   "k": "nu:698efecb-0dc8-4aea-a36e-43efe24f5699"
+  },
+  {
+   "id": "mxlxc3upisw",
+   "cat": "livro",
+   "data": "2026-02-13",
+   "desc": "Transferência enviada pelo Pix - Maria da Gloria de Lima - •••.686.606-•• - CAIXA ECONOMICA FEDERAL (0104) Agência: 93 Conta: 764551018-9",
+   "c": 82937,
+   "anexo": false,
+   "k": "nu:698eff73-60b3-4fa2-aeb9-a60f2474162d"
+  },
+  {
+   "id": "mxlxc3upgjc",
+   "cat": "livro",
+   "data": "2026-02-13",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 34195,
+   "anexo": false,
+   "k": "nu:698f042f-b629-440e-a17b-0220565a77ed"
+  },
+  {
+   "id": "mxlxc3upe3p",
+   "cat": "livro",
+   "data": "2026-02-13",
+   "desc": "Transferência enviada pelo Pix - Claro - 40.432.544/0001-47 - CLARO PAY S.A. IP Agência: 1 Conta: 1872704-2",
+   "c": 34195,
+   "anexo": false,
+   "k": "nu:698f042f-b629-440e-a17b-0220565a77ed:reversal"
+  },
+  {
+   "id": "mxlxc3upl9p",
+   "cat": "livro",
+   "data": "2026-02-14",
+   "desc": "Compra no débito - PADARIA PAMPULHA",
+   "c": 1425,
+   "anexo": false,
+   "k": "nu:69907970-1dcf-4e64-ba89-0026f9f1b13b"
+  },
+  {
+   "id": "mxlxc3upqir",
+   "cat": "livro",
+   "data": "2026-02-14",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 15000,
+   "anexo": false,
+   "k": "nu:69909bcf-4538-43e9-b6c5-a39e40a52055"
+  },
+  {
+   "id": "mxlxc3uperm",
+   "cat": "livro",
+   "data": "2026-02-15",
+   "desc": "Compra no débito - POSTO CAMOES",
+   "c": 2500,
+   "anexo": false,
+   "k": "nu:6991d6f6-9a26-4ced-a096-15e04ee7c5c5"
+  },
+  {
+   "id": "mxlxc3upazu",
+   "cat": "livro",
+   "data": "2026-02-16",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 10296,
+   "anexo": false,
+   "k": "nu:699320e3-f3c3-4281-b80c-0d831773da81"
+  },
+  {
+   "id": "mxlxc3up2wd",
+   "cat": "livro",
+   "data": "2026-02-17",
+   "desc": "Transferência enviada pelo Pix - CAIXA INSTANTANEA S.A. - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:699465c1-cda6-4438-a331-a048f1c20073"
+  },
+  {
+   "id": "mxlxc3upy9f",
+   "cat": "livro",
+   "data": "2026-02-18",
+   "desc": "Compra no débito - RESTAURANTE VARANDAO",
+   "c": 3168,
+   "anexo": false,
+   "k": "nu:6995f558-2144-46d5-bb06-e150947b8784"
+  },
+  {
+   "id": "mxlxc3upxge",
+   "cat": "livro",
+   "data": "2026-02-18",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 40000,
+   "anexo": false,
+   "k": "nu:699611ef-245f-4361-8f23-d813e669e48a"
+  },
+  {
+   "id": "mxlxc3upshr",
+   "cat": "livro",
+   "data": "2026-02-18",
+   "desc": "Transferência enviada pelo Pix - Ana Lucia Rocha Bicalho - •••.137.446-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 77801298-2",
+   "c": 40000,
+   "anexo": false,
+   "k": "nu:699611ef-245f-4361-8f23-d813e669e48a:reversal"
+  },
+  {
+   "id": "mxlxc3upoyh",
+   "cat": "livro",
+   "data": "2026-02-18",
+   "desc": "Compra no débito - MEU PRATA LJ 22",
+   "c": 2456,
+   "anexo": false,
+   "k": "nu:699638b6-8bdd-4511-b64e-b8f2d0c1a24c"
+  },
+  {
+   "id": "mxlxc3up4on",
+   "cat": "livro",
+   "data": "2026-02-19",
+   "desc": "Compra no débito - PANIFICADORA PORTUGAL",
+   "c": 1670,
+   "anexo": false,
+   "k": "nu:6996fba6-522e-4a3c-b8b5-3023d2cc9a2d"
+  },
+  {
+   "id": "mxlxc3upfzm",
+   "cat": "livro",
+   "data": "2026-02-19",
+   "desc": "Compra no débito - SMARTPARKING",
+   "c": 630,
+   "anexo": false,
+   "k": "nu:6997157f-d887-4b27-a5df-f9aa529a5ad8"
+  },
+  {
+   "id": "mxlxc3upqfe",
+   "cat": "livro",
+   "data": "2026-02-19",
+   "desc": "Transferência recebida pelo Pix - ANDRE HENRIQUE DE ALMEIDA E SILVA - •••.388.946-•• - CC CREDIUNA LTDA Agência: 3132 Conta: 13879-7",
+   "c": 400000,
+   "anexo": false,
+   "k": "nu:699757aa-f802-451e-b489-1e1eb32a7721"
+  },
+  {
+   "id": "mxlxc3upz5y",
+   "cat": "livro",
+   "data": "2026-02-19",
+   "desc": "Compra no débito - POSTO DUBAI",
+   "c": 25076,
+   "anexo": false,
+   "k": "nu:69975bb0-365a-40a6-bad6-4046018ff13c"
+  },
+  {
+   "id": "mxlxc3upqgo",
+   "cat": "livro",
+   "data": "2026-02-19",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 63400,
+   "anexo": false,
+   "k": "nu:69977fe5-d4de-4ade-9606-ac96c1bba07e"
+  },
+  {
+   "id": "mxlxc3upg2x",
+   "cat": "livro",
+   "data": "2026-02-19",
+   "desc": "Transferência enviada pelo Pix - Samuel Lima Diniz - •••.507.906-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 41577551-2",
+   "c": 254200,
+   "anexo": false,
+   "k": "nu:69978047-6df9-44ed-aa0d-a229bc18d7da"
+  },
+  {
+   "id": "mxlxc3upw4g",
+   "cat": "livro",
+   "data": "2026-02-19",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 5685,
+   "anexo": false,
+   "k": "nu:69978b11-5af4-407e-bb6e-f68c6f981945"
+  },
+  {
+   "id": "mxlxc3upmfm",
+   "cat": "livro",
+   "data": "2026-02-19",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 5030,
+   "anexo": false,
+   "k": "nu:69979714-ab8a-470f-9e69-f38b8488667a"
+  },
+  {
+   "id": "mxlxc3up43v",
+   "cat": "livro",
+   "data": "2026-02-19",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 190000,
+   "anexo": false,
+   "k": "nu:6997975d-047b-4688-98ce-e9325c127221"
+  },
+  {
+   "id": "mxlxc3upozp",
+   "cat": "livro",
+   "data": "2026-02-21",
+   "desc": "Transferência enviada pelo Pix - CAIXA INSTANTANEA S.A. - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6999e7ee-a487-4d06-8d86-db49ca070644"
+  },
+  {
+   "id": "mxlxc3updfi",
+   "cat": "livro",
+   "data": "2026-02-23",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 32392,
+   "anexo": false,
+   "k": "nu:699c2a43-6b1f-4ed5-b651-aee35e43d245"
+  },
+  {
+   "id": "mxlxc3upiws",
+   "cat": "livro",
+   "data": "2026-02-23",
+   "desc": "Transferência enviada pelo Pix - Pagar Me Pagamentos - 18.727.053/0001-74 - STONE IP S.A. (0197) Agência: 1 Conta: 16714636-4",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:699c32b8-1451-42e6-9e74-937cb3cb61c3"
+  },
+  {
+   "id": "mxlxc3uptpj",
+   "cat": "livro",
+   "data": "2026-02-23",
+   "desc": "Transferência recebida pelo Pix - RONALDO ANDRADE DE MACEDO - •••.393.826-•• - BCO DO BRASIL S.A. (0001) Agência: 1584 Conta: 14975-6",
+   "c": 40985,
+   "anexo": false,
+   "k": "nu:699c4dc7-c497-4dea-8f2e-29cdb7a2617f"
+  },
+  {
+   "id": "mxlxc3up92q",
+   "cat": "livro",
+   "data": "2026-02-23",
+   "desc": "Transferência enviada pelo Pix - INOVA SOLUCOES EM TECNOLOGIA E GESTAO LTDA - 22.368.937/0001-57 - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 34504318-6",
+   "c": 990,
+   "anexo": false,
+   "k": "nu:699c53ad-0798-4d38-93e6-57c02212180c"
+  },
+  {
+   "id": "mxlxc3up4wf",
+   "cat": "livro",
+   "data": "2026-02-23",
+   "desc": "Transferência enviada pelo Pix - LUIZ FERNANDO VIEIRA - •••.691.206-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 6519 Conta: 20639-2",
+   "c": 6500,
+   "anexo": false,
+   "k": "nu:699c6ab9-bb91-4d84-a622-9b31accf2da3"
+  },
+  {
+   "id": "mxlxc3updj1",
+   "cat": "livro",
+   "data": "2026-02-23",
+   "desc": "Compra no débito - ESTACIONAMENTO OI BH",
+   "c": 1350,
+   "anexo": false,
+   "k": "nu:699c6ebe-0c44-44d0-b106-791616fdac34"
+  },
+  {
+   "id": "mxlxc3uprph",
+   "cat": "livro",
+   "data": "2026-02-23",
+   "desc": "Compra no débito - CONCESSIONARIA NASCENT",
+   "c": 880,
+   "anexo": false,
+   "k": "nu:699ca06e-9fa2-4302-ba33-dca47edcdd63"
+  },
+  {
+   "id": "mxlxc3upvm8",
+   "cat": "livro",
+   "data": "2026-02-23",
+   "desc": "Compra no débito - BURGER KING",
+   "c": 3590,
+   "anexo": false,
+   "k": "nu:699cb70a-cdea-495f-a562-1e26ba7fde60"
+  },
+  {
+   "id": "mxlxc3upnuw",
+   "cat": "livro",
+   "data": "2026-02-23",
+   "desc": "Compra no débito - OUTLET *OUTLET DAS CA",
+   "c": 11000,
+   "anexo": false,
+   "k": "nu:699ccffa-b495-4869-ac26-8a813c2344a5"
+  },
+  {
+   "id": "mxlxc3up2cn",
+   "cat": "livro",
+   "data": "2026-02-24",
+   "desc": "Transferência enviada pelo Pix - ANTONIO SALATIEL CAETANO - •••.302.596-•• - BCO C6 S.A. (0336) Agência: 1 Conta: 39372444-1",
+   "c": 200,
+   "anexo": false,
+   "k": "nu:699d7d4f-e9b5-42ad-a844-2f1df47b558c"
+  },
+  {
+   "id": "mxlxc3upbdb",
+   "cat": "livro",
+   "data": "2026-02-24",
+   "desc": "Compra no débito - MP *ESL",
+   "c": 3500,
+   "anexo": false,
+   "k": "nu:699dc15b-17f2-4e19-80e3-e1740d087e97"
+  },
+  {
+   "id": "mxlxc3up2iu",
+   "cat": "livro",
+   "data": "2026-02-24",
+   "desc": "Compra no débito - CERVEJARIA CATEDRAL LT",
+   "c": 3344,
+   "anexo": false,
+   "k": "nu:699dcc79-93c0-40aa-bfff-2aea5a2845d0"
+  },
+  {
+   "id": "mxlxc3upg4p",
+   "cat": "livro",
+   "data": "2026-02-24",
+   "desc": "Transferência enviada pelo Pix - 43.683.670 CELIA MARIA ROCHA - 43.683.670/0001-62 - STONE IP S.A. (0197) Agência: 1 Conta: 30232607-9",
+   "c": 1725,
+   "anexo": false,
+   "k": "nu:699dcd5d-0326-42d0-b1ec-7bbce1bc943f"
+  },
+  {
+   "id": "mxlxc3upz6o",
+   "cat": "livro",
+   "data": "2026-02-24",
+   "desc": "Compra no débito - CONCESSIONARIA NASCENT",
+   "c": 880,
+   "anexo": false,
+   "k": "nu:699dde67-b856-4eed-bc45-64a45c5f646a"
+  },
+  {
+   "id": "mxlxc3upwtt",
+   "cat": "pensao",
+   "data": "2026-02-25",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:699ec36b-442f-4626-97d5-025e47b2240f"
+  },
+  {
+   "id": "mxlxc3up4nn",
+   "cat": "livro",
+   "data": "2026-02-25",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1694,
+   "anexo": false,
+   "k": "nu:699edaea-74f7-4a67-981d-3953ca6bf11d"
+  },
+  {
+   "id": "mxlxc3uprym",
+   "cat": "livro",
+   "data": "2026-02-25",
+   "desc": "Transferência enviada pelo Pix - FERNANDO RIBEIRO 57038600672 - 18.807.783/0001-85 - CCLA REG. CTR. E OESTE MINEIRO Agência: 4030 Conta: 35271-3",
+   "c": 8000,
+   "anexo": false,
+   "k": "nu:699edb2f-4297-4930-9546-e320c804a88f"
+  },
+  {
+   "id": "mxlxc3upgod",
+   "cat": "livro",
+   "data": "2026-02-25",
+   "desc": "Crédito em conta",
+   "c": 10,
+   "anexo": false,
+   "k": "nu:699ee6e3-86e8-4382-808a-a50561b8602d"
+  },
+  {
+   "id": "mxlxc3up83c",
+   "cat": "livro",
+   "data": "2026-02-25",
+   "desc": "Compra no débito - SaboresDeMinas",
+   "c": 2850,
+   "anexo": false,
+   "k": "nu:699f3161-022b-4100-acea-f31515ff0e35"
+  },
+  {
+   "id": "mxlxc3upewr",
+   "cat": "livro",
+   "data": "2026-02-25",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 2610,
+   "anexo": false,
+   "k": "nu:699f68b8-1a5e-4234-9c58-ac46e46cae76"
+  },
+  {
+   "id": "mxlxc3uph6n",
+   "cat": "livro",
+   "data": "2026-02-26",
+   "desc": "Transferência recebida pelo Pix - RONALDO ANDRADE DE MACEDO - •••.393.826-•• - BCO DO BRASIL S.A. (0001) Agência: 1584 Conta: 14975-6",
+   "c": 44593,
+   "anexo": false,
+   "k": "nu:69a08019-a1bc-44c8-8d65-a334065aa915"
+  },
+  {
+   "id": "mxlxc3up75u",
+   "cat": "livro",
+   "data": "2026-02-26",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 5399,
+   "anexo": false,
+   "k": "nu:69a0cfcc-c625-4627-8c22-1563712984cc"
+  },
+  {
+   "id": "mxlxc3upqyu",
+   "cat": "livro",
+   "data": "2026-02-27",
+   "desc": "Transferência enviada pelo Pix - INOVA SOLUCOES EM TECNOLOGIA E GESTAO LTDA - 22.368.937/0001-57 - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 34504318-6",
+   "c": 495,
+   "anexo": false,
+   "k": "nu:69a1bbe1-3396-430a-868d-179c8ff95bed"
+  },
+  {
+   "id": "mxlxc3upkn0",
+   "cat": "livro",
+   "data": "2026-02-27",
+   "desc": "Compra no débito - JEITO DE MINAS",
+   "c": 3024,
+   "anexo": false,
+   "k": "nu:69a1c106-9b70-4eda-a69d-48795a48546f"
+  },
+  {
+   "id": "mxlxc3upy7w",
+   "cat": "livro",
+   "data": "2026-02-28",
+   "desc": "Transferência enviada pelo Pix - CAIXA INSTANTANEA S.A. - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:69a30d70-426f-46a1-ba33-8ff8d7a1aad3"
+  },
+  {
+   "id": "mxlxc3upmhp",
+   "cat": "livro",
+   "data": "2026-02-28",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 9454,
+   "anexo": false,
+   "k": "nu:69a36a21-0cc1-4fb5-bd90-f27af82ef850"
+  },
+  {
+   "id": "mxlxpjr2hfl",
+   "cat": "livro",
+   "data": "2026-10-02",
+   "desc": "Crédito em conta",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:de4874b7-1790-4908-97bb-99a876113b8d"
+  },
+  {
+   "id": "mxlxpjr2sbw",
+   "cat": "livro",
+   "data": "2026-10-04",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 3694,
+   "anexo": false,
+   "k": "nu:6ac2655b-70ee-4cbc-b5fd-f632148525b8"
+  },
+  {
+   "id": "mxlxpjr2w36",
+   "cat": "livro",
+   "data": "2026-10-05",
+   "desc": "Transferência Recebida - Samuel Lima Diniz - •••.507.906-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 41577551-2",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6ac3d375-b83d-4807-8f7f-ca72b8cd001f"
+  },
+  {
+   "id": "mxlxpjr2gzw",
+   "cat": "livro",
+   "data": "2026-10-05",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:6ac3e973-4712-4f45-9813-c5902b29c417"
+  },
+  {
+   "id": "mxlxpjr2xez",
+   "cat": "pensao",
+   "data": "2026-10-05",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:6ac4331a-a30e-462d-92e7-f0b56dfe4ee3"
+  },
+  {
+   "id": "mxlxpjr2wh9",
+   "cat": "livro",
+   "data": "2026-10-06",
+   "desc": "Transferência enviada pelo Pix - INOVA SOLUCOES EM TECNOLOGIA E GESTAO LTDA - 22.368.937/0001-57 - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 34504318-6",
+   "c": 1122,
+   "anexo": false,
+   "k": "nu:6ac516bd-9a76-403e-85f7-73d5abd2bdd4"
+  },
+  {
+   "id": "mxlxpjr2d3z",
+   "cat": "livro",
+   "data": "2026-10-06",
+   "desc": "Compra no débito - JIM.COM* 64585323 IZAB",
+   "c": 500,
+   "anexo": false,
+   "k": "nu:6ac51e1c-a820-4c94-bed7-27c727a297d1"
+  },
+  {
+   "id": "mxlxpjr2n9u",
+   "cat": "livro",
+   "data": "2026-10-07",
+   "desc": "Transferência Recebida - Samuel Lima Diniz - •••.507.906-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 41577551-2",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:6ac6c0cb-1a85-49e1-90f6-51a7eb5c5ad8"
+  },
+  {
+   "id": "mxlxpjr2jx8",
+   "cat": "livro",
+   "data": "2026-10-08",
+   "desc": "Compra no débito - IldoMartinsDuarte",
+   "c": 200,
+   "anexo": false,
+   "k": "nu:6ac78341-d95f-4e87-9b89-4dd4caa6b340"
+  },
+  {
+   "id": "mxlxpjr29on",
+   "cat": "livro",
+   "data": "2026-10-08",
+   "desc": "Compra no débito - POSTO DUBAI",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6ac78f58-7109-4840-9e54-ca28a2520e4d"
+  },
+  {
+   "id": "mxlxpjr2c0z",
+   "cat": "livro",
+   "data": "2026-10-08",
+   "desc": "Compra no débito - PbAdministradora",
+   "c": 2300,
+   "anexo": false,
+   "k": "nu:6ac7c0b7-02c4-4192-a493-6bc4b135cf30"
+  },
+  {
+   "id": "mxlxpjr2qit",
+   "cat": "livro",
+   "data": "2026-10-08",
+   "desc": "Transferência enviada pelo Pix - ANTPAY SERVICOS FINANCEIROS LTDA - 51.799.311/0001-01 - BCO DO BRASIL S.A. (0001) Agência: 1196 Conta: 57030-3",
+   "c": 3990,
+   "anexo": false,
+   "k": "nu:6ac7e433-8862-4684-838f-4f81dd73db97"
+  },
+  {
+   "id": "mxlxpjr2fbp",
+   "cat": "livro",
+   "data": "2026-10-09",
+   "desc": "Compra no débito - IldoMartinsDuarte",
+   "c": 200,
+   "anexo": false,
+   "k": "nu:6ac9027d-d939-4f0e-aa2c-a81f2364d477"
+  },
+  {
+   "id": "mxlxpjr2pde",
+   "cat": "livro",
+   "data": "2026-10-09",
+   "desc": "Compra no débito - LucianoRibeiroDos",
+   "c": 2100,
+   "anexo": false,
+   "k": "nu:6ac92196-16af-462a-97ad-c924aa8b9baf"
+  },
+  {
+   "id": "mxlxpjr28wd",
+   "cat": "livro",
+   "data": "2026-10-09",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 129500,
+   "anexo": false,
+   "k": "nu:6ac956f9-3bdd-4c12-8014-574c4b1b5518"
+  },
+  {
+   "id": "mxlxpjr2j9r",
+   "cat": "livro",
+   "data": "2026-10-09",
+   "desc": "Pagamento de fatura",
+   "c": 129443,
+   "anexo": false,
+   "k": "nu:6ac95715-068e-4e10-91e0-20261fbbb8bc"
+  },
+  {
+   "id": "mxlxpjr2st1",
+   "cat": "livro",
+   "data": "2026-10-10",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6aca451b-068f-4e71-b3a0-3ecf35bd6eaf"
+  },
+  {
+   "id": "mxlxpjr209f",
+   "cat": "livro",
+   "data": "2026-10-10",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6aca4537-08f1-483b-9414-ee7e85a37575"
+  },
+  {
+   "id": "mxlxpjr28t9",
+   "cat": "livro",
+   "data": "2026-10-16",
+   "desc": "Transferência enviada pelo Pix - Hamilton Araujo de Oliveira - •••.051.006-•• - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 18029309-4",
+   "c": 200,
+   "anexo": false,
+   "k": "nu:6ad24a6b-f4b2-4c86-b93b-205f2a74ff03"
+  },
+  {
+   "id": "mxlxpjr2lto",
+   "cat": "livro",
+   "data": "2026-10-16",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 143500,
+   "anexo": false,
+   "k": "nu:6ad2622c-4996-41d9-83ba-a08519783f47"
+  },
+  {
+   "id": "mxlxpjr2nqt",
+   "cat": "livro",
+   "data": "2026-10-16",
+   "desc": "Aplicação RDB",
+   "c": 145000,
+   "anexo": false,
+   "k": "nu:6ad264f8-55ad-419f-85ad-87fdbebdfa3a"
+  },
+  {
+   "id": "mxlxpjr25tf",
+   "cat": "livro",
+   "data": "2026-10-16",
+   "desc": "Transferência enviada pelo Pix - ANDRE VENTURATO DE SOUZA (Transferência enviada)",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:6ad2776f-618c-48ea-9684-8e0d324a82c5"
+  },
+  {
+   "id": "mxlxpjr2ogt",
+   "cat": "livro",
+   "data": "2026-10-16",
+   "desc": "Compra no débito - 63084105Paulina",
+   "c": 857,
+   "anexo": false,
+   "k": "nu:6ad287bb-8d84-492a-acc6-b3d6fe0f6cee"
+  },
+  {
+   "id": "mxlxpjr26kx",
+   "cat": "livro",
+   "data": "2026-10-17",
+   "desc": "Resgate RDB",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6ad3be94-d66e-4ef7-9b60-15916f75894f"
+  },
+  {
+   "id": "mxlxpjr2dwn",
+   "cat": "livro",
+   "data": "2026-10-17",
+   "desc": "Compra no débito - PANIF. FINO SABOR",
+   "c": 300,
+   "anexo": false,
+   "k": "nu:6ad3bea1-a331-4600-86ec-71ebeacae289"
+  },
+  {
+   "id": "mxlxpjr28py",
+   "cat": "pensao",
+   "data": "2026-10-18",
+   "desc": "Resgate RDB",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6ad52786-8db0-411d-a08f-270fa27ee514"
+  },
+  {
+   "id": "mxlxpjr2s69",
+   "cat": "livro",
+   "data": "2026-10-19",
+   "desc": "Resgate RDB",
+   "c": 1500,
+   "anexo": false,
+   "k": "nu:6ad628b3-4fb1-4d0d-a78f-b37020bfd4f4"
+  },
+  {
+   "id": "mxlxpjr2ps9",
+   "cat": "livro",
+   "data": "2026-10-19",
+   "desc": "Compra no débito - JoseMonteiroDa",
+   "c": 1350,
+   "anexo": false,
+   "k": "nu:6ad6296d-4fea-4045-b16b-f1bed686c69c"
+  },
+  {
+   "id": "mxlxpjr2lq0",
+   "cat": "livro",
+   "data": "2026-10-19",
+   "desc": "Resgate RDB",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6ad67575-9526-436e-85d6-992c0489b2d2"
+  },
+  {
+   "id": "mxlxpjr2ukg",
+   "cat": "livro",
+   "data": "2026-10-19",
+   "desc": "Compra no débito - PAO DO PADRE",
+   "c": 450,
+   "anexo": false,
+   "k": "nu:6ad67736-8eb5-4460-94f1-eca3ca33e40f"
+  },
+  {
+   "id": "mxlxpjr26ds",
+   "cat": "livro",
+   "data": "2026-10-20",
+   "desc": "Compra no débito - PAO DO PADRE",
+   "c": 929,
+   "anexo": false,
+   "k": "nu:6ad7abb9-9124-4a0a-8440-073c1cd73158"
+  },
+  {
+   "id": "mxlxpjr29jr",
+   "cat": "livro",
+   "data": "2026-10-20",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:6ad7efe4-1d3f-4117-b08e-bd73ba3e1e5d"
+  },
+  {
+   "id": "mxlxpjr27kh",
+   "cat": "pensao",
+   "data": "2026-10-20",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:6ad7efe4-1d3f-4117-b08e-bd73ba3e1e5d:reversal"
+  },
+  {
+   "id": "mxlxpjr2eu0",
+   "cat": "livro",
+   "data": "2026-10-21",
+   "desc": "Resgate RDB",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6ad8bbcb-fbe7-4332-89ff-9d24d3610ebb"
+  },
+  {
+   "id": "mxlxpjr2vqx",
+   "cat": "livro",
+   "data": "2026-10-21",
+   "desc": "Transferência enviada pelo Pix - ANDRE LUIZ DE FREITAS (Transferência enviada)",
+   "c": 100,
+   "anexo": false,
+   "k": "nu:6ad8bc2a-1f3a-4145-abf1-eb6a507d0672"
+  },
+  {
+   "id": "mxlxpjr22xs",
+   "cat": "livro",
+   "data": "2026-10-21",
+   "desc": "Estorno - Transferência enviada pelo Pix - ANDRE LUIZ DE FREITAS (Transferência enviada)",
+   "c": 100,
+   "anexo": false,
+   "k": "nu:6ad8bc2a-1f3a-4145-abf1-eb6a507d0672:reversal"
+  },
+  {
+   "id": "mxlxpjr2xca",
+   "cat": "livro",
+   "data": "2026-10-21",
+   "desc": "Transferência enviada pelo Pix - ANDRE LUIZ DE FREITAS - •••.741.446-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 700 Conta: 65004-7",
+   "c": 100,
+   "anexo": false,
+   "k": "nu:6ad8bc6b-0beb-4f42-b8b2-d978ebb01ec9"
+  },
+  {
+   "id": "mxlxpjr2yc7",
+   "cat": "livro",
+   "data": "2026-10-21",
+   "desc": "Estorno - Transferência enviada pelo Pix - ANDRE LUIZ DE FREITAS - •••.741.446-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 700 Conta: 65004-7",
+   "c": 100,
+   "anexo": false,
+   "k": "nu:6ad8bc6b-0beb-4f42-b8b2-d978ebb01ec9:reversal"
+  },
+  {
+   "id": "mxlxpjr2lhx",
+   "cat": "livro",
+   "data": "2026-10-22",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6ad9f7a5-dccd-4e15-9f90-8927a1ebe87a"
+  },
+  {
+   "id": "mxlxpjr2lm2",
+   "cat": "livro",
+   "data": "2026-10-22",
+   "desc": "Compra no débito - GALERIA DOS PAES BH",
+   "c": 150,
+   "anexo": false,
+   "k": "nu:6ada1527-14d1-428e-9544-bf685c1f0c4b"
+  },
+  {
+   "id": "mxlxpjr2ans",
+   "cat": "livro",
+   "data": "2026-10-23",
+   "desc": "Resgate RDB",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:6adb5550-5e98-42e6-a013-1039687c471b"
+  },
+  {
+   "id": "mxlxpjr28q8",
+   "cat": "livro",
+   "data": "2026-10-23",
+   "desc": "Compra no débito - 63084105Paulina",
+   "c": 550,
+   "anexo": false,
+   "k": "nu:6adb559a-01ef-4532-92dc-1929d133a41c"
+  },
+  {
+   "id": "mxlxpjr24l6",
+   "cat": "livro",
+   "data": "2026-10-23",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6adb7c58-7adb-4f39-b15c-c6ea9a156c0f"
+  },
+  {
+   "id": "mxlxpjr27sf",
+   "cat": "livro",
+   "data": "2026-10-23",
+   "desc": "Transferência enviada pelo Pix - Hamilton Araujo de Oliveira - •••.051.006-•• - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 18029309-4",
+   "c": 200,
+   "anexo": false,
+   "k": "nu:6adb94ed-07f3-47fb-bd89-68f1f53e2e04"
+  },
+  {
+   "id": "mxlxpjr39xd",
+   "cat": "livro",
+   "data": "2026-10-23",
+   "desc": "Resgate RDB",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:6adbd597-effd-4225-8ae1-ddd07abf6d67"
+  },
+  {
+   "id": "mxlxpjr3ggi",
+   "cat": "livro",
+   "data": "2026-10-23",
+   "desc": "Compra no débito - PANIFICADORA PLANALT",
+   "c": 200,
+   "anexo": false,
+   "k": "nu:6adbd5df-daae-4f2a-9f9d-de7e4be0582f"
+  },
+  {
+   "id": "mxlxpjr368f",
+   "cat": "livro",
+   "data": "2026-10-28",
+   "desc": "Resgate RDB",
+   "c": 102015,
+   "anexo": false,
+   "k": "nu:6ae1da89-9743-4339-980e-24da115525e0"
+  },
+  {
+   "id": "mxlxpjr31wd",
+   "cat": "livro",
+   "data": "2026-10-28",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 102015,
+   "anexo": false,
+   "k": "nu:6ae1daa7-7764-4b12-a4d7-c54737efcca0"
+  },
+  {
+   "id": "mxlxpjr3oeu",
+   "cat": "livro",
+   "data": "2026-10-28",
+   "desc": "Compra no débito - JoseMonteiroDa",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6ae20158-faf0-4f4a-9b7d-9de5a1c022ce"
+  },
+  {
+   "id": "mxlxpjr3p77",
+   "cat": "livro",
+   "data": "2026-10-28",
+   "desc": "Compra no débito - PAO DO PADRE",
+   "c": 797,
+   "anexo": false,
+   "k": "nu:6ae23151-737b-4694-9308-0e6d18d65e8b"
+  },
+  {
+   "id": "mxlxpjr3f7r",
+   "cat": "livro",
+   "data": "2026-10-29",
+   "desc": "Compra no débito - AnnaJullia",
+   "c": 200,
+   "anexo": false,
+   "k": "nu:6ae35a3d-a86f-4c21-96ab-3af972ccb824"
+  },
+  {
+   "id": "mxlxpjr3g8f",
+   "cat": "livro",
+   "data": "2026-10-29",
+   "desc": "Resgate RDB",
+   "c": 3900,
+   "anexo": false,
+   "k": "nu:6ae376d4-bb0b-40ac-bebf-6de00d7515e7"
+  },
+  {
+   "id": "mxlxpjr3d8a",
+   "cat": "livro",
+   "data": "2026-10-29",
+   "desc": "Compra no débito - Hamiltonaraujodeo",
+   "c": 500,
+   "anexo": false,
+   "k": "nu:6ae37820-ca8d-450d-b44d-a40337ae44e1"
+  },
+  {
+   "id": "mxlxpjr3cjh",
+   "cat": "livro",
+   "data": "2026-10-31",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6ae62c16-80da-4ba9-82d2-a2e1e5b7bf0a"
+  },
+  {
+   "id": "mxlxrspieo8",
+   "cat": "livro",
+   "data": "2026-09-01",
+   "desc": "Transferência recebida pelo Pix - TOKIO MARINE SEGURADORA S A - 33.164.021/0001-00 - BCO SANTANDER (BRASIL) S.A. (0033) Agência: 2271 Conta: 13002996-2",
+   "c": 391091,
+   "anexo": false,
+   "k": "nu:6a96c22c-4e24-41fe-9dae-db330e06c708"
+  },
+  {
+   "id": "mxlxrspiu0d",
+   "cat": "livro",
+   "data": "2026-09-01",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 89600,
+   "anexo": false,
+   "k": "nu:6a97363a-e521-4a07-8655-db620f4379de"
+  },
+  {
+   "id": "mxlxrspiw6a",
+   "cat": "livro",
+   "data": "2026-09-01",
+   "desc": "Resgate de empréstimo",
+   "c": 47649,
+   "anexo": false,
+   "k": "nu:6a97368e-bd9b-4582-b7c5-581991235e55"
+  },
+  {
+   "id": "mxlxrspirod",
+   "cat": "livro",
+   "data": "2026-09-01",
+   "desc": "Resgate RDB",
+   "c": 137000,
+   "anexo": false,
+   "k": "nu:6a9744a8-f8f4-4d44-a2c8-366cd1dd0381"
+  },
+  {
+   "id": "mxlxrspjh1e",
+   "cat": "livro",
+   "data": "2026-09-02",
+   "desc": "Transferência enviada pelo Pix - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 61095,
+   "anexo": false,
+   "k": "nu:6a97f3c3-db7e-4cca-8251-94e606d7e04b"
+  },
+  {
+   "id": "mxlxrspjocp",
+   "cat": "livro",
+   "data": "2026-09-10",
+   "desc": "Resgate RDB",
+   "c": 77500,
+   "anexo": false,
+   "k": "nu:6aa29a35-b72d-4741-9e45-82ea16dc6a2d"
+  },
+  {
+   "id": "mxlxrspjzlx",
+   "cat": "livro",
+   "data": "2026-09-10",
+   "desc": "Transferência enviada pelo Pix - Maria da Gloria de Lima - •••.686.606-•• - CAIXA ECONOMICA FEDERAL (0104) Agência: 93 Conta: 764551018-9",
+   "c": 77500,
+   "anexo": false,
+   "k": "nu:6aa29a67-f231-4b1d-b8aa-b452d3a298dd"
+  },
+  {
+   "id": "mxlxrspjcdi",
+   "cat": "livro",
+   "data": "2026-09-11",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 150000,
+   "anexo": false,
+   "k": "nu:6aa3cee9-3245-4f83-8392-0bbc4e008e26"
+  },
+  {
+   "id": "mxlxrspj839",
+   "cat": "livro",
+   "data": "2026-09-11",
+   "desc": "Pagamento de fatura",
+   "c": 98007,
+   "anexo": false,
+   "k": "nu:6aa3cf08-65fd-417f-9486-bf2c24e44661"
+  },
+  {
+   "id": "mxlxrspj2lf",
+   "cat": "livro",
+   "data": "2026-09-11",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:6aa3cf60-f96e-41b7-b40e-88bf4a87152c"
+  },
+  {
+   "id": "mxlxrspjab9",
+   "cat": "pensao",
+   "data": "2026-09-11",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 40000,
+   "anexo": false,
+   "k": "nu:6aa3dbd0-2581-496c-9f81-2696023fc829"
+  },
+  {
+   "id": "mxlxrspja9l",
+   "cat": "saude",
+   "data": "2026-09-11",
+   "desc": "Compra no débito - RADIODENT RADIOGRAFIAS",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6aa45e6e-020c-471b-9a21-2d2e7b0a7f43"
+  },
+  {
+   "id": "mxlxrspjnkh",
+   "cat": "livro",
+   "data": "2026-09-18",
+   "desc": "Transferência enviada pelo Pix - CAIXA LOTERIAS S A - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6aad7f5d-9a3d-4142-99d6-012adc5035a9"
+  },
+  {
+   "id": "mxlxrspjhxk",
+   "cat": "livro",
+   "data": "2026-09-21",
+   "desc": "Crédito em conta",
+   "c": 29,
+   "anexo": false,
+   "k": "nu:6ab0d89f-7256-4818-af33-9ec7fb70392f"
+  },
+  {
+   "id": "mxlxrspj4mu",
+   "cat": "livro",
+   "data": "2026-09-23",
+   "desc": "Transferência enviada pelo Pix - CAIXA LOTERIAS S A - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6ab4487b-6179-4e35-bb2a-149c948facf8"
+  },
+  {
+   "id": "mxlxrspjlza",
+   "cat": "livro",
+   "data": "2026-09-23",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 54439,
+   "anexo": false,
+   "k": "nu:6ab44f58-7f4a-4dea-a73f-4710f5566f95"
+  },
+  {
+   "id": "mxlxrspj1ma",
+   "cat": "livro",
+   "data": "2026-09-23",
+   "desc": "Aplicação RDB",
+   "c": 57500,
+   "anexo": false,
+   "k": "nu:6ab44f9c-b523-4b94-82ce-6038a1b116d3"
+  },
+  {
+   "id": "mxlxrspjkac",
+   "cat": "livro",
+   "data": "2026-09-24",
+   "desc": "Resgate RDB",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6ab54d11-a4e0-412f-86b3-daf823e42050"
+  },
+  {
+   "id": "mxlxrspjr9t",
+   "cat": "livro",
+   "data": "2026-09-24",
+   "desc": "Resgate RDB",
+   "c": 46000,
+   "anexo": false,
+   "k": "nu:6ab54dd6-07b6-433c-b793-46057a97e704"
+  },
+  {
+   "id": "mxlxrspjxo5",
+   "cat": "livro",
+   "data": "2026-09-24",
+   "desc": "Resgate de empréstimo",
+   "c": 45571,
+   "anexo": false,
+   "k": "nu:6ab56d30-d266-4579-9645-6b6b7aca8a72"
+  },
+  {
+   "id": "mxlxrspj0vv",
+   "cat": "livro",
+   "data": "2026-09-25",
+   "desc": "Resgate RDB",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6ab6b29b-7fee-4284-86c6-dadd09892780"
+  },
+  {
+   "id": "mxlxrspj9bw",
+   "cat": "livro",
+   "data": "2026-09-25",
+   "desc": "Compra no débito - PANIFICADORA PLANALT",
+   "c": 1539,
+   "anexo": false,
+   "k": "nu:6ab6b2aa-3032-4081-99c7-2443d74d5170"
+  },
+  {
+   "id": "mxlxrspjvup",
+   "cat": "livro",
+   "data": "2026-09-25",
+   "desc": "Compra no débito - THULIO PINTO DO AMARAL",
+   "c": 1690,
+   "anexo": false,
+   "k": "nu:6ab70caf-db5f-4dfa-b6a5-8d660d4b2ab7"
+  },
+  {
+   "id": "mxlxrspjaj1",
+   "cat": "livro",
+   "data": "2026-09-26",
+   "desc": "Transferência recebida pelo Pix - CRISTIANA APARECIDA DINIZ PEREIRA - •••.570.226-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 6454 Conta: 49889-7",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:6ab79c6b-3d9e-4fa7-ba19-61ff8340d350"
+  },
+  {
+   "id": "mxlxrspj9ju",
+   "cat": "livro",
+   "data": "2026-09-28",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 72200,
+   "anexo": false,
+   "k": "nu:6aba4115-3916-4bb3-8c63-49caec2da411"
+  },
+  {
+   "id": "mxlxrspjmmr",
+   "cat": "livro",
+   "data": "2026-09-28",
+   "desc": "Resgate RDB",
+   "c": 34900,
+   "anexo": false,
+   "k": "nu:6aba414f-e19f-4c9c-88c8-ec1b19047887"
+  },
+  {
+   "id": "mxlxrspjpv3",
+   "cat": "livro",
+   "data": "2026-09-28",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 129300,
+   "anexo": false,
+   "k": "nu:6aba41b2-3125-4c88-b790-29bc5ea89f0b"
+  },
+  {
+   "id": "mxlxrspj0vs",
+   "cat": "livro",
+   "data": "2026-09-28",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 300,
+   "anexo": false,
+   "k": "nu:6aba420e-e970-4ee3-9c51-72908202e86b"
+  },
+  {
+   "id": "mxlxrspjxay",
+   "cat": "livro",
+   "data": "2026-09-28",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 300,
+   "anexo": false,
+   "k": "nu:6aba420e-e970-4ee3-9c51-72908202e86b:reversal"
+  },
+  {
+   "id": "mxlzpn2et3u",
+   "cat": "livro",
+   "data": "2026-01-01",
+   "desc": "Compra no débito - PADARIA PAMPULHA",
+   "c": 1325,
+   "anexo": false,
+   "k": "nu:695686c1-da4f-40fe-886d-6e63975783fd"
+  },
+  {
+   "id": "mxlzpn2f8ti",
+   "cat": "livro",
+   "data": "2026-01-02",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 5416,
+   "anexo": false,
+   "k": "nu:6957d666-425a-448b-ac39-c8c756639848"
+  },
+  {
+   "id": "mxlzpn2fufr",
+   "cat": "livro",
+   "data": "2026-01-02",
+   "desc": "Compra no débito - POSTO CAMOES",
+   "c": 8000,
+   "anexo": false,
+   "k": "nu:6957e082-63ee-45c0-b278-71b1b0bed748"
+  },
+  {
+   "id": "mxlzpn2fdxg",
+   "cat": "livro",
+   "data": "2026-01-02",
+   "desc": "Transferência recebida pelo Pix - DAYARA DOS REIS ALVES - •••.756.976-•• - BANCO INTER (0077) Agência: 1 Conta: 23417707-1",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6958176a-87de-4bf9-94fe-74be10ee302b"
+  },
+  {
+   "id": "mxlzpn2fsml",
+   "cat": "livro",
+   "data": "2026-01-05",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 13509,
+   "anexo": false,
+   "k": "nu:695bc943-b97b-4352-8d1a-fdbf31239318"
+  },
+  {
+   "id": "mxlzpn2fj2e",
+   "cat": "livro",
+   "data": "2026-01-05",
+   "desc": "Transferência enviada pelo Pix - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 13500,
+   "anexo": false,
+   "k": "nu:695bcf3d-deb1-49c9-9267-89509d943779"
+  },
+  {
+   "id": "mxlzpn2fhtz",
+   "cat": "livro",
+   "data": "2026-01-06",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:695d1703-8194-4b6f-9760-e9c2cfd8d12f"
+  },
+  {
+   "id": "mxlzpn2f72l",
+   "cat": "livro",
+   "data": "2026-01-06",
+   "desc": "Compra no débito - TENTACAO LANCHES",
+   "c": 1825,
+   "anexo": false,
+   "k": "nu:695d183c-ea57-45b7-8400-f3f270b9dab5"
+  },
+  {
+   "id": "mxlzpn2f0ak",
+   "cat": "livro",
+   "data": "2026-01-06",
+   "desc": "Transferência Recebida - Evanildo Lourenço Alves - •••.536.926-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 2600638-5",
+   "c": 3500,
+   "anexo": false,
+   "k": "nu:695d56ff-ceb7-403e-a22a-dd8a9a541eda"
+  },
+  {
+   "id": "mxlzpn2fblu",
+   "cat": "livro",
+   "data": "2026-01-07",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 12754,
+   "anexo": false,
+   "k": "nu:695e7076-3e91-498e-a554-45dffbacc9bb"
+  },
+  {
+   "id": "mxlzpn2fc5f",
+   "cat": "livro",
+   "data": "2026-01-07",
+   "desc": "Compra no débito - POSTO DUBAI",
+   "c": 8000,
+   "anexo": false,
+   "k": "nu:695e70e5-f15a-474b-837e-77ab5e80e6ac"
+  },
+  {
+   "id": "mxlzpn2fls7",
+   "cat": "livro",
+   "data": "2026-01-07",
+   "desc": "Transferência enviada pelo Pix - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 9500,
+   "anexo": false,
+   "k": "nu:695e7244-52df-46c9-b0f4-52150264c6bc"
+  },
+  {
+   "id": "mxlzpn2fqh9",
+   "cat": "livro",
+   "data": "2026-01-09",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 6735,
+   "anexo": false,
+   "k": "nu:696137d8-e063-4b6e-9f8d-c133eeae3296"
+  },
+  {
+   "id": "mxlzpn2f1ii",
+   "cat": "livro",
+   "data": "2026-01-09",
+   "desc": "Transferência enviada pelo Pix - HORNET TECNOLOGIA LTDA - 63.013.792/0001-59 - A55 SCD S.A. (0574) Agência: 1 Conta: 9117-5",
+   "c": 3190,
+   "anexo": false,
+   "k": "nu:696138f1-b464-4a81-8065-4b80e05c7c47"
+  },
+  {
+   "id": "mxlzpn2fs0k",
+   "cat": "livro",
+   "data": "2026-01-10",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 5527,
+   "anexo": false,
+   "k": "nu:69629ef0-a6df-49ed-ad70-f095022d681f"
+  },
+  {
+   "id": "mxlzpn2fnpf",
+   "cat": "livro",
+   "data": "2026-01-10",
+   "desc": "Transferência enviada pelo Pix - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 9149,
+   "anexo": false,
+   "k": "nu:69629f50-5d75-4768-aa24-a445f24d5d2c"
+  },
+  {
+   "id": "mxlzpn2f616",
+   "cat": "livro",
+   "data": "2026-01-11",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6963a856-cdbc-454d-923f-9bacfbeb3a49"
+  },
+  {
+   "id": "mxlzpn2ff1w",
+   "cat": "livro",
+   "data": "2026-01-11",
+   "desc": "Transferência enviada pelo Pix - CAIXA INSTANTANEA S.A. - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6963a873-1310-4def-a4b6-ad7c17a2ff5e"
+  },
+  {
+   "id": "mxlzpn2fc0z",
+   "cat": "livro",
+   "data": "2026-01-13",
+   "desc": "Débito em conta",
+   "c": 6496,
+   "anexo": false,
+   "k": "nu:69668b1e-5569-4268-8599-3fb5d897022d"
+  },
+  {
+   "id": "mxlzpn2fd45",
+   "cat": "livro",
+   "data": "2026-01-13",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 9897,
+   "anexo": false,
+   "k": "nu:69669926-84b6-4ca8-94a7-842fd1925df8"
+  },
+  {
+   "id": "mxlzpn2f28m",
+   "cat": "livro",
+   "data": "2026-01-15",
+   "desc": "Transferência recebida pelo Pix - RONALDO ANDRADE DE MACEDO - •••.393.826-•• - BCO DO BRASIL S.A. (0001) Agência: 1584 Conta: 14975-6",
+   "c": 618635,
+   "anexo": false,
+   "k": "nu:69694689-02b8-469b-815f-d34cbfce35b7"
+  },
+  {
+   "id": "mxlzpn2fifd",
+   "cat": "livro",
+   "data": "2026-01-15",
+   "desc": "Pagamento de fatura",
+   "c": 128590,
+   "anexo": false,
+   "k": "nu:6969656b-6a05-4b56-864d-005687ef48f9"
+  },
+  {
+   "id": "mxlzpn2fnl9",
+   "cat": "livro",
+   "data": "2026-01-15",
+   "desc": "Transferência enviada pelo Pix - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 194200,
+   "anexo": false,
+   "k": "nu:69696637-ac42-4572-be04-77b8609b5484"
+  },
+  {
+   "id": "mxlzpn2fu9d",
+   "cat": "livro",
+   "data": "2026-01-15",
+   "desc": "Transferência enviada pelo Pix - Maria da Gloria de Lima - •••.686.606-•• - CAIXA ECONOMICA FEDERAL (0104) Agência: 93 Conta: 764551018-9",
+   "c": 96000,
+   "anexo": false,
+   "k": "nu:69696718-dbe3-4aaf-ab5a-f1cad59ff1f1"
+  },
+  {
+   "id": "mxlzpn2fx4l",
+   "cat": "livro",
+   "data": "2026-01-15",
+   "desc": "Resgate de empréstimo",
+   "c": 48281,
+   "anexo": false,
+   "k": "nu:6969673d-faf4-44f0-9c63-194e93b6d5d5"
+  },
+  {
+   "id": "mxlzpn2freg",
+   "cat": "livro",
+   "data": "2026-01-15",
+   "desc": "Transferência enviada pelo Pix - Claro - 40.432.544/0001-47 - CLARO PAY S.A. IP Agência: 1 Conta: 1872704-2",
+   "c": 33887,
+   "anexo": false,
+   "k": "nu:69696be3-6cbe-437e-b7d9-1e5e052b9c2f"
+  },
+  {
+   "id": "mxlzpn2fqdw",
+   "cat": "livro",
+   "data": "2026-01-17",
+   "desc": "Compra no débito - ANALICE BUFFET",
+   "c": 2648,
+   "anexo": false,
+   "k": "nu:696bc778-0158-4371-9635-9454a90148fc"
+  },
+  {
+   "id": "mxlzpn2gaa5",
+   "cat": "livro",
+   "data": "2026-01-18",
+   "desc": "Compra no débito - PANIFICADORA PLANALT",
+   "c": 1925,
+   "anexo": false,
+   "k": "nu:696cdd89-63a7-4152-8d64-e3ed2ddf7377"
+  },
+  {
+   "id": "mxlzpn2gauv",
+   "cat": "livro",
+   "data": "2026-01-19",
+   "desc": "Compra no débito - Indigo",
+   "c": 2100,
+   "anexo": false,
+   "k": "nu:696e821c-eb71-45a3-8bba-d80d3118323d"
+  },
+  {
+   "id": "mxlzpn2gvzr",
+   "cat": "livro",
+   "data": "2026-01-20",
+   "desc": "Compra no débito - EMPADAS SANTA EFIGENIA",
+   "c": 1390,
+   "anexo": false,
+   "k": "nu:696fbdc2-4ba6-4176-941e-e29ff955069f"
+  },
+  {
+   "id": "mxlzpn2g8e6",
+   "cat": "livro",
+   "data": "2026-01-21",
+   "desc": "Transferência enviada pelo Pix - Samuel Lima Diniz - •••.507.906-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 41577551-2",
+   "c": 44600,
+   "anexo": false,
+   "k": "nu:69715f71-3a89-4300-a11c-536e37cf5987"
+  },
+  {
+   "id": "mxlzpn2g25s",
+   "cat": "pensao",
+   "data": "2026-01-21",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:69715f93-33e8-4c7f-98a1-be39bd89f283"
+  },
+  {
+   "id": "mxlzpn2gou2",
+   "cat": "livro",
+   "data": "2026-01-22",
+   "desc": "Transferência enviada pelo Pix - RUTENELHA FERNANDES MARTINS - •••.404.366-•• - BANCO INTER (0077) Agência: 1 Conta: 24546937-0",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:69729e4e-2ee9-49a9-9457-cfda8cc0894f"
+  },
+  {
+   "id": "mxlzpn2gh0h",
+   "cat": "livro",
+   "data": "2026-01-23",
+   "desc": "Crédito em conta",
+   "c": 10,
+   "anexo": false,
+   "k": "nu:69736537-d9a3-41db-a7f6-be2bcf85c2d2"
+  },
+  {
+   "id": "mxlzpn2gl5o",
+   "cat": "pensao",
+   "data": "2026-01-23",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:69739f7b-1754-4e6c-a056-80e40948cee0"
+  },
+  {
+   "id": "mxlzpn2g45r",
+   "cat": "livro",
+   "data": "2026-01-23",
+   "desc": "Compra no débito - MP *LANCHAI",
+   "c": 900,
+   "anexo": false,
+   "k": "nu:6973b150-3259-40bd-98a3-8e48004b6c35"
+  },
+  {
+   "id": "mxlzpn2g86a",
+   "cat": "livro",
+   "data": "2026-01-23",
+   "desc": "Compra no débito - PADARIA PADUA I",
+   "c": 1435,
+   "anexo": false,
+   "k": "nu:6973ca28-72dd-46f6-9da3-e852775290bd"
+  },
+  {
+   "id": "mxlzpn2g6t7",
+   "cat": "livro",
+   "data": "2026-01-23",
+   "desc": "Compra no débito - UBERABA SUPERMERCADOS",
+   "c": 4162,
+   "anexo": false,
+   "k": "nu:6973e7b6-f646-45df-be91-6cba4579afb8"
+  },
+  {
+   "id": "mxlzpn2gir2",
+   "cat": "livro",
+   "data": "2026-01-24",
+   "desc": "Compra no débito - POSTO ESTACAO BH LTDA",
+   "c": 7200,
+   "anexo": false,
+   "k": "nu:69753694-b95f-4071-9112-4feddec588e1"
+  },
+  {
+   "id": "mxlzpn2girg",
+   "cat": "livro",
+   "data": "2026-01-24",
+   "desc": "Compra no débito - MIXPAO",
+   "c": 1890,
+   "anexo": false,
+   "k": "nu:69753dac-300a-424f-8c8f-f84a3543aa42"
+  },
+  {
+   "id": "mxlzpn2gujj",
+   "cat": "livro",
+   "data": "2026-01-25",
+   "desc": "Compra no débito - MP *VIAMEL",
+   "c": 1500,
+   "anexo": false,
+   "k": "nu:69763db6-a817-434b-a52c-e503c7daabd2"
+  },
+  {
+   "id": "mxlzpn2g8fq",
+   "cat": "livro",
+   "data": "2026-01-25",
+   "desc": "Compra no débito - MIXPAO",
+   "c": 1600,
+   "anexo": false,
+   "k": "nu:69766931-82c7-4f2d-8717-3c721e5d67fc"
+  },
+  {
+   "id": "mxlzpn2gvd0",
+   "cat": "livro",
+   "data": "2026-01-26",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 48467,
+   "anexo": false,
+   "k": "nu:69776bbc-a7d5-41a9-8f00-4802a8de59b1"
+  },
+  {
+   "id": "mxlzpn2gvwu",
+   "cat": "livro",
+   "data": "2026-01-26",
+   "desc": "Aplicação RDB",
+   "c": 900,
+   "anexo": false,
+   "k": "nu:69777406-58ec-4d12-8fb6-2aae229407ea"
+  },
+  {
+   "id": "mxlzpn2g6xj",
+   "cat": "livro",
+   "data": "2026-01-27",
+   "desc": "Compra no débito - PADARIA FLORIDA",
+   "c": 1975,
+   "anexo": false,
+   "k": "nu:6978f030-2948-435c-b9a4-684e66b47f3a"
+  },
+  {
+   "id": "mxlzpn2g2wm",
+   "cat": "livro",
+   "data": "2026-01-28",
+   "desc": "Compra no débito - AURORA",
+   "c": 1672,
+   "anexo": false,
+   "k": "nu:697a2723-928a-42f6-af59-337949a97de1"
+  },
+  {
+   "id": "mxlzpn2gpdm",
+   "cat": "livro",
+   "data": "2026-01-29",
+   "desc": "Compra no débito - PADUA PADARIA",
+   "c": 2815,
+   "anexo": false,
+   "k": "nu:697b7f51-5485-493e-95d3-ca907446121a"
+  },
+  {
+   "id": "mxlzpn2gjdl",
+   "cat": "livro",
+   "data": "2026-01-30",
+   "desc": "Compra no débito - PADARIA FLORIDA",
+   "c": 670,
+   "anexo": false,
+   "k": "nu:697cd019-819c-497a-b456-e349439f9174"
+  },
+  {
+   "id": "mxlzpn2gnjc",
+   "cat": "livro",
+   "data": "2026-01-31",
+   "desc": "Compra no débito - PADARIA*PANIFICADORA",
+   "c": 2285,
+   "anexo": false,
+   "k": "nu:697e5210-b012-486f-afd4-880baae0d41d"
+  },
+  {
+   "id": "mxlzpn2gfzx",
+   "cat": "livro",
+   "data": "2026-01-31",
+   "desc": "Crédito em conta",
+   "c": 57500,
+   "anexo": false,
+   "k": "nu:697e8504-141c-4ef2-8066-75e8e296b736"
+  },
+  {
+   "id": "mxlzpn2gur2",
+   "cat": "livro",
+   "data": "2026-01-31",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 55918,
+   "anexo": false,
+   "k": "nu:697e8584-8869-4da5-8c20-266220ebcc13"
+  },
+  {
+   "id": "mxlzpn2gocs",
+   "cat": "outras",
+   "data": "2026-01-31",
+   "desc": "Transferência recebida pelo Pix - ROGERIO DE PADUA DINIZ - •••.156.526-•• - 99PAY IP S.A. (0769) Agência: 1 Conta: 11964174-7",
+   "c": 23774,
+   "anexo": false,
+   "k": "nu:697e861b-c0b5-4860-9859-0f8edbfcacd6"
+  },
+  {
+   "id": "mxlzpn2gal2",
+   "cat": "livro",
+   "data": "2026-01-31",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 175820,
+   "anexo": false,
+   "k": "nu:697e868b-6670-4195-b2a7-391278e8d857"
+  },
+  {
+   "id": "mxlzsg0wy37",
+   "cat": "livro",
+   "data": "2026-03-01",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 1500,
+   "anexo": false,
+   "k": "nu:69a4a9ab-b26e-478d-8f77-51352cbc448f"
+  },
+  {
+   "id": "mxlzsg0wujy",
+   "cat": "livro",
+   "data": "2026-03-01",
+   "desc": "Compra no débito - Araujo Loja",
+   "c": 2423,
+   "anexo": false,
+   "k": "nu:69a4a9f1-e49b-4d33-a569-5226c6d6f23f"
+  },
+  {
+   "id": "mxlzsg0wt79",
+   "cat": "livro",
+   "data": "2026-03-02",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 2500,
+   "anexo": false,
+   "k": "nu:69a5f628-3d49-40c1-b0dd-f164db80e666"
+  },
+  {
+   "id": "mxlzsg0wzly",
+   "cat": "livro",
+   "data": "2026-03-03",
+   "desc": "Compra no débito - MG CONVENIENCIA LTDA",
+   "c": 2649,
+   "anexo": false,
+   "k": "nu:69a6e055-7d1d-4b60-9ca0-cc81fab1277f"
+  },
+  {
+   "id": "mxlzsg0wgd0",
+   "cat": "livro",
+   "data": "2026-03-03",
+   "desc": "Compra no débito - CONFEITTUS",
+   "c": 3450,
+   "anexo": false,
+   "k": "nu:69a71dea-4b46-47f1-b71f-680810e31aea"
+  },
+  {
+   "id": "mxlzsg0w4tm",
+   "cat": "livro",
+   "data": "2026-03-03",
+   "desc": "Transferência enviada pelo Pix - CAIXA INSTANTANEA S.A. - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:69a73e1a-cb00-4f61-acdf-612f73630bbb"
+  },
+  {
+   "id": "mxlzsg0w0v9",
+   "cat": "livro",
+   "data": "2026-03-04",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:69a8011e-883d-400a-85c8-ae9ffbf99157"
+  },
+  {
+   "id": "mxlzsg0wshp",
+   "cat": "livro",
+   "data": "2026-03-04",
+   "desc": "Transferência enviada pelo Pix - RACHEL BUENO DE CASTILHO (Transferência enviada)",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:69a831f9-e980-455f-8ac3-d3ac52d857a9"
+  },
+  {
+   "id": "mxlzsg0w2te",
+   "cat": "livro",
+   "data": "2026-03-04",
+   "desc": "Compra no débito - POSTO CAMOES",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:69a83c8a-54a2-44da-b83f-f88a402b512e"
+  },
+  {
+   "id": "mxlzsg0wys0",
+   "cat": "livro",
+   "data": "2026-03-04",
+   "desc": "Compra no débito - POSTO BRUNINHA",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:69a83e45-335f-4a9f-9495-4e030c76c400"
+  },
+  {
+   "id": "mxlzsg0wamq",
+   "cat": "livro",
+   "data": "2026-03-04",
+   "desc": "Compra no débito - 63084105Paulina",
+   "c": 858,
+   "anexo": false,
+   "k": "nu:69a8976c-0f8b-4df8-92a5-762a100cd60f"
+  },
+  {
+   "id": "mxlzsg0w8ho",
+   "cat": "livro",
+   "data": "2026-03-04",
+   "desc": "Depósito de empréstimo",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:69a8b7dc-3950-4f8c-8edd-c8013d219e60"
+  },
+  {
+   "id": "mxlzsg0wp4y",
+   "cat": "livro",
+   "data": "2026-03-04",
+   "desc": "Compra no débito - SUPERMERCADO BH",
+   "c": 12700,
+   "anexo": false,
+   "k": "nu:69a8bff7-7f51-41f3-88c7-2ee3eabaa787"
+  },
+  {
+   "id": "mxlzsg0xp3e",
+   "cat": "pensao",
+   "data": "2026-03-05",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69a944e6-89ef-44bc-a090-01bb6fd59d85"
+  },
+  {
+   "id": "mxlzsg0xj0h",
+   "cat": "livro",
+   "data": "2026-03-05",
+   "desc": "Compra no débito - EmporioDoFrango",
+   "c": 2300,
+   "anexo": false,
+   "k": "nu:69a9ad02-25a7-4997-a719-775335d85bf8"
+  },
+  {
+   "id": "mxlzsg0xe7l",
+   "cat": "livro",
+   "data": "2026-03-05",
+   "desc": "Transferência enviada pelo Pix - CAIXA INSTANTANEA S.A. - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:69a9d069-56cc-4b61-aabd-4044b2775bde"
+  },
+  {
+   "id": "mxlzsg0x12y",
+   "cat": "livro",
+   "data": "2026-03-06",
+   "desc": "Compra no débito - MG CONVENIENCIA LTDA",
+   "c": 1749,
+   "anexo": false,
+   "k": "nu:69ab121b-5066-4fb1-bcc6-781cb2b68f47"
+  },
+  {
+   "id": "mxlzsg0xd1y",
+   "cat": "livro",
+   "data": "2026-03-07",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 200000,
+   "anexo": false,
+   "k": "nu:69ac1242-1c96-421b-ac6e-c17f368195df"
+  },
+  {
+   "id": "mxlzsg0xuwn",
+   "cat": "livro",
+   "data": "2026-03-07",
+   "desc": "Pagamento de fatura",
+   "c": 170375,
+   "anexo": false,
+   "k": "nu:69ac125b-5e2f-469c-8c49-7423ef84cfb5"
+  },
+  {
+   "id": "mxlzsg0xldy",
+   "cat": "livro",
+   "data": "2026-03-07",
+   "desc": "Transferência enviada pelo Pix - MULTIDISPLAY COMERCIO E SERVICOS TECNOLOGICOS LTDA. - 04.193.879/0001-96 - BCO ARBI S.A. (0213) Agência: 1 Conta: 320615-4",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69ac4525-889c-4449-a4c7-a53a97b0d9e6"
+  },
+  {
+   "id": "mxlzsg0xbdo",
+   "cat": "livro",
+   "data": "2026-03-07",
+   "desc": "Compra no débito - PADARIA SANTA MONICA",
+   "c": 1450,
+   "anexo": false,
+   "k": "nu:69ac70f8-936c-42a5-88a3-69dbb4aa6f2e"
+  },
+  {
+   "id": "mxlzsg0xv8b",
+   "cat": "livro",
+   "data": "2026-03-07",
+   "desc": "Compra no débito - MARIA GERUSIA DE MORAI",
+   "c": 1150,
+   "anexo": false,
+   "k": "nu:69aca899-3373-4670-93ff-27b816d04eff"
+  },
+  {
+   "id": "mxlzsg0xa80",
+   "cat": "livro",
+   "data": "2026-03-08",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1495,
+   "anexo": false,
+   "k": "nu:69ad8232-e8a4-4b03-95ec-e02ad29cf040"
+  },
+  {
+   "id": "mxlzsg0x9rh",
+   "cat": "livro",
+   "data": "2026-03-08",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1695,
+   "anexo": false,
+   "k": "nu:69ad89d1-24c3-4635-8067-514ffe02ae2d"
+  },
+  {
+   "id": "mxlzsg0x9vo",
+   "cat": "livro",
+   "data": "2026-03-08",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1595,
+   "anexo": false,
+   "k": "nu:69ae0093-1816-4a47-927b-106d095cdf95"
+  },
+  {
+   "id": "mxlzsg0xszh",
+   "cat": "livro",
+   "data": "2026-03-09",
+   "desc": "Compra no débito - 63084105Paulina",
+   "c": 2356,
+   "anexo": false,
+   "k": "nu:69ae9e71-ef0c-4d4b-a069-1be32b7e4888"
+  },
+  {
+   "id": "mxlzsg0xe1q",
+   "cat": "livro",
+   "data": "2026-03-09",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 16018,
+   "anexo": false,
+   "k": "nu:69aec806-0464-4717-8344-75d01755cd59"
+  },
+  {
+   "id": "mxlzsg0x732",
+   "cat": "livro",
+   "data": "2026-03-10",
+   "desc": "Compra no débito - 61217973Gigiane",
+   "c": 6000,
+   "anexo": false,
+   "k": "nu:69b02130-824d-4eb3-918c-ba53eb7f8df5"
+  },
+  {
+   "id": "mxlzsg0x0ns",
+   "cat": "livro",
+   "data": "2026-03-10",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 69715,
+   "anexo": false,
+   "k": "nu:69b056fa-4100-421e-8d03-d7906077c68b"
+  },
+  {
+   "id": "mxlzsg0xaou",
+   "cat": "livro",
+   "data": "2026-03-10",
+   "desc": "Transferência enviada pelo Pix - Maria da Gloria de Lima - •••.686.606-•• - CAIXA ECONOMICA FEDERAL (0104) Agência: 93 Conta: 764551018-9",
+   "c": 81541,
+   "anexo": false,
+   "k": "nu:69b0573f-592f-4251-8767-5234f9a74cde"
+  },
+  {
+   "id": "mxlzsg0xkpg",
+   "cat": "livro",
+   "data": "2026-03-10",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:69b058a8-d928-4f59-b4a9-6273af99a68b"
+  },
+  {
+   "id": "mxlzsg0xf1b",
+   "cat": "pensao",
+   "data": "2026-03-10",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:69b058a8-d928-4f59-b4a9-6273af99a68b:reversal"
+  },
+  {
+   "id": "mxlzsg0xghi",
+   "cat": "outras",
+   "data": "2026-03-10",
+   "desc": "Transferência recebida pelo Pix - ROGERIO DE PADUA DINIZ - •••.156.526-•• - 99PAY IP S.A. (0769) Agência: 1 Conta: 11964174-7",
+   "c": 4170,
+   "anexo": false,
+   "k": "nu:69b058ff-96a5-42a9-9eb1-5e3e27e493b2"
+  },
+  {
+   "id": "mxlzsg0xlst",
+   "cat": "livro",
+   "data": "2026-03-10",
+   "desc": "Transferência enviada pelo Pix - Pagar Me Pagamentos - 18.727.053/0001-74 - STONE IP S.A. (0197) Agência: 1 Conta: 16714636-4",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:69b05938-f863-467a-8554-99610f71bd24"
+  },
+  {
+   "id": "mxlzsg0xha0",
+   "cat": "livro",
+   "data": "2026-03-10",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 7086,
+   "anexo": false,
+   "k": "nu:69b0722c-e7b6-4416-9fb4-9459a9a642e9"
+  },
+  {
+   "id": "mxlzsg0xjnc",
+   "cat": "outras",
+   "data": "2026-03-10",
+   "desc": "Transferência recebida pelo Pix - ROGERIO DE PADUA DINIZ - •••.156.526-•• - 99PAY IP S.A. (0769) Agência: 1 Conta: 11964174-7",
+   "c": 3450,
+   "anexo": false,
+   "k": "nu:69b0728a-7560-4381-af86-4559d3ff696a"
+  },
+  {
+   "id": "mxlzsg0xcf4",
+   "cat": "livro",
+   "data": "2026-03-10",
+   "desc": "Compra no débito - POSTO ESTACAO BH LTDA",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:69b074c3-6524-46d0-ac6e-a8eefb108e21"
+  },
+  {
+   "id": "mxlzsg0xt0f",
+   "cat": "livro",
+   "data": "2026-03-10",
+   "desc": "Transferência recebida pelo Pix - RONALDO ANDRADE DE MACEDO - •••.393.826-•• - BCO DO BRASIL S.A. (0001) Agência: 1584 Conta: 14975-6",
+   "c": 44800,
+   "anexo": false,
+   "k": "nu:69b07763-fb8c-4dec-bb7c-4df49628803b"
+  },
+  {
+   "id": "mxlzsg0x78w",
+   "cat": "livro",
+   "data": "2026-03-10",
+   "desc": "Transferência enviada pelo Pix - Claro - 40.432.544/0001-47 - CLARO PAY S.A. IP Agência: 1 Conta: 1872704-2",
+   "c": 34149,
+   "anexo": false,
+   "k": "nu:69b0794e-b2fd-450f-972c-3afe84dfcf4b"
+  },
+  {
+   "id": "mxlzsg0xp10",
+   "cat": "livro",
+   "data": "2026-03-10",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 5628,
+   "anexo": false,
+   "k": "nu:69b08761-2c58-41b1-b2ca-af6484b77dc0"
+  },
+  {
+   "id": "mxlzsg0x2m9",
+   "cat": "livro",
+   "data": "2026-03-11",
+   "desc": "Compra de FII - VGHF11",
+   "c": 1429,
+   "anexo": false,
+   "k": "nu:69b15bc3-b490-4e4d-821e-364015845ab4"
+  },
+  {
+   "id": "mxlzsg0x68u",
+   "cat": "livro",
+   "data": "2026-03-11",
+   "desc": "Compra de FII - VGHF11",
+   "c": 16,
+   "anexo": false,
+   "k": "nu:69b169af-0bbf-4f68-bf5f-d6778c5ce5bc"
+  },
+  {
+   "id": "mxlzsg0xq76",
+   "cat": "livro",
+   "data": "2026-03-11",
+   "desc": "Compra no débito - BURGER KING",
+   "c": 4790,
+   "anexo": false,
+   "k": "nu:69b17d05-b15b-41e0-a32f-a37199aea575"
+  },
+  {
+   "id": "mxlzsg0xiq2",
+   "cat": "livro",
+   "data": "2026-03-12",
+   "desc": "Crédito em conta",
+   "c": 1,
+   "anexo": false,
+   "k": "nu:69b2ae02-e2d4-4337-bd15-aa8463cb26aa"
+  },
+  {
+   "id": "mxlzsg0xbae",
+   "cat": "livro",
+   "data": "2026-03-16",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 12610,
+   "anexo": false,
+   "k": "nu:69b7ec46-d410-48dd-b475-d3b84fa75b8f"
+  },
+  {
+   "id": "mxlzsg0xjyf",
+   "cat": "livro",
+   "data": "2026-03-16",
+   "desc": "Transferência enviada pelo Pix - GILMAR EDUARDO MOREIRA - •••.874.976-•• - CAIXA ECONOMICA FEDERAL (0104) Agência: 90 Conta: 3701000000597078178-5",
+   "c": 400,
+   "anexo": false,
+   "k": "nu:69b80147-9563-4815-8e5e-bd6adfda4627"
+  },
+  {
+   "id": "mxlzsg0x8vj",
+   "cat": "livro",
+   "data": "2026-03-16",
+   "desc": "Transferência enviada pelo Pix - INOVA SOLUCOES EM TECNOLOGIA E GESTAO LTDA - 22.368.937/0001-57 - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 34504318-6",
+   "c": 495,
+   "anexo": false,
+   "k": "nu:69b846fd-472c-4ae5-89cc-3524afefce79"
+  },
+  {
+   "id": "mxlzsg0xask",
+   "cat": "livro",
+   "data": "2026-03-16",
+   "desc": "Compra no débito - LucianoRibeiroDos",
+   "c": 1500,
+   "anexo": false,
+   "k": "nu:69b84997-07b2-4ed5-9d2a-71b194e360fb"
+  },
+  {
+   "id": "mxlzsg0xm6z",
+   "cat": "livro",
+   "data": "2026-03-16",
+   "desc": "Transferência enviada pelo Pix - DROGARIA ARAUJO S A - 17.256.512/0001-16 - BCO BRADESCO S.A. (0237) Agência: 3484 Conta: 2050-8",
+   "c": 1599,
+   "anexo": false,
+   "k": "nu:69b84fe6-be7f-44b4-bb03-c6f77f760d33"
+  },
+  {
+   "id": "mxlzsg0xzv4",
+   "cat": "pensao",
+   "data": "2026-03-17",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:69b95444-af4a-44c5-96ad-1e840fc1a993"
+  },
+  {
+   "id": "mxlzsg0xg39",
+   "cat": "livro",
+   "data": "2026-03-17",
+   "desc": "Compra no débito - UBERABA SUPERMERCADOS",
+   "c": 3521,
+   "anexo": false,
+   "k": "nu:69b9a9b1-3b5a-4314-87da-04080a3c167c"
+  },
+  {
+   "id": "mxlzsg0xmoo",
+   "cat": "pensao",
+   "data": "2026-03-17",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69b9f7ef-79e3-4575-bc73-5dfba0bb4364"
+  },
+  {
+   "id": "mxlzsg0x0c0",
+   "cat": "livro",
+   "data": "2026-03-18",
+   "desc": "Reembolso recebido pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69bab5fc-9ce9-41da-b2b1-caaf2357598b"
+  },
+  {
+   "id": "mxlzsg0xvxr",
+   "cat": "livro",
+   "data": "2026-03-19",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 30000,
+   "anexo": false,
+   "k": "nu:69bc2028-d102-4ccd-b4aa-da98b499dad5"
+  },
+  {
+   "id": "mxlzsg0x772",
+   "cat": "livro",
+   "data": "2026-03-19",
+   "desc": "Transferência enviada pelo Pix - Ana Lucia Rocha Bicalho - •••.137.446-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 77801298-2",
+   "c": 30000,
+   "anexo": false,
+   "k": "nu:69bc2028-d102-4ccd-b4aa-da98b499dad5:reversal"
+  },
+  {
+   "id": "mxlzsg0xwgl",
+   "cat": "livro",
+   "data": "2026-03-21",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 1725,
+   "anexo": false,
+   "k": "nu:69bed8be-82a6-4649-90f1-34f7973085e4"
+  },
+  {
+   "id": "mxlzsg0xbsa",
+   "cat": "livro",
+   "data": "2026-03-22",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 788,
+   "anexo": false,
+   "k": "nu:69c0463e-106a-404a-8007-9e2d53810ad3"
+  },
+  {
+   "id": "mxlzsg0x6qn",
+   "cat": "livro",
+   "data": "2026-03-25",
+   "desc": "Crédito em conta",
+   "c": 10,
+   "anexo": false,
+   "k": "nu:69c3b457-be69-46de-9c3f-ef8e3ff07a33"
+  },
+  {
+   "id": "mxlzsg0xjyz",
+   "cat": "livro",
+   "data": "2026-03-27",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 5633,
+   "anexo": false,
+   "k": "nu:69c68811-0258-4e91-848d-7accaa3d7eeb"
+  },
+  {
+   "id": "mxlzsg0x1bb",
+   "cat": "livro",
+   "data": "2026-03-27",
+   "desc": "Compra no débito - POSTO BRUNINHA",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:69c68e76-65bc-43f5-a514-9dd9ae46fee3"
+  },
+  {
+   "id": "mxlzsg0x0nh",
+   "cat": "livro",
+   "data": "2026-03-27",
+   "desc": "Compra no débito - NicolySantos",
+   "c": 1950,
+   "anexo": false,
+   "k": "nu:69c6f480-f98a-4c08-bf2e-499ac89005d4"
+  },
+  {
+   "id": "mxlzsg0yxlt",
+   "cat": "livro",
+   "data": "2026-03-28",
+   "desc": "Compra no débito - PANIFICADORA PORTUGAL",
+   "c": 1350,
+   "anexo": false,
+   "k": "nu:69c7cc18-9f28-47a6-8f97-f939eb5f9a44"
+  },
+  {
+   "id": "mxlzsg0ytp7",
+   "cat": "livro",
+   "data": "2026-03-28",
+   "desc": "Compra no débito - CONFEITTUS",
+   "c": 300,
+   "anexo": false,
+   "k": "nu:69c80028-06e0-4447-835a-309a4a31ae96"
+  },
+  {
+   "id": "mxlzsg0yo05",
+   "cat": "livro",
+   "data": "2026-03-29",
+   "desc": "Compra no débito - SenhorAsia",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:69c94f23-dc6c-4401-bdf3-dd52de8fc3d9"
+  },
+  {
+   "id": "mxlzsg0y8u1",
+   "cat": "livro",
+   "data": "2026-03-30",
+   "desc": "Transferência enviada pelo Pix - INOVA SOLUCOES EM TECNOLOGIA E GESTAO LTDA - 22.368.937/0001-57 - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 34504318-6",
+   "c": 495,
+   "anexo": false,
+   "k": "nu:69ca7ba3-b190-475a-a5ab-a1565633546c"
+  },
+  {
+   "id": "mxlzsg0ymsz",
+   "cat": "livro",
+   "data": "2026-03-30",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 2763,
+   "anexo": false,
+   "k": "nu:69ca9c96-64cb-4f97-a23a-86acf5d25580"
+  },
+  {
+   "id": "mxlzsg0yiiw",
+   "cat": "livro",
+   "data": "2026-03-31",
+   "desc": "Compra no débito - MG CONVENIENCIA LTDA",
+   "c": 1350,
+   "anexo": false,
+   "k": "nu:69cbe52f-6846-42cd-9f77-71d275b8fca9"
+  },
+  {
+   "id": "mxlzsg0yvrc",
+   "cat": "livro",
+   "data": "2026-03-31",
+   "desc": "Compra no débito - CHARME SORVETERIA",
+   "c": 848,
+   "anexo": false,
+   "k": "nu:69cbf3b0-62ae-4e54-af7f-9b2ec52028a8"
+  },
+  {
+   "id": "mxlzukiyih8",
+   "cat": "livro",
+   "data": "2026-04-05",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 5319,
+   "anexo": false,
+   "k": "nu:69d293fe-66cd-4a28-98bc-93a553ff8c04"
+  },
+  {
+   "id": "mxlzukiy3b8",
+   "cat": "livro",
+   "data": "2026-04-05",
+   "desc": "Compra no débito - POSTO BRUNINHA",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:69d29861-881d-4459-abd6-7576b5632834"
+  },
+  {
+   "id": "mxlzukiyy9m",
+   "cat": "livro",
+   "data": "2026-04-06",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 7688,
+   "anexo": false,
+   "k": "nu:69d3a087-a408-4b49-a138-8e280fc868f7"
+  },
+  {
+   "id": "mxlzukiy6ry",
+   "cat": "livro",
+   "data": "2026-04-06",
+   "desc": "Aplicação RDB",
+   "c": 8300,
+   "anexo": false,
+   "k": "nu:69d3d217-fbb1-482e-8356-0456b3c072c8"
+  },
+  {
+   "id": "mxlzukiyzu9",
+   "cat": "outras",
+   "data": "2026-04-06",
+   "desc": "Resgate RDB",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69d3e061-34e4-48ae-9b40-e61036005a51"
+  },
+  {
+   "id": "mxlzukiy01c",
+   "cat": "livro",
+   "data": "2026-04-06",
+   "desc": "Compra no débito - MG CONVENIENCIA LTDA",
+   "c": 1749,
+   "anexo": false,
+   "k": "nu:69d3e0a9-3083-4120-b220-204d887515ac"
+  },
+  {
+   "id": "mxlzukiydt6",
+   "cat": "outras",
+   "data": "2026-04-06",
+   "desc": "Resgate RDB",
+   "c": 2500,
+   "anexo": false,
+   "k": "nu:69d3f7b4-90f8-497b-8934-d82dfd2e0cb1"
+  },
+  {
+   "id": "mxlzukiy7za",
+   "cat": "livro",
+   "data": "2026-04-06",
+   "desc": "Transferência enviada pelo Pix - MULTIDISPLAY COMERCIO E SERVICOS TECNOLOGICOS LTDA. - 04.193.879/0001-96 - BCO ARBI S.A. (0213) Agência: 1 Conta: 320615-4",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69d3f7cc-3c78-4e4f-996d-6d5c47a02a91"
+  },
+  {
+   "id": "mxlzukiy9mf",
+   "cat": "outras",
+   "data": "2026-04-06",
+   "desc": "Resgate RDB",
+   "c": 3800,
+   "anexo": false,
+   "k": "nu:69d401bf-6991-4b9f-a2ce-d011956981b2"
+  },
+  {
+   "id": "mxlzukiybcd",
+   "cat": "livro",
+   "data": "2026-04-06",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:69d4290c-3366-41a0-99d6-08548ff55487"
+  },
+  {
+   "id": "mxlzukiy7ke",
+   "cat": "livro",
+   "data": "2026-04-08",
+   "desc": "Transferência enviada pelo Pix - INOVA SOLUCOES EM TECNOLOGIA E GESTAO LTDA - 22.368.937/0001-57 - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 34504318-6",
+   "c": 990,
+   "anexo": false,
+   "k": "nu:69d63d4f-006a-4b69-b6c7-8e57226f273f"
+  },
+  {
+   "id": "mxlzukiyurv",
+   "cat": "livro",
+   "data": "2026-04-08",
+   "desc": "Crédito em conta",
+   "c": 14,
+   "anexo": false,
+   "k": "nu:69d6684c-df79-48ba-94ea-fdbc43853a27"
+  },
+  {
+   "id": "mxlzukiy96m",
+   "cat": "livro",
+   "data": "2026-04-09",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 7246,
+   "anexo": false,
+   "k": "nu:69d7e349-5d6a-46c9-a48e-4174629e585a"
+  },
+  {
+   "id": "mxlzukiy2j3",
+   "cat": "livro",
+   "data": "2026-04-09",
+   "desc": "Transferência enviada pelo Pix - EBANX - 13.236.697/0001-46 - EBANX IP LTDA. (0383) Agência: 1 Conta: 1000035761-5",
+   "c": 3590,
+   "anexo": false,
+   "k": "nu:69d7e36c-152e-4b5b-a439-3a4e95ab38f6"
+  },
+  {
+   "id": "mxlzukiy1t3",
+   "cat": "livro",
+   "data": "2026-04-09",
+   "desc": "Transferência enviada pelo Pix - CAIXA INSTANTANEA S.A. - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:69d8160a-4ed8-47fb-bda4-e3059389d612"
+  },
+  {
+   "id": "mxlzukiy62t",
+   "cat": "livro",
+   "data": "2026-04-10",
+   "desc": "Transferência enviada pelo Pix - Pagar Me Pagamentos - 18.727.053/0001-74 - STONE IP S.A. (0197) Agência: 1 Conta: 16714636-4",
+   "c": 1760,
+   "anexo": false,
+   "k": "nu:69d90cf9-d24b-49cd-b82f-2fdb7ed4f713"
+  },
+  {
+   "id": "mxlzukiyvkk",
+   "cat": "livro",
+   "data": "2026-04-10",
+   "desc": "Compra no débito - MG CONVENIENCIA LTDA",
+   "c": 1749,
+   "anexo": false,
+   "k": "nu:69d91506-8594-4b51-bc9c-7f75caca2347"
+  },
+  {
+   "id": "mxlzukiy7j3",
+   "cat": "livro",
+   "data": "2026-04-10",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 200000,
+   "anexo": false,
+   "k": "nu:69d98664-8ad7-4674-906c-b76653b4f99f"
+  },
+  {
+   "id": "mxlzukiy5pg",
+   "cat": "livro",
+   "data": "2026-04-10",
+   "desc": "Pagamento de fatura",
+   "c": 160865,
+   "anexo": false,
+   "k": "nu:69d98681-49d2-48dd-83d8-f0decd16623f"
+  },
+  {
+   "id": "mxlzukiyyd9",
+   "cat": "livro",
+   "data": "2026-04-10",
+   "desc": "Resgate de empréstimo",
+   "c": 23048,
+   "anexo": false,
+   "k": "nu:69d9869c-2ca0-4a39-a889-a59ed8c36d15"
+  },
+  {
+   "id": "mxlzukiy11m",
+   "cat": "livro",
+   "data": "2026-04-11",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:69da19ed-faf8-4e24-84cc-55573deb7ed7"
+  },
+  {
+   "id": "mxlzukiyug8",
+   "cat": "livro",
+   "data": "2026-04-11",
+   "desc": "Compra no débito - POSTO BRUNINHA",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:69da5857-c609-4719-9fae-35f01d31c791"
+  },
+  {
+   "id": "mxlzukiyfnl",
+   "cat": "livro",
+   "data": "2026-04-11",
+   "desc": "Compra no débito - POSTO BRUNINHA",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:69da5ac1-660c-4ed2-ad43-13aad67390c5"
+  },
+  {
+   "id": "mxlzukiy1zn",
+   "cat": "livro",
+   "data": "2026-04-11",
+   "desc": "Compra no débito - POSTO CAMOES",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:69da6cd2-c800-451b-99eb-52de67ef598e"
+  },
+  {
+   "id": "mxlzukiyy0q",
+   "cat": "livro",
+   "data": "2026-04-11",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 4822,
+   "anexo": false,
+   "k": "nu:69daaed2-c7db-4d62-83f9-f1734803d6eb"
+  },
+  {
+   "id": "mxlzukiy2te",
+   "cat": "livro",
+   "data": "2026-04-11",
+   "desc": "Transferência enviada pelo Pix - Samuel Lima Diniz - •••.507.906-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 41577551-2",
+   "c": 700,
+   "anexo": false,
+   "k": "nu:69dac421-87c5-4119-900c-4a42ea6ad816"
+  },
+  {
+   "id": "mxlzukiympx",
+   "cat": "livro",
+   "data": "2026-04-13",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 2472,
+   "anexo": false,
+   "k": "nu:69dd0fdc-a725-4269-a0c4-3204c73bc02b"
+  },
+  {
+   "id": "mxlzukiykw1",
+   "cat": "pensao",
+   "data": "2026-04-13",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69dd682b-0c96-4831-96d9-a717dcd9f1ef"
+  },
+  {
+   "id": "mxlzukiy6ps",
+   "cat": "livro",
+   "data": "2026-04-15",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:69e02146-5144-4758-8b57-50fd1310a588"
+  },
+  {
+   "id": "mxlzukiyath",
+   "cat": "pensao",
+   "data": "2026-04-15",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:69e02146-5144-4758-8b57-50fd1310a588:reversal"
+  },
+  {
+   "id": "mxlzukiypt0",
+   "cat": "livro",
+   "data": "2026-04-16",
+   "desc": "Transferência recebida pelo Pix - RONALDO ANDRADE DE MACEDO - •••.393.826-•• - BCO DO BRASIL S.A. (0001) Agência: 1584 Conta: 14975-6",
+   "c": 40000,
+   "anexo": false,
+   "k": "nu:69e11f4b-e9d7-4f52-994f-7c2373f74934"
+  },
+  {
+   "id": "mxlzukizxl5",
+   "cat": "livro",
+   "data": "2026-04-16",
+   "desc": "Compra no débito - POSTO DUBAI",
+   "c": 23594,
+   "anexo": false,
+   "k": "nu:69e12972-d4e7-424d-8206-78d828b49616"
+  },
+  {
+   "id": "mxlzukizcis",
+   "cat": "livro",
+   "data": "2026-04-16",
+   "desc": "Compra no débito - REDE MILHAO",
+   "c": 2650,
+   "anexo": false,
+   "k": "nu:69e14074-b9bb-469b-a404-41b9533a78a6"
+  },
+  {
+   "id": "mxlzukizxyh",
+   "cat": "livro",
+   "data": "2026-04-16",
+   "desc": "Compra no débito - REDE MILHAO",
+   "c": 2900,
+   "anexo": false,
+   "k": "nu:69e17249-4f28-4ee8-a19f-f63454dccff9"
+  },
+  {
+   "id": "mxlzukiz0bh",
+   "cat": "pensao",
+   "data": "2026-04-17",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69e1a422-e6d1-4c13-8540-145f1db5441e"
+  },
+  {
+   "id": "mxlzukizq0x",
+   "cat": "livro",
+   "data": "2026-04-17",
+   "desc": "Compra no débito - POSTO DUBAI",
+   "c": 9000,
+   "anexo": false,
+   "k": "nu:69e22db9-866b-42df-98cc-2f279954518d"
+  },
+  {
+   "id": "mxlzukizwoy",
+   "cat": "livro",
+   "data": "2026-04-17",
+   "desc": "Crédito em conta",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69e27959-0e76-4115-859b-5f9dbc0c692e"
+  },
+  {
+   "id": "mxlzukizf7v",
+   "cat": "livro",
+   "data": "2026-04-17",
+   "desc": "Compra no débito - LucianoRibeiroDos",
+   "c": 1600,
+   "anexo": false,
+   "k": "nu:69e279e1-f54a-4dab-9605-4353f744a28f"
+  },
+  {
+   "id": "mxlzukiztjx",
+   "cat": "livro",
+   "data": "2026-04-19",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 8253,
+   "anexo": false,
+   "k": "nu:69e510c3-d8c3-4053-adb9-34642f5b207a"
+  },
+  {
+   "id": "mxlzukiz66m",
+   "cat": "livro",
+   "data": "2026-04-19",
+   "desc": "Transferência enviada pelo Pix - PADARIA E CONFEITOS VENDA NOVA LTDA - 34.696.038/0001-62 - CCLA ZONA DA MATA LTDA Agência: 4149 Conta: 29383-0",
+   "c": 2389,
+   "anexo": false,
+   "k": "nu:69e51192-3f39-4cf7-a28e-e0106930ec88"
+  },
+  {
+   "id": "mxlzukizsej",
+   "cat": "livro",
+   "data": "2026-04-20",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 821,
+   "anexo": false,
+   "k": "nu:69e61421-cffd-4a3c-bc81-344ac2b5b35f"
+  },
+  {
+   "id": "mxlzukizvxx",
+   "cat": "pensao",
+   "data": "2026-04-21",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69e8040a-e314-4d89-87d1-738064dce968"
+  },
+  {
+   "id": "mxlzukiz7pr",
+   "cat": "livro",
+   "data": "2026-04-22",
+   "desc": "Compra no débito - EPR VIA MINEIRA SA",
+   "c": 1360,
+   "anexo": false,
+   "k": "nu:69e89d3d-0e4a-4442-85b7-0e0bcf9727b6"
+  },
+  {
+   "id": "mxlzukizujf",
+   "cat": "livro",
+   "data": "2026-04-22",
+   "desc": "Compra no débito - EPR VIA MINEIRA SA",
+   "c": 1360,
+   "anexo": false,
+   "k": "nu:69e96953-80e0-4d6a-aa8d-fb6e6bbc58bb"
+  },
+  {
+   "id": "mxlzukizx74",
+   "cat": "livro",
+   "data": "2026-04-22",
+   "desc": "Compra no débito - GALERIA DOS PAES BH",
+   "c": 1529,
+   "anexo": false,
+   "k": "nu:69e97d03-5fa6-41f6-88aa-8bc1a0836dd1"
+  },
+  {
+   "id": "mxlzukizd8x",
+   "cat": "livro",
+   "data": "2026-04-23",
+   "desc": "Transferência enviada pelo Pix - CAIXA INSTANTANEA S.A. - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:69ea908b-eaa2-45ea-b040-1f8f4bccc275"
+  },
+  {
+   "id": "mxlzukiz14p",
+   "cat": "livro",
+   "data": "2026-04-23",
+   "desc": "Transferência recebida pelo Pix - SAMUEL LIMA DINIZ - •••.507.906-•• - BCO SANTANDER (BRASIL) S.A. (0033) Agência: 2974 Conta: 1051682-5",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:69eaaf65-b079-4c76-93ad-7c11544c590c"
+  },
+  {
+   "id": "mxlzukiza9n",
+   "cat": "livro",
+   "data": "2026-04-24",
+   "desc": "Crédito em conta",
+   "c": 10,
+   "anexo": false,
+   "k": "nu:69eb41b7-53b6-4f99-a510-fcdb9f8e9718"
+  },
+  {
+   "id": "mxlzukiznli",
+   "cat": "livro",
+   "data": "2026-04-24",
+   "desc": "Transferência enviada pelo Pix - Pagar Me Pagamentos - 18.727.053/0001-74 - STONE IP S.A. (0197) Agência: 1 Conta: 16714636-4",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:69eb8ac0-43d3-43cc-98bb-74b04bd47162"
+  },
+  {
+   "id": "mxlzukiz7w6",
+   "cat": "livro",
+   "data": "2026-04-24",
+   "desc": "Compra no débito - 63084105Paulina",
+   "c": 1618,
+   "anexo": false,
+   "k": "nu:69ebf290-52da-475f-9015-949d3bb981e6"
+  },
+  {
+   "id": "mxlzukiz5jw",
+   "cat": "livro",
+   "data": "2026-04-24",
+   "desc": "Compra no débito - ComercialPortugal",
+   "c": 2233,
+   "anexo": false,
+   "k": "nu:69ebfa6d-b93b-4c37-933a-61373a7c12d4"
+  },
+  {
+   "id": "mxlzukizjjd",
+   "cat": "livro",
+   "data": "2026-04-24",
+   "desc": "Compra no débito - UBERABA SUPERMERCADOS",
+   "c": 1499,
+   "anexo": false,
+   "k": "nu:69ebfe0e-367c-4e77-bdfd-81fc72a29456"
+  },
+  {
+   "id": "mxlzukizq5u",
+   "cat": "outras",
+   "data": "2026-04-26",
+   "desc": "Transferência recebida pelo Pix - ROGERIO DE PADUA DINIZ - •••.156.526-•• - 99PAY IP S.A. (0769) Agência: 1 Conta: 11964174-7",
+   "c": 2070,
+   "anexo": false,
+   "k": "nu:69ee4465-6843-4fce-b42d-b05cb009cbd6"
+  },
+  {
+   "id": "mxlzukizh75",
+   "cat": "livro",
+   "data": "2026-04-26",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 42516802-9",
+   "c": 35130,
+   "anexo": false,
+   "k": "nu:69ee450d-0e3c-47ce-81fb-7dc8227111e3"
+  },
+  {
+   "id": "mxlzukizg4p",
+   "cat": "livro",
+   "data": "2026-04-26",
+   "desc": "Compra no débito - REDE",
+   "c": 8000,
+   "anexo": false,
+   "k": "nu:69ee4a8f-5940-4d68-af7c-32ec6bd6e43e"
+  },
+  {
+   "id": "mxlzukizig9",
+   "cat": "livro",
+   "data": "2026-04-27",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 3992,
+   "anexo": false,
+   "k": "nu:69ef4858-d1cd-49cb-8f56-80265db3fc18"
+  },
+  {
+   "id": "mxlzukizjwl",
+   "cat": "outras",
+   "data": "2026-04-27",
+   "desc": "Transferência recebida pelo Pix - ROGERIO DE PADUA DINIZ - •••.156.526-•• - 99PAY IP S.A. (0769) Agência: 1 Conta: 11964174-7",
+   "c": 4928,
+   "anexo": false,
+   "k": "nu:69ef48e7-bd83-4077-bee6-37f44fa13e7d"
+  },
+  {
+   "id": "mxlzukizy6x",
+   "cat": "livro",
+   "data": "2026-04-27",
+   "desc": "Compra no débito - MG CONVENIENCIA LTDA",
+   "c": 1749,
+   "anexo": false,
+   "k": "nu:69ef7c89-f17a-48ac-b4db-dbf553963f66"
+  },
+  {
+   "id": "mxlzukizn0z",
+   "cat": "livro",
+   "data": "2026-04-27",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 3700,
+   "anexo": false,
+   "k": "nu:69efdc9b-21da-49ed-8a4c-9030a5f432b7"
+  },
+  {
+   "id": "mxlzukizbky",
+   "cat": "livro",
+   "data": "2026-04-27",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69efe87f-60e6-41ef-985d-be1174c36464"
+  },
+  {
+   "id": "mxlzukiz4a8",
+   "cat": "pensao",
+   "data": "2026-04-27",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69efe87f-60e6-41ef-985d-be1174c36464:reversal"
+  },
+  {
+   "id": "mxlzukiz34p",
+   "cat": "livro",
+   "data": "2026-04-29",
+   "desc": "Compra no débito - TENTACAO LANCHES",
+   "c": 2350,
+   "anexo": false,
+   "k": "nu:69f1f14a-b6fb-471e-8797-72b01434036d"
+  },
+  {
+   "id": "mxlzukizr9l",
+   "cat": "outras",
+   "data": "2026-04-30",
+   "desc": "Transferência recebida pelo Pix - ROGERIO DE PADUA DINIZ - •••.156.526-•• - 99PAY IP S.A. (0769) Agência: 1 Conta: 11964174-7",
+   "c": 3870,
+   "anexo": false,
+   "k": "nu:69f35574-c916-4bb9-8227-de3d7ca039e1"
+  },
+  {
+   "id": "mxlzukj0lk8",
+   "cat": "livro",
+   "data": "2026-04-30",
+   "desc": "Compra no débito - ComercialPortugal",
+   "c": 1575,
+   "anexo": false,
+   "k": "nu:69f3df75-341e-4208-8186-e75b17c5fe72"
+  },
+  {
+   "id": "mxlzxb945bh",
+   "cat": "livro",
+   "data": "2026-05-02",
+   "desc": "Transferência Recebida - Ana Lucia Rocha Bicalho - •••.137.446-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 77801298-2",
+   "c": 40000,
+   "anexo": false,
+   "k": "nu:69f5e225-76be-4cbd-95d5-8dfad93316c9"
+  },
+  {
+   "id": "mxlzxb94did",
+   "cat": "livro",
+   "data": "2026-05-03",
+   "desc": "Compra no débito - LEROY MERLIN",
+   "c": 2777,
+   "anexo": false,
+   "k": "nu:69f7538a-975e-416e-adab-577b646124f0"
+  },
+  {
+   "id": "mxlzxb94vss",
+   "cat": "livro",
+   "data": "2026-05-03",
+   "desc": "Compra no débito - PLANETA ACAI SUCOS E L",
+   "c": 1790,
+   "anexo": false,
+   "k": "nu:69f7574e-d0e0-4211-a22c-6002c9ce2acb"
+  },
+  {
+   "id": "mxlzxb94yak",
+   "cat": "livro",
+   "data": "2026-05-03",
+   "desc": "Compra no débito - SUPERMERCADO NORTE",
+   "c": 649,
+   "anexo": false,
+   "k": "nu:69f76f17-113f-4195-85e1-16f5c3431df2"
+  },
+  {
+   "id": "mxlzxb94jim",
+   "cat": "livro",
+   "data": "2026-05-04",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:69f86c75-2757-48da-bf02-e4bbddf0d768"
+  },
+  {
+   "id": "mxlzxb949gi",
+   "cat": "livro",
+   "data": "2026-05-04",
+   "desc": "Transferência recebida pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA                   . - 17.895.646/0001-87 - Banco Citibank S.A. (0745) Agência: 1 Conta: 10692201-2",
+   "c": 52300,
+   "anexo": false,
+   "k": "nu:69f88e71-e3ee-4520-8da9-f50a4acc0a6b"
+  },
+  {
+   "id": "mxlzxb94pfk",
+   "cat": "livro",
+   "data": "2026-05-04",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 112900,
+   "anexo": false,
+   "k": "nu:69f8959a-46ae-41e5-b510-434b8175070f"
+  },
+  {
+   "id": "mxlzxb94x29",
+   "cat": "livro",
+   "data": "2026-05-05",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69fa9dbf-3219-4a5d-b3aa-07999f5a6ea4"
+  },
+  {
+   "id": "mxlzxb94xva",
+   "cat": "pensao",
+   "data": "2026-05-05",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:69fa9dbf-3219-4a5d-b3aa-07999f5a6ea4:reversal"
+  },
+  {
+   "id": "mxlzxb94s9s",
+   "cat": "livro",
+   "data": "2026-05-08",
+   "desc": "Crédito em conta",
+   "c": 14,
+   "anexo": false,
+   "k": "nu:69fdb6e8-6517-46b7-8233-65f776e0ef0c"
+  },
+  {
+   "id": "mxlzxb94o3k",
+   "cat": "livro",
+   "data": "2026-05-11",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 103700,
+   "anexo": false,
+   "k": "nu:6a024855-69d6-4784-808a-20ec34c37219"
+  },
+  {
+   "id": "mxlzxb94kyt",
+   "cat": "livro",
+   "data": "2026-05-11",
+   "desc": "Pagamento de fatura",
+   "c": 103509,
+   "anexo": false,
+   "k": "nu:6a024870-9ed2-4a21-9996-cb3c2c8d4507"
+  },
+  {
+   "id": "mxlzxb94pm2",
+   "cat": "livro",
+   "data": "2026-05-11",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 3990,
+   "anexo": false,
+   "k": "nu:6a025469-a33f-4814-ac73-4827a5103ed3"
+  },
+  {
+   "id": "mxlzxb94zk5",
+   "cat": "livro",
+   "data": "2026-05-11",
+   "desc": "Transferência enviada pelo Pix - G S D A TECHNOLOGY LTDA - 65.748.548/0001-60 - MW IP LTDA. (0700) Agência: 1 Conta: 3415-0",
+   "c": 3990,
+   "anexo": false,
+   "k": "nu:6a025469-a33f-4814-ac73-4827a5103ed3:reversal"
+  },
+  {
+   "id": "mxlzxb94gh2",
+   "cat": "livro",
+   "data": "2026-05-13",
+   "desc": "Crédito em conta",
+   "c": 1210,
+   "anexo": false,
+   "k": "nu:6a044d91-77a3-4219-822b-7bc276855678"
+  },
+  {
+   "id": "mxlzxb9401k",
+   "cat": "livro",
+   "data": "2026-05-14",
+   "desc": "Compra no débito - ComercialPortugal",
+   "c": 1078,
+   "anexo": false,
+   "k": "nu:6a061751-d16a-45ca-a699-8e86b8dec5a5"
+  },
+  {
+   "id": "mxlzxb94l1j",
+   "cat": "livro",
+   "data": "2026-05-15",
+   "desc": "Transferência recebida pelo Pix - REGINA CELIA DINIZ - •••.716.796-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 8295 Conta: 58512-2",
+   "c": 400000,
+   "anexo": false,
+   "k": "nu:6a071c0e-260a-486f-84bb-3c037a4ed2f6"
+  },
+  {
+   "id": "mxlzxb94a6b",
+   "cat": "livro",
+   "data": "2026-05-15",
+   "desc": "Transferência enviada pelo Pix - Maria da Gloria de Lima - •••.686.606-•• - CAIXA ECONOMICA FEDERAL (0104) Agência: 93 Conta: 764551018-9",
+   "c": 70000,
+   "anexo": false,
+   "k": "nu:6a07219f-9104-4f11-a508-464887ae4496"
+  },
+  {
+   "id": "mxlzxb941i3",
+   "cat": "livro",
+   "data": "2026-05-15",
+   "desc": "Compra no débito - EmporioDoFrango",
+   "c": 2300,
+   "anexo": false,
+   "k": "nu:6a073a63-21e9-4dd5-9056-ce7a97116f51"
+  },
+  {
+   "id": "mxlzxb94s5j",
+   "cat": "livro",
+   "data": "2026-05-15",
+   "desc": "Compra no débito - ComercialPortugal",
+   "c": 1625,
+   "anexo": false,
+   "k": "nu:6a073f64-482f-4545-b663-3376029bac5f"
+  },
+  {
+   "id": "mxlzxb948vj",
+   "cat": "livro",
+   "data": "2026-05-15",
+   "desc": "Transferência enviada pelo Pix - MICHEL HENRIQUE ESTEVES DE OLIVEIRA (Transferência enviada)",
+   "c": 28000,
+   "anexo": false,
+   "k": "nu:6a074385-bfd3-4377-a775-f7cdaef82245"
+  },
+  {
+   "id": "mxlzxb94mzh",
+   "cat": "livro",
+   "data": "2026-05-15",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 37900,
+   "anexo": false,
+   "k": "nu:6a075d12-4aac-4d07-93ed-0f96788abb37"
+  },
+  {
+   "id": "mxlzxb94zr3",
+   "cat": "livro",
+   "data": "2026-05-15",
+   "desc": "Aplicação RDB",
+   "c": 330000,
+   "anexo": false,
+   "k": "nu:6a075d49-3e13-4aea-9308-510e60e69eac"
+  },
+  {
+   "id": "mxlzxb95v75",
+   "cat": "livro",
+   "data": "2026-05-17",
+   "desc": "Compra de Ações - PETR4",
+   "c": 4588,
+   "anexo": false,
+   "k": "nu:6a09d99b-4330-467d-ad50-65863ff57d0f"
+  },
+  {
+   "id": "mxlzxb953wz",
+   "cat": "livro",
+   "data": "2026-05-18",
+   "desc": "Compra de Ações - PETR4",
+   "c": 67,
+   "anexo": false,
+   "k": "nu:6a0b0e9e-2b25-4135-affc-b6c51fa6ba18"
+  },
+  {
+   "id": "mxlzxb95j90",
+   "cat": "livro",
+   "data": "2026-05-18",
+   "desc": "Compra no débito - MG CONVENIENCIA LTDA",
+   "c": 1350,
+   "anexo": false,
+   "k": "nu:6a0b25a5-51c6-4e9b-958c-5c114d851e85"
+  },
+  {
+   "id": "mxlzxb957zo",
+   "cat": "livro",
+   "data": "2026-05-19",
+   "desc": "Crédito em conta",
+   "c": 1,
+   "anexo": false,
+   "k": "nu:6a0c36a6-6254-4f1e-9f4a-38457bb3d292"
+  },
+  {
+   "id": "mxlzxb95she",
+   "cat": "outras",
+   "data": "2026-05-19",
+   "desc": "Resgate RDB",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6a0c796b-5f83-4a32-a251-6254e7639179"
+  },
+  {
+   "id": "mxlzxb95yd8",
+   "cat": "pensao",
+   "data": "2026-05-19",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz (Transferência enviada)",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:6a0c799b-0d5b-41c2-b218-c67639a28365"
+  },
+  {
+   "id": "mxlzxb952ck",
+   "cat": "outras",
+   "data": "2026-05-23",
+   "desc": "Resgate RDB",
+   "c": 4000,
+   "anexo": false,
+   "k": "nu:6a121abf-d8c5-4978-a7af-3c0554777d08"
+  },
+  {
+   "id": "mxlzxb954fm",
+   "cat": "livro",
+   "data": "2026-05-23",
+   "desc": "Transferência enviada pelo Pix - MARCOS ANTONIO THOMAZ LIMA - •••.951.047-•• - STONE IP S.A. (0197) Agência: 1 Conta: 10371367-3",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:6a121ae7-a99e-496c-b574-26dec74194b2"
+  },
+  {
+   "id": "mxlzxb953hl",
+   "cat": "livro",
+   "data": "2026-05-25",
+   "desc": "Crédito em conta",
+   "c": 10,
+   "anexo": false,
+   "k": "nu:6a13f5eb-428b-4df4-a46a-710ef2d523a7"
+  },
+  {
+   "id": "mxlzxb95sh3",
+   "cat": "livro",
+   "data": "2026-05-25",
+   "desc": "Compra de BDR - ROXO34",
+   "c": 2181,
+   "anexo": false,
+   "k": "nu:6a143d6b-370f-49ad-9e49-967a271110d6"
+  },
+  {
+   "id": "mxlzxb95l5f",
+   "cat": "livro",
+   "data": "2026-05-25",
+   "desc": "Compra de BDR - ROXO34",
+   "c": 10,
+   "anexo": false,
+   "k": "nu:6a144995-2946-41e0-af2a-e93a3d320e0d"
+  },
+  {
+   "id": "mxlzxb95x2d",
+   "cat": "livro",
+   "data": "2026-05-25",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 893,
+   "anexo": false,
+   "k": "nu:6a1491ae-430c-4c51-901f-0502d82c1e91"
+  },
+  {
+   "id": "mxlzxb95ix1",
+   "cat": "outras",
+   "data": "2026-05-25",
+   "desc": "Resgate RDB",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a14d7f2-872b-4fa4-a4f7-250d1d637dc0"
+  },
+  {
+   "id": "mxlzxb9571e",
+   "cat": "livro",
+   "data": "2026-05-25",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1394,
+   "anexo": false,
+   "k": "nu:6a14d849-8ff8-4f87-9f47-dce81bc0a468"
+  },
+  {
+   "id": "mxlzxb95r47",
+   "cat": "pensao",
+   "data": "2026-05-25",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6a14e976-e4e1-4587-80a0-d02ecd9b75ca"
+  },
+  {
+   "id": "mxlzxb95w6e",
+   "cat": "livro",
+   "data": "2026-05-26",
+   "desc": "Crédito em conta",
+   "c": 1,
+   "anexo": false,
+   "k": "nu:6a158d1e-509f-486c-86ff-3c157915c7ef"
+  },
+  {
+   "id": "mxlzxb95tou",
+   "cat": "livro",
+   "data": "2026-05-26",
+   "desc": "Compra de Ações - ABEV3",
+   "c": 1688,
+   "anexo": false,
+   "k": "nu:6a161736-5a8e-488f-89df-f4e1f721c29b"
+  },
+  {
+   "id": "mxlzxb95zm1",
+   "cat": "livro",
+   "data": "2026-05-27",
+   "desc": "Compra no débito - METRO BH*MetroBH",
+   "c": 580,
+   "anexo": false,
+   "k": "nu:6a16ce0c-d27b-47e6-a3fa-ce0ceecc4483"
+  },
+  {
+   "id": "mxlzxb95wyq",
+   "cat": "livro",
+   "data": "2026-05-27",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1793,
+   "anexo": false,
+   "k": "nu:6a16e7fc-9ad4-401e-ad7e-187e7a68cee3"
+  },
+  {
+   "id": "mxlzxb95qqo",
+   "cat": "livro",
+   "data": "2026-05-27",
+   "desc": "Compra de Ações - ABEV3",
+   "c": 11,
+   "anexo": false,
+   "k": "nu:6a16eb4e-e97e-48b9-8891-f4cf1606beda"
+  },
+  {
+   "id": "mxlzxb95xy3",
+   "cat": "livro",
+   "data": "2026-05-27",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 1595,
+   "anexo": false,
+   "k": "nu:6a173133-822d-486f-9b5e-1b28b068bfec"
+  },
+  {
+   "id": "mxlzxb95dov",
+   "cat": "livro",
+   "data": "2026-05-27",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1595,
+   "anexo": false,
+   "k": "nu:6a173133-822d-486f-9b5e-1b28b068bfec:reversal"
+  },
+  {
+   "id": "mxlzxb95qbu",
+   "cat": "outras",
+   "data": "2026-05-27",
+   "desc": "Resgate RDB",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6a174474-d16b-4252-9486-d5a4fe0f1283"
+  },
+  {
+   "id": "mxlzxb95y07",
+   "cat": "livro",
+   "data": "2026-05-27",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 2995,
+   "anexo": false,
+   "k": "nu:6a1744a6-6e2b-4526-8dd4-8cbaba3555c0"
+  },
+  {
+   "id": "mxlzxb951rn",
+   "cat": "livro",
+   "data": "2026-05-27",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 1675,
+   "anexo": false,
+   "k": "nu:6a176f58-d7a8-4460-9f6a-1856e391e83f"
+  },
+  {
+   "id": "mxlzxb95vn9",
+   "cat": "livro",
+   "data": "2026-05-28",
+   "desc": "Crédito em conta",
+   "c": 1,
+   "anexo": false,
+   "k": "nu:6a17ea1a-5abb-4519-96d9-3412df432a7e"
+  },
+  {
+   "id": "mxlzxb95ien",
+   "cat": "outras",
+   "data": "2026-05-29",
+   "desc": "Resgate RDB",
+   "c": 169200,
+   "anexo": false,
+   "k": "nu:6a1a09c4-1731-4e54-96fd-bcaa3258aba0"
+  },
+  {
+   "id": "mxlzxb95c3b",
+   "cat": "livro",
+   "data": "2026-05-29",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 169200,
+   "anexo": false,
+   "k": "nu:6a1a09e8-2de1-4aca-a804-b183f02b102a"
+  },
+  {
+   "id": "mxlzxb95889",
+   "cat": "outras",
+   "data": "2026-05-30",
+   "desc": "Resgate RDB",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a1aacd7-0aa6-477e-9fe9-544186314d42"
+  },
+  {
+   "id": "mxlzxb95tib",
+   "cat": "pensao",
+   "data": "2026-05-30",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a1aad01-d237-4eaf-93d1-5de2435a22b1"
+  },
+  {
+   "id": "mxm00seasu4",
+   "cat": "outras",
+   "data": "2026-06-01",
+   "desc": "Resgate RDB",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6a1e12f3-837b-4c0a-adfd-dbed7d1fedc6"
+  },
+  {
+   "id": "mxm00seaf0n",
+   "cat": "livro",
+   "data": "2026-06-01",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 1934,
+   "anexo": false,
+   "k": "nu:6a1e1324-97c0-43eb-9c0e-d1bc9c252c6a"
+  },
+  {
+   "id": "mxm00seaoaq",
+   "cat": "livro",
+   "data": "2026-06-02",
+   "desc": "Compra no débito - MG CONVENIENCIA LTDA",
+   "c": 1749,
+   "anexo": false,
+   "k": "nu:6a1f31ad-c7cb-4896-9376-e9da9bc55b56"
+  },
+  {
+   "id": "mxm00sea7uw",
+   "cat": "outras",
+   "data": "2026-06-02",
+   "desc": "Resgate RDB",
+   "c": 80000,
+   "anexo": false,
+   "k": "nu:6a1f5dc5-8f27-44c7-ab23-4044ca3bdc50"
+  },
+  {
+   "id": "mxm00sea8pm",
+   "cat": "livro",
+   "data": "2026-06-02",
+   "desc": "Transferência enviada pelo Pix - CENTRO AUTOMOTIVO DAMAS DE FERRO LTDA (Transferência enviada)",
+   "c": 75000,
+   "anexo": false,
+   "k": "nu:6a1f60cc-a42c-400c-9583-4b8a6e2359e6"
+  },
+  {
+   "id": "mxm00seanfu",
+   "cat": "livro",
+   "data": "2026-06-03",
+   "desc": "Transferência enviada pelo Pix - INOVA SOLUCOES EM TECNOLOGIA E GESTAO LTDA - 22.368.937/0001-57 - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 34504318-6",
+   "c": 1122,
+   "anexo": false,
+   "k": "nu:6a20180f-7653-4e4a-ace3-6cf8953a713c"
+  },
+  {
+   "id": "mxm00seadnf",
+   "cat": "outras",
+   "data": "2026-06-05",
+   "desc": "Resgate RDB",
+   "c": 30000,
+   "anexo": false,
+   "k": "nu:6a22e515-1bf7-4176-ad67-4b0cc057f178"
+  },
+  {
+   "id": "mxm00seavnf",
+   "cat": "livro",
+   "data": "2026-06-05",
+   "desc": "Transferência enviada pelo Pix - MICHEL HENRIQUE ESTEVES DE OLIVEIRA (Transferência enviada)",
+   "c": 28000,
+   "anexo": false,
+   "k": "nu:6a22e537-ac6a-43af-a623-4abe2d7904ea"
+  },
+  {
+   "id": "mxm00seak0e",
+   "cat": "livro",
+   "data": "2026-06-05",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:6a2311b0-c856-4a73-b0a0-6d78a74e164f"
+  },
+  {
+   "id": "mxm00seambq",
+   "cat": "outras",
+   "data": "2026-06-06",
+   "desc": "Resgate RDB",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a24894e-e067-492f-8062-0ca58b73c08c"
+  },
+  {
+   "id": "mxm00sea3vs",
+   "cat": "livro",
+   "data": "2026-06-06",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1094,
+   "anexo": false,
+   "k": "nu:6a2489bf-6f23-4902-afef-8c29bac3267f"
+  },
+  {
+   "id": "mxm00sea6m0",
+   "cat": "livro",
+   "data": "2026-06-06",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1695,
+   "anexo": false,
+   "k": "nu:6a2493b8-0368-4c98-9da9-c594af8b11fe"
+  },
+  {
+   "id": "mxm00seavuk",
+   "cat": "livro",
+   "data": "2026-06-06",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 98,
+   "anexo": false,
+   "k": "nu:6a2497c9-7c18-4e52-b1aa-16aad06926a4"
+  },
+  {
+   "id": "mxm00seav2z",
+   "cat": "livro",
+   "data": "2026-06-06",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1595,
+   "anexo": false,
+   "k": "nu:6a249a40-0b48-40b9-aeae-8ba8df3e4e9d"
+  },
+  {
+   "id": "mxm00seaigr",
+   "cat": "livro",
+   "data": "2026-06-06",
+   "desc": "Compra no débito - GR SERVICOS E ALIMENT",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6a24d87d-5f90-4d79-a4ec-0a17c8436455"
+  },
+  {
+   "id": "mxm00seahu4",
+   "cat": "livro",
+   "data": "2026-06-06",
+   "desc": "Compra no débito - GR SERVICOS E ALIMENT",
+   "c": 450,
+   "anexo": false,
+   "k": "nu:6a24d8c0-61c6-438a-a6db-6c668fa10cf0"
+  },
+  {
+   "id": "mxm00seaoq0",
+   "cat": "livro",
+   "data": "2026-06-07",
+   "desc": "Compra no débito - PANIFICADORA PLANALT",
+   "c": 1725,
+   "anexo": false,
+   "k": "nu:6a257abf-8092-4130-a150-36b09516a305"
+  },
+  {
+   "id": "mxm00seax28",
+   "cat": "pensao",
+   "data": "2026-06-08",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 700,
+   "anexo": false,
+   "k": "nu:6a269f73-2f18-473c-8618-6dfd129d8835"
+  },
+  {
+   "id": "mxm00seas1e",
+   "cat": "livro",
+   "data": "2026-06-08",
+   "desc": "Transferência Recebida - Claudio Cesar Junio Costa Lopes - •••.800.056-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 51294608-2",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a26cddb-599e-4ab0-ae0f-bd5a1e811a3a"
+  },
+  {
+   "id": "mxm00seac1c",
+   "cat": "livro",
+   "data": "2026-06-08",
+   "desc": "Transferência recebida pelo Pix - AMANDA S FABIANA - •••.069.996-•• - BCO DO BRASIL S.A. (0001) Agência: 2532 Conta: 77603-3",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a26d49f-f606-4a12-927f-d7dc9b87941f"
+  },
+  {
+   "id": "mxm00sea77l",
+   "cat": "livro",
+   "data": "2026-06-08",
+   "desc": "Transferência recebida pelo Pix - TAMIRES C AGUIAR COSTA - •••.231.896-•• - BCO DO BRASIL S.A. (0001) Agência: 3494 Conta: 41871-4",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a26ee19-368b-4cb9-af75-d4d7411a1aa7"
+  },
+  {
+   "id": "mxm00sea7is",
+   "cat": "livro",
+   "data": "2026-06-08",
+   "desc": "Compra no débito - KFC SHOP BOULEVARD B",
+   "c": 3970,
+   "anexo": false,
+   "k": "nu:6a26fee1-4712-4aeb-8ec6-846662411416"
+  },
+  {
+   "id": "mxm00seap1b",
+   "cat": "livro",
+   "data": "2026-06-08",
+   "desc": "Transferência Recebida - Anna Luiza Barbosa Lopes - •••.221.136-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 83845267-3",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a27148f-360d-40a3-bd11-009f452fe166"
+  },
+  {
+   "id": "mxm00seak97",
+   "cat": "pensao",
+   "data": "2026-06-08",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:6a273429-a134-4d17-a0e3-73615691dd0b"
+  },
+  {
+   "id": "mxm00seat4c",
+   "cat": "livro",
+   "data": "2026-06-08",
+   "desc": "Compra no débito - GR SERVICOS E ALIMENT",
+   "c": 2250,
+   "anexo": false,
+   "k": "nu:6a276bc6-b309-4bd0-abbf-0eb04f51927b"
+  },
+  {
+   "id": "mxm00sea8se",
+   "cat": "livro",
+   "data": "2026-06-09",
+   "desc": "Transferência enviada pelo Pix - INOVA SOLUCOES EM TECNOLOGIA E GESTAO LTDA - 22.368.937/0001-57 - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 34504318-6",
+   "c": 1122,
+   "anexo": false,
+   "k": "nu:6a28065d-96fe-49bd-a412-fa55404cd9d4"
+  },
+  {
+   "id": "mxm00seaci7",
+   "cat": "livro",
+   "data": "2026-06-09",
+   "desc": "Compra no débito - PadariaEsquinao",
+   "c": 1925,
+   "anexo": false,
+   "k": "nu:6a282753-3cb6-4941-a163-ede08dcdb904"
+  },
+  {
+   "id": "mxm00seala8",
+   "cat": "livro",
+   "data": "2026-06-09",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 4236,
+   "anexo": false,
+   "k": "nu:6a2867a0-f7d1-4461-81ea-f77fde0c6fad"
+  },
+  {
+   "id": "mxm00seaatu",
+   "cat": "livro",
+   "data": "2026-06-09",
+   "desc": "Transferência enviada pelo Pix - ANTPAY SERVICOS FINANCEIROS LTDA - 51.799.311/0001-01 - BCO DO BRASIL S.A. (0001) Agência: 1196 Conta: 57030-3",
+   "c": 3990,
+   "anexo": false,
+   "k": "nu:6a289a5f-a8e9-4b38-af90-8b5961be30a8"
+  },
+  {
+   "id": "mxm00seacxo",
+   "cat": "livro",
+   "data": "2026-06-10",
+   "desc": "Transferência enviada pelo Pix - INOVA SOLUCOES EM TECNOLOGIA E GESTAO LTDA - 22.368.937/0001-57 - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 34504318-6",
+   "c": 1122,
+   "anexo": false,
+   "k": "nu:6a299c7c-a7be-4b7c-b5e3-17b30fdd16d2"
+  },
+  {
+   "id": "mxm00seax5k",
+   "cat": "livro",
+   "data": "2026-06-10",
+   "desc": "Compra no débito - CAPPTA *VWI2 ALIMENTAC",
+   "c": 3050,
+   "anexo": false,
+   "k": "nu:6a299e7d-7092-4b86-9700-69669beb0499"
+  },
+  {
+   "id": "mxm00sebg2n",
+   "cat": "livro",
+   "data": "2026-06-10",
+   "desc": "Transferência recebida pelo Pix - A &amp; C COMERCIO, IMPORTACAO, EX - 08.051.684/0001-62 - ITAÚ UNIBANCO S.A. (0341) Agência: 689 Conta: 97295-8",
+   "c": 621993,
+   "anexo": false,
+   "k": "nu:6a29a7ad-1f8d-4dea-b615-3d310b995980"
+  },
+  {
+   "id": "mxm00sebw6x",
+   "cat": "livro",
+   "data": "2026-06-10",
+   "desc": "Transferência enviada pelo Pix - Maria da Gloria de Lima - •••.686.606-•• - CAIXA ECONOMICA FEDERAL (0104) Agência: 93 Conta: 764551018-9",
+   "c": 78100,
+   "anexo": false,
+   "k": "nu:6a29e10f-1a79-4fc0-8b13-ff50c2fa4d85"
+  },
+  {
+   "id": "mxm00sebjd1",
+   "cat": "livro",
+   "data": "2026-06-10",
+   "desc": "Pagamento de fatura",
+   "c": 112646,
+   "anexo": false,
+   "k": "nu:6a29e125-3bac-40ff-95e0-4f4c51f2d70a"
+  },
+  {
+   "id": "mxm00seb8jw",
+   "cat": "livro",
+   "data": "2026-06-10",
+   "desc": "Transferência enviada pelo Pix - Rogerio de Padua Diniz 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 259000,
+   "anexo": false,
+   "k": "nu:6a29e157-9b3d-4dd6-84cf-49e94089f5f6"
+  },
+  {
+   "id": "mxm00seb7jr",
+   "cat": "livro",
+   "data": "2026-06-11",
+   "desc": "Compra no débito - ComercialPortugal",
+   "c": 1525,
+   "anexo": false,
+   "k": "nu:6a2aa6e4-bbeb-47c4-a4e5-aa77c2859a11"
+  },
+  {
+   "id": "mxm00seb4mb",
+   "cat": "livro",
+   "data": "2026-06-11",
+   "desc": "Transferência recebida pelo Pix - RACHEL BUENO DE CASTILHO - •••.329.726-•• - CECM MEDICOS E PROFISSIONAIS AREA SAUDE DO BRASIL Agência: 4027 Conta: 40012911-6",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a2aafdd-3249-4af9-af32-f43b1e3831d0"
+  },
+  {
+   "id": "mxm00sebtb6",
+   "cat": "livro",
+   "data": "2026-06-12",
+   "desc": "Aplicação RDB",
+   "c": 180000,
+   "anexo": false,
+   "k": "nu:6a2c68c7-0d5d-446e-b03c-e2c609e98cac"
+  },
+  {
+   "id": "mxm00sebchy",
+   "cat": "livro",
+   "data": "2026-06-15",
+   "desc": "Compra no débito - ViniciusSoares",
+   "c": 1450,
+   "anexo": false,
+   "k": "nu:6a2fdf0c-348d-4fa3-832b-f2cab3afb83d"
+  },
+  {
+   "id": "mxm00sebifr",
+   "cat": "livro",
+   "data": "2026-06-15",
+   "desc": "Transferência Recebida - Marcos Vinicios dos Anjos Oliveira - •••.080.756-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 92356144-5",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a2fe80e-8bd8-47c4-880b-9ad396997a21"
+  },
+  {
+   "id": "mxm00seb6fy",
+   "cat": "livro",
+   "data": "2026-06-15",
+   "desc": "Compra no débito - HOSPITALEIRA LANCHES L",
+   "c": 800,
+   "anexo": false,
+   "k": "nu:6a2ff90c-f226-4f1f-9e41-f67a32e765b0"
+  },
+  {
+   "id": "mxm00seb3na",
+   "cat": "livro",
+   "data": "2026-06-15",
+   "desc": "Compra no débito - GRANVIER",
+   "c": 1411,
+   "anexo": false,
+   "k": "nu:6a3028a9-214e-4093-9717-20b1ca198ccb"
+  },
+  {
+   "id": "mxm00sebnmj",
+   "cat": "livro",
+   "data": "2026-06-16",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 20900,
+   "anexo": false,
+   "k": "nu:6a317265-7df9-46a1-8a46-d46a54a25830"
+  },
+  {
+   "id": "mxm00sebops",
+   "cat": "livro",
+   "data": "2026-06-16",
+   "desc": "Compra no débito - SABOREAR ACAI E CIA",
+   "c": 900,
+   "anexo": false,
+   "k": "nu:6a3195bd-10a9-4e62-9ba4-2c751eb79794"
+  },
+  {
+   "id": "mxm00seb9ii",
+   "cat": "livro",
+   "data": "2026-06-18",
+   "desc": "Compra no débito - MINAS SHOPPING",
+   "c": 1800,
+   "anexo": false,
+   "k": "nu:6a345104-c8c8-4a1c-a348-fd9a572b20c8"
+  },
+  {
+   "id": "mxm00sebymu",
+   "cat": "livro",
+   "data": "2026-06-18",
+   "desc": "Compra no débito - ANCAR PARKING ESTACION",
+   "c": 2200,
+   "anexo": false,
+   "k": "nu:6a34548c-5f2d-44c4-afd3-4e5b475a6f02"
+  },
+  {
+   "id": "mxm00sebypt",
+   "cat": "livro",
+   "data": "2026-06-19",
+   "desc": "Compra no débito - SALVAGOLO PAMPULHA",
+   "c": 1768,
+   "anexo": false,
+   "k": "nu:6a3559a8-e530-4a57-8577-870805aee999"
+  },
+  {
+   "id": "mxm00sebx09",
+   "cat": "outras",
+   "data": "2026-06-19",
+   "desc": "Resgate RDB",
+   "c": 182842,
+   "anexo": false,
+   "k": "nu:6a35be55-57e4-4040-bb58-a9187d706ee5"
+  },
+  {
+   "id": "mxm00sebrw7",
+   "cat": "livro",
+   "data": "2026-06-19",
+   "desc": "Transferência enviada pelo Pix - Samuel Lima Diniz - •••.507.906-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 41577551-2",
+   "c": 184100,
+   "anexo": false,
+   "k": "nu:6a35be91-945a-44c2-9574-baf00ef88458"
+  },
+  {
+   "id": "mxm00sebmbc",
+   "cat": "livro",
+   "data": "2026-06-21",
+   "desc": "Transferência recebida pelo Pix - MARIA DA GLORIA DE LIMA - •••.686.606-•• - CAIXA ECONOMICA FEDERAL (0104) Agência: 93 Conta: 1288000000764551018-9",
+   "c": 120000,
+   "anexo": false,
+   "k": "nu:6a37d9e2-3137-4000-b2b5-515efca2e938"
+  },
+  {
+   "id": "mxm00seb1pq",
+   "cat": "livro",
+   "data": "2026-06-21",
+   "desc": "Transferência enviada pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1595,
+   "anexo": false,
+   "k": "nu:6a3839d9-436f-4daa-9373-46c3181dea18"
+  },
+  {
+   "id": "mxm00sebtyv",
+   "cat": "livro",
+   "data": "2026-06-21",
+   "desc": "Reembolso recebido pelo Pix - UBER DO BRASIL TECNOLOGIA LTDA. - 17.895.646/0001-87 - ADYEN DO BRASIL IP LTDA. Agência: 1 Conta: 100000056-0",
+   "c": 1595,
+   "anexo": false,
+   "k": "nu:6a383a72-f1a9-4638-b2cd-9f53efa23164"
+  },
+  {
+   "id": "mxm00seb0vu",
+   "cat": "livro",
+   "data": "2026-06-22",
+   "desc": "Transferência enviada pelo Pix - Samuel Lima Diniz - •••.507.906-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 41577551-2",
+   "c": 16600,
+   "anexo": false,
+   "k": "nu:6a396693-5a39-43ce-8f92-a4f92de5cb27"
+  },
+  {
+   "id": "mxm00seb25h",
+   "cat": "livro",
+   "data": "2026-06-23",
+   "desc": "Compra no débito - REDE MILHAO",
+   "c": 2350,
+   "anexo": false,
+   "k": "nu:6a3a7a5b-a398-4f0e-b911-b790139fa513"
+  },
+  {
+   "id": "mxm00seb33x",
+   "cat": "livro",
+   "data": "2026-06-23",
+   "desc": "Compra no débito - BR 262",
+   "c": 1030,
+   "anexo": false,
+   "k": "nu:6a3a7c0a-097f-47ce-8d6b-6962c808c449"
+  },
+  {
+   "id": "mxm00sebd5n",
+   "cat": "livro",
+   "data": "2026-06-23",
+   "desc": "Compra no débito - BR 262",
+   "c": 1030,
+   "anexo": false,
+   "k": "nu:6a3aa40f-a5ca-48e8-b068-3d3cb532a2d2"
+  },
+  {
+   "id": "mxm00secd4b",
+   "cat": "livro",
+   "data": "2026-06-24",
+   "desc": "Compra no débito - SALVAGOLO PAMPULHA",
+   "c": 2468,
+   "anexo": false,
+   "k": "nu:6a3bbefe-5db7-4152-916c-642a37187dea"
+  },
+  {
+   "id": "mxm00sec3wc",
+   "cat": "livro",
+   "data": "2026-06-25",
+   "desc": "Crédito em conta",
+   "c": 10,
+   "anexo": false,
+   "k": "nu:6a3cd46f-b78c-4ee7-a027-da55f352187f"
+  },
+  {
+   "id": "mxm00seczul",
+   "cat": "livro",
+   "data": "2026-06-25",
+   "desc": "Crédito em conta",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6a3d09e9-b20f-440a-a71f-3d4af5a5f76b"
+  },
+  {
+   "id": "mxm00sec7yo",
+   "cat": "livro",
+   "data": "2026-06-25",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 100500,
+   "anexo": false,
+   "k": "nu:6a3d0a1d-e53d-431a-9738-fc4c8c6ab698"
+  },
+  {
+   "id": "mxm00seckbl",
+   "cat": "livro",
+   "data": "2026-06-26",
+   "desc": "Aplicação em investimento",
+   "c": 717,
+   "anexo": false,
+   "k": "nu:6a3e9cec-c83d-4d9a-9da8-5e8aaad945f0"
+  },
+  {
+   "id": "mxm00secmv0",
+   "cat": "livro",
+   "data": "2026-06-27",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6a3ff172-843c-4381-9998-4e72ce00e9dd"
+  },
+  {
+   "id": "mxm00sect0u",
+   "cat": "pensao",
+   "data": "2026-06-27",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6a3ff172-843c-4381-9998-4e72ce00e9dd:reversal"
+  },
+  {
+   "id": "mxm00sec049",
+   "cat": "livro",
+   "data": "2026-06-27",
+   "desc": "Transferência recebida pelo Pix - Adriana Maria Dos Santos - •••.997.806-•• - PICPAY (0380) Agência: 1 Conta: 135680662-7",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6a3ffb4f-a830-4bb7-a906-e8f30551273a"
+  },
+  {
+   "id": "mxm00secio9",
+   "cat": "livro",
+   "data": "2026-06-27",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 1003,
+   "anexo": false,
+   "k": "nu:6a401465-b643-4d14-9621-d5116b435116"
+  },
+  {
+   "id": "mxm00secg93",
+   "cat": "livro",
+   "data": "2026-06-27",
+   "desc": "Compra no débito - PADARIA E CONFEITOS V",
+   "c": 1835,
+   "anexo": false,
+   "k": "nu:6a408542-c3d6-4a08-b77f-804484ecb82f"
+  },
+  {
+   "id": "mxm00sec58r",
+   "cat": "livro",
+   "data": "2026-06-30",
+   "desc": "Crédito em conta",
+   "c": 6278,
+   "anexo": false,
+   "k": "nu:6a436bd9-48cd-46c7-ad17-d0e19df315ef"
+  },
+  {
+   "id": "mxm00secweb",
+   "cat": "livro",
+   "data": "2026-06-30",
+   "desc": "Compra no débito - POSTO BRUNINHA",
+   "c": 2500,
+   "anexo": false,
+   "k": "nu:6a439c60-ca17-4ee5-b02c-c59c9f052a13"
+  },
+  {
+   "id": "mxm00sec9rq",
+   "cat": "livro",
+   "data": "2026-06-30",
+   "desc": "Compra no débito - GALERIA DOS PAES BH",
+   "c": 1599,
+   "anexo": false,
+   "k": "nu:6a445760-5f16-4dba-a0e2-0e009c710f18"
+  },
+  {
+   "id": "mxm020x3sa8",
+   "cat": "livro",
+   "data": "2026-07-02",
+   "desc": "Transferência enviada pelo Pix - INOVA SOLUCOES EM TECNOLOGIA E GESTAO LTDA - 22.368.937/0001-57 - PAGSEGURO INTERNET IP S.A. (0290) Agência: 1 Conta: 34504318-6",
+   "c": 1122,
+   "anexo": false,
+   "k": "nu:6a468795-aa7b-4509-8d77-7b6f97d39120"
+  },
+  {
+   "id": "mxm020x35em",
+   "cat": "livro",
+   "data": "2026-07-05",
+   "desc": "Compra no débito - PANIFICADORA PLANALT",
+   "c": 1675,
+   "anexo": false,
+   "k": "nu:6a4aded9-9015-4c10-82f6-d52b483d1c9a"
+  },
+  {
+   "id": "mxm020x39zc",
+   "cat": "livro",
+   "data": "2026-07-07",
+   "desc": "Transferência enviada pelo Pix - CAIXA LOTERIAS S A - 24.038.490/0001-83 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000309224038490-1",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6a4d64af-f2ce-476d-bb91-6acbcc43bf22"
+  },
+  {
+   "id": "mxm020x321h",
+   "cat": "livro",
+   "data": "2026-07-10",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 150000,
+   "anexo": false,
+   "k": "nu:6a516abd-91ef-4c54-9da8-ebb8f4e8e008"
+  },
+  {
+   "id": "mxm020x39sd",
+   "cat": "livro",
+   "data": "2026-07-10",
+   "desc": "Pagamento de fatura",
+   "c": 147999,
+   "anexo": false,
+   "k": "nu:6a516ad7-9371-4ff2-9be1-484cd115f3dc"
+  },
+  {
+   "id": "mxm020x3keu",
+   "cat": "livro",
+   "data": "2026-07-10",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 6000,
+   "anexo": false,
+   "k": "nu:6a516b88-fc1f-4593-8113-592da81b36fa"
+  },
+  {
+   "id": "mxm020x32ok",
+   "cat": "livro",
+   "data": "2026-07-10",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:6a516bb9-3f71-4188-a9a1-a98bd5df3b5b"
+  },
+  {
+   "id": "mxm020x4s21",
+   "cat": "livro",
+   "data": "2026-07-10",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 34726,
+   "anexo": false,
+   "k": "nu:6a51745b-1585-40f7-91fc-a8d5a9eb436d"
+  },
+  {
+   "id": "mxm020x4jt8",
+   "cat": "livro",
+   "data": "2026-07-15",
+   "desc": "Compra no débito - BANCA DO BENE",
+   "c": 250,
+   "anexo": false,
+   "k": "nu:6a579973-6a34-47ec-ad85-3531f99cf4d7"
+  },
+  {
+   "id": "mxm020x4me0",
+   "cat": "livro",
+   "data": "2026-07-15",
+   "desc": "Transferência enviada pelo Pix - TAYNA LOURENCO GONCALVES COTA - •••.018.136-•• - BANCO INTER (0077) Agência: 1 Conta: 9542334-6",
+   "c": 1500,
+   "anexo": false,
+   "k": "nu:6a57bb41-c461-48dc-9997-2a95756ad950"
+  },
+  {
+   "id": "mxm020x49zh",
+   "cat": "livro",
+   "data": "2026-07-16",
+   "desc": "Compra no débito - FOOD TRUCK EGNALDO",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6a596d39-7dfc-4014-9a47-ad525b699c85"
+  },
+  {
+   "id": "mxm020x4a6l",
+   "cat": "livro",
+   "data": "2026-07-17",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 120400,
+   "anexo": false,
+   "k": "nu:6a5a6fac-ac93-4933-8872-6559daed49c3"
+  },
+  {
+   "id": "mxm020x4vv2",
+   "cat": "livro",
+   "data": "2026-07-17",
+   "desc": "Aplicação RDB",
+   "c": 120400,
+   "anexo": false,
+   "k": "nu:6a5a6fe8-9c12-4f6c-9e11-46ad9f4e59be"
+  },
+  {
+   "id": "mxm020x4ezm",
+   "cat": "outras",
+   "data": "2026-07-20",
+   "desc": "Resgate RDB",
+   "c": 6000,
+   "anexo": false,
+   "k": "nu:6a5dee7c-1da3-4d2f-954b-1bcd502c214a"
+  },
+  {
+   "id": "mxm020x49oz",
+   "cat": "livro",
+   "data": "2026-07-20",
+   "desc": "Resgate de empréstimo",
+   "c": 5445,
+   "anexo": false,
+   "k": "nu:6a5deea9-a84b-4dbb-bbbb-1fe485a9306c"
+  },
+  {
+   "id": "mxm020x4401",
+   "cat": "livro",
+   "data": "2026-07-20",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 84400,
+   "anexo": false,
+   "k": "nu:6a5dfdf2-746d-4f98-8f27-db76221635ad"
+  },
+  {
+   "id": "mxm020x4l6h",
+   "cat": "outras",
+   "data": "2026-07-20",
+   "desc": "Resgate RDB",
+   "c": 114406,
+   "anexo": false,
+   "k": "nu:6a5dfe15-d214-4905-a33f-f5c965011bb1"
+  },
+  {
+   "id": "mxm020x4n17",
+   "cat": "livro",
+   "data": "2026-07-20",
+   "desc": "Transferência enviada pelo Pix - Samuel Lima Diniz - •••.507.906-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 41577551-2",
+   "c": 198700,
+   "anexo": false,
+   "k": "nu:6a5dfe39-c2bf-473b-8028-0b88a9a76258"
+  },
+  {
+   "id": "mxm020x4ru2",
+   "cat": "livro",
+   "data": "2026-07-22",
+   "desc": "Transferência enviada pelo Pix - VINICIUS SOARES SANTIAGO 87768844653 - 43.325.421/0001-03 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 372273469-7",
+   "c": 350,
+   "anexo": false,
+   "k": "nu:6a60f591-0e16-4de7-be0d-f812c0eb4225"
+  },
+  {
+   "id": "mxm020x49jh",
+   "cat": "livro",
+   "data": "2026-07-22",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 469,
+   "anexo": false,
+   "k": "nu:6a61555a-d9d3-4af4-b638-29f0075a30ad"
+  },
+  {
+   "id": "mxm020x437s",
+   "cat": "livro",
+   "data": "2026-07-24",
+   "desc": "Transferência recebida pelo Pix - RONALDO ANDRADE DE MACEDO - •••.393.826-•• - BCO DO BRASIL S.A. (0001) Agência: 1584 Conta: 14975-6",
+   "c": 47002,
+   "anexo": false,
+   "k": "nu:6a63d5b5-ecb7-4562-b689-87c046c10e9c"
+  },
+  {
+   "id": "mxm020x4jqk",
+   "cat": "livro",
+   "data": "2026-07-25",
+   "desc": "Transferência enviada pelo Pix - PAGAR.ME PAGAMENTOS - 18.727.053/0001-74 - STONE IP S.A. (0197) Agência: 1 Conta: 16714636-4",
+   "c": 1760,
+   "anexo": false,
+   "k": "nu:6a64b9ac-b308-4319-b265-424c7c1c8168"
+  },
+  {
+   "id": "mxm020x4j5l",
+   "cat": "livro",
+   "data": "2026-07-28",
+   "desc": "Crédito em conta",
+   "c": 80000,
+   "anexo": false,
+   "k": "nu:6a692bca-ed2c-484f-921c-174f1d26ea13"
+  },
+  {
+   "id": "mxm020x476f",
+   "cat": "livro",
+   "data": "2026-07-28",
+   "desc": "Transferência enviada pelo Pix - Paula Lima Diniz - •••.507.896-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 96158314-1",
+   "c": 124400,
+   "anexo": false,
+   "k": "nu:6a692c6f-736c-4402-9c0a-17640a2d7bf5"
+  },
+  {
+   "id": "mxm020x49h7",
+   "cat": "livro",
+   "data": "2026-07-31",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 747,
+   "anexo": false,
+   "k": "nu:6a6cff02-c45b-4fe7-875e-5b85e6d17705"
+  },
+  {
+   "id": "mxm0382pv9k",
+   "cat": "livro",
+   "data": "2026-08-01",
+   "desc": "Transferência recebida pelo Pix - REGINA CELIA DINIZ - •••.716.796-•• - ITAÚ UNIBANCO S.A. (0341) Agência: 8295 Conta: 58512-2",
+   "c": 350000,
+   "anexo": false,
+   "k": "nu:6a6df1a7-8782-4083-ae80-4b2b270f8cf4"
+  },
+  {
+   "id": "mxm0382pgvx",
+   "cat": "livro",
+   "data": "2026-08-01",
+   "desc": "Compra no débito - SUPERMERCADOS BH",
+   "c": 10400,
+   "anexo": false,
+   "k": "nu:6a6e0e95-1a75-48a8-a521-c946df7090ba"
+  },
+  {
+   "id": "mxm0382py9k",
+   "cat": "livro",
+   "data": "2026-08-01",
+   "desc": "Compra no débito - MP *FRANGODOCHEF",
+   "c": 6990,
+   "anexo": false,
+   "k": "nu:6a6e2251-741a-47ad-bd2d-4baf1680b2c6"
+  },
+  {
+   "id": "mxm0382px6g",
+   "cat": "livro",
+   "data": "2026-08-01",
+   "desc": "Aplicação RDB",
+   "c": 330000,
+   "anexo": false,
+   "k": "nu:6a6e71b3-e813-46e5-b215-63491282b240"
+  },
+  {
+   "id": "mxm0382p5se",
+   "cat": "livro",
+   "data": "2026-08-04",
+   "desc": "Transferência enviada pelo Pix - VINICIUS SOARES SANTIAGO 87768844653 - 43.325.421/0001-03 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 372273469-7",
+   "c": 1925,
+   "anexo": false,
+   "k": "nu:6a71e9ff-7467-41ef-b0cc-bd457309ca6e"
+  },
+  {
+   "id": "mxm0382pp28",
+   "cat": "outras",
+   "data": "2026-08-04",
+   "desc": "Resgate RDB",
+   "c": 164600,
+   "anexo": false,
+   "k": "nu:6a724c5f-d2d9-4b19-8e53-8fc1ebc63800"
+  },
+  {
+   "id": "mxm0382p0lb",
+   "cat": "livro",
+   "data": "2026-08-04",
+   "desc": "Pagamento de fatura",
+   "c": 157618,
+   "anexo": false,
+   "k": "nu:6a724c76-5621-41d5-881a-0ffdd22d7c0a"
+  },
+  {
+   "id": "mxm0382p0um",
+   "cat": "livro",
+   "data": "2026-08-05",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:6a730838-4b10-44ee-863f-b29a0710509b"
+  },
+  {
+   "id": "mxm0382pysg",
+   "cat": "livro",
+   "data": "2026-08-09",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 3990,
+   "anexo": false,
+   "k": "nu:6a785eb8-eec7-4c7e-9ca2-45e3cdba6e77"
+  },
+  {
+   "id": "mxm0382pkgs",
+   "cat": "livro",
+   "data": "2026-08-09",
+   "desc": "Transferência enviada pelo Pix - ANTPAY SERVICOS FINANCEIROS LTDA - 51.799.311/0001-01 - BCO DO BRASIL S.A. (0001) Agência: 1196 Conta: 57030-3",
+   "c": 3990,
+   "anexo": false,
+   "k": "nu:6a785eb8-eec7-4c7e-9ca2-45e3cdba6e77:reversal"
+  },
+  {
+   "id": "mxm0382po36",
+   "cat": "livro",
+   "data": "2026-08-10",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 130842,
+   "anexo": false,
+   "k": "nu:6a7a7596-c19c-46b6-971e-dc290fac91a5"
+  },
+  {
+   "id": "mxm0382porw",
+   "cat": "livro",
+   "data": "2026-08-10",
+   "desc": "Aplicação RDB",
+   "c": 130800,
+   "anexo": false,
+   "k": "nu:6a7a75d3-5761-4166-8d58-fe6b01116964"
+  },
+  {
+   "id": "mxm0382py76",
+   "cat": "outras",
+   "data": "2026-08-11",
+   "desc": "Resgate RDB",
+   "c": 11000,
+   "anexo": false,
+   "k": "nu:6a7b4dd1-587f-4211-91fc-4d8a1bcd95e4"
+  },
+  {
+   "id": "mxm0382pq58",
+   "cat": "livro",
+   "data": "2026-08-11",
+   "desc": "Transferência enviada pelo Pix - RONALDO ANDRADE DE MACEDO - •••.393.826-•• - BCO DO BRASIL S.A. (0001) Agência: 1584 Conta: 14975-6",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a7b4dfa-a609-4937-b6f8-8d8317c657d9"
+  },
+  {
+   "id": "mxm0382pp0e",
+   "cat": "pensao",
+   "data": "2026-08-12",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 2000,
+   "anexo": false,
+   "k": "nu:6a7c7e1d-8826-4435-830d-eba8e7e4a7a0"
+  },
+  {
+   "id": "mxm0382p7q8",
+   "cat": "outras",
+   "data": "2026-08-13",
+   "desc": "Resgate RDB",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6a7e6df6-5b18-42f2-b346-c8c0c605bed5"
+  },
+  {
+   "id": "mxm0382pvcw",
+   "cat": "pensao",
+   "data": "2026-08-13",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 8000,
+   "anexo": false,
+   "k": "nu:6a7e6e1c-50b4-46b4-bf4f-553e4fca4eb4"
+  },
+  {
+   "id": "mxm0382p2sl",
+   "cat": "outras",
+   "data": "2026-08-16",
+   "desc": "Resgate RDB",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:6a82370c-ac4f-46d0-8626-090f079c5fff"
+  },
+  {
+   "id": "mxm0382pskc",
+   "cat": "livro",
+   "data": "2026-08-16",
+   "desc": "Compra no débito - CEA BHE 763 ECPC",
+   "c": 17999,
+   "anexo": false,
+   "k": "nu:6a82376e-ac17-4cfb-b95c-eb870debc9b9"
+  },
+  {
+   "id": "mxm0382pnys",
+   "cat": "livro",
+   "data": "2026-08-16",
+   "desc": "Compra no débito - Indigo",
+   "c": 2200,
+   "anexo": false,
+   "k": "nu:6a8238d1-3139-4d61-9c05-c9510319709b"
+  },
+  {
+   "id": "mxm0382p175",
+   "cat": "livro",
+   "data": "2026-08-17",
+   "desc": "Compra no débito - MG CONVENIENCIA LTDA",
+   "c": 1575,
+   "anexo": false,
+   "k": "nu:6a832342-e6bc-411f-9c70-bf95f45512f4"
+  },
+  {
+   "id": "mxm0382pxzg",
+   "cat": "livro",
+   "data": "2026-08-20",
+   "desc": "Crédito em conta",
+   "c": 29,
+   "anexo": false,
+   "k": "nu:6a86c68f-4bb3-4675-b9b6-aa302d15fa53"
+  },
+  {
+   "id": "mxm0382qhvv",
+   "cat": "outras",
+   "data": "2026-08-21",
+   "desc": "Resgate RDB",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6a88271d-c2f1-48c6-b40c-8d1f16dad152"
+  },
+  {
+   "id": "mxm0382ql15",
+   "cat": "pensao",
+   "data": "2026-08-26",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6a8f765b-ec68-4466-9fb4-77d434ac7a6d"
+  },
+  {
+   "id": "mxm03xwxicz",
+   "cat": "livro",
+   "data": "2026-10-23",
+   "desc": "Compra no débito - EXPRESS BH ALIMENTOS",
+   "c": 1190,
+   "anexo": false,
+   "k": "nu:6adbc8b0-6bca-464c-8345-b61907f6b514"
+  },
+  {
+   "id": "mxm06b42ish",
+   "cat": "livro",
+   "data": "2026-11-03",
+   "desc": "Transferência enviada pelo Pix - LEILA MATEUS BARBOSA - •••.179.566-•• - BCO BRADESCO S.A. (0237) Agência: 466 Conta: 90087-7",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6ae9e098-d9a8-4284-825b-a4dbe885dca7"
+  },
+  {
+   "id": "mxm06b42i3s",
+   "cat": "livro",
+   "data": "2026-11-03",
+   "desc": "Compra no débito - CAPPTA *58.283.207 LUI",
+   "c": 1400,
+   "anexo": false,
+   "k": "nu:6aea315c-3c70-4353-8221-94fba0bae412"
+  },
+  {
+   "id": "mxm06b42ppe",
+   "cat": "livro",
+   "data": "2026-11-03",
+   "desc": "Transferência Recebida - Samuel Lima Diniz - •••.507.906-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 41577551-2",
+   "c": 15000,
+   "anexo": false,
+   "k": "nu:6aea3864-5293-4fc8-85e4-c18d6cb954ba"
+  },
+  {
+   "id": "mxm06b42f8d",
+   "cat": "livro",
+   "data": "2026-11-03",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6aea6a9f-9c30-4fd5-9261-715042863e27"
+  },
+  {
+   "id": "mxm06b42594",
+   "cat": "livro",
+   "data": "2026-11-04",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:6aeb00be-9db8-4841-b382-0f6b51f16ac8"
+  },
+  {
+   "id": "mxm06b42q1l",
+   "cat": "livro",
+   "data": "2026-11-04",
+   "desc": "Transferência recebida pelo Pix - ATILA GOMES DE ALMEIDA - •••.316.466-•• - BCO DO BRASIL S.A. (0001) Agência: 1228 Conta: 10078-1",
+   "c": 11000,
+   "anexo": false,
+   "k": "nu:6aeb2dd0-b7f3-4bd9-a128-2d39a1d2f5d5"
+  },
+  {
+   "id": "mxm06b42sie",
+   "cat": "livro",
+   "data": "2026-11-04",
+   "desc": "Compra no débito - RobsonDeusdedit",
+   "c": 550,
+   "anexo": false,
+   "k": "nu:6aeb3e04-1256-4512-b49c-c9dd5ed4eed6"
+  },
+  {
+   "id": "mxm06b421tr",
+   "cat": "livro",
+   "data": "2026-11-04",
+   "desc": "Compra no débito - KFC SH MG DEL REY",
+   "c": 4880,
+   "anexo": false,
+   "k": "nu:6aeb51d1-a51d-4bef-ba00-21367dcf12ae"
+  },
+  {
+   "id": "mxm06b421jy",
+   "cat": "livro",
+   "data": "2026-11-04",
+   "desc": "Compra no débito - PbAdministradora",
+   "c": 2300,
+   "anexo": false,
+   "k": "nu:6aeb5c91-bede-471d-95fb-cf61bfcbe85a"
+  },
+  {
+   "id": "mxm06b42yqd",
+   "cat": "livro",
+   "data": "2026-11-04",
+   "desc": "Compra no débito - SUPERMERCADO BH",
+   "c": 5925,
+   "anexo": false,
+   "k": "nu:6aeb92a4-b443-4100-a1c3-006b5b434cd9"
+  },
+  {
+   "id": "mxm06b4274q",
+   "cat": "livro",
+   "data": "2026-11-05",
+   "desc": "Compra no débito - BPG CACAUSHOW",
+   "c": 499,
+   "anexo": false,
+   "k": "nu:6aeca04d-1509-42d2-9a54-43460068f369"
+  },
+  {
+   "id": "mxm06b427gp",
+   "cat": "livro",
+   "data": "2026-11-05",
+   "desc": "Compra no débito - MTD*AmorSaude BH Venda",
+   "c": 4000,
+   "anexo": false,
+   "k": "nu:6aecbec9-3295-4fa6-80d4-30858b0e3c7a"
+  },
+  {
+   "id": "mxm06b42vwl",
+   "cat": "outras",
+   "data": "2026-11-05",
+   "desc": "Resgate RDB",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:6aecc1eb-ad59-4bc4-87d0-6117957b190c"
+  },
+  {
+   "id": "mxm06b42jhc",
+   "cat": "pensao",
+   "data": "2026-11-05",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:6aecc20f-c18b-4473-b3be-cda0e93f9a6f"
+  },
+  {
+   "id": "mxm06b42r67",
+   "cat": "outras",
+   "data": "2026-11-07",
+   "desc": "Resgate RDB",
+   "c": 4000,
+   "anexo": false,
+   "k": "nu:6aeecd1e-c302-4f02-a693-2060eb513bfb"
+  },
+  {
+   "id": "mxm06b42lgx",
+   "cat": "livro",
+   "data": "2026-11-07",
+   "desc": "Transferência enviada pelo Pix - ANTPAY SERVICOS FINANCEIROS LTDA - 51.799.311/0001-01 - BCO DO BRASIL S.A. (0001) Agência: 1196 Conta: 57030-3",
+   "c": 3990,
+   "anexo": false,
+   "k": "nu:6aeecd3a-f23b-4327-8b36-44f1d258c296"
+  },
+  {
+   "id": "mxm06b42p2y",
+   "cat": "outras",
+   "data": "2026-11-07",
+   "desc": "Resgate RDB",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6aeed2eb-6a9b-4ccd-b5b3-9f7f0ccdedf7"
+  },
+  {
+   "id": "mxm06b42pb3",
+   "cat": "livro",
+   "data": "2026-11-07",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6aeed30a-1482-4c60-a0fa-2399bd94be9a"
+  },
+  {
+   "id": "mxm06b42w8x",
+   "cat": "outras",
+   "data": "2026-11-08",
+   "desc": "Resgate RDB",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6af07cdf-9dd6-464c-99a4-55a7e6124376"
+  },
+  {
+   "id": "mxm06b42maz",
+   "cat": "livro",
+   "data": "2026-11-08",
+   "desc": "Transferência enviada pelo Pix - Maria da Gloria de Lima - •••.686.606-•• - CAIXA ECONOMICA FEDERAL (0104) Agência: 93 Conta: 764551018-9",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6af07cfa-7deb-4046-ac7b-ed0626b5e83c"
+  },
+  {
+   "id": "mxm06b427j4",
+   "cat": "outras",
+   "data": "2026-11-08",
+   "desc": "Resgate RDB",
+   "c": 7500,
+   "anexo": false,
+   "k": "nu:6af0c524-1783-4e34-8aa0-7b20e45c7dce"
+  },
+  {
+   "id": "mxm06b42hov",
+   "cat": "livro",
+   "data": "2026-11-08",
+   "desc": "Compra no débito - Araujo Loja",
+   "c": 7322,
+   "anexo": false,
+   "k": "nu:6af0c552-a3e2-40a6-a6a5-16935cabe1b4"
+  },
+  {
+   "id": "mxm06b42th6",
+   "cat": "livro",
+   "data": "2026-11-08",
+   "desc": "Valor adicionado na conta por cartão de crédito - Valor adicionado para Pix no Crédito",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6af0ee7c-efb6-4b8c-9b1f-feac5602ee69"
+  },
+  {
+   "id": "mxm06b425z8",
+   "cat": "pensao",
+   "data": "2026-11-08",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 5000,
+   "anexo": false,
+   "k": "nu:6af0ee7c-efb6-4b8c-9b1f-feac5602ee69:reversal"
+  },
+  {
+   "id": "mxm06b42ewj",
+   "cat": "livro",
+   "data": "2026-11-09",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 200,
+   "anexo": false,
+   "k": "nu:6af1caa0-5b27-455a-9059-a9a3e91687de"
+  },
+  {
+   "id": "mxm06b425cg",
+   "cat": "outras",
+   "data": "2026-11-09",
+   "desc": "Resgate RDB",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6af1fddf-7fd6-4d93-8423-2c689dc0da44"
+  },
+  {
+   "id": "mxm06b42nur",
+   "cat": "livro",
+   "data": "2026-11-09",
+   "desc": "Compra no débito - PANIFICADORA PLANALTO",
+   "c": 997,
+   "anexo": false,
+   "k": "nu:6af1fdf4-1a4b-469a-ab7b-4e7d1e111c82"
+  },
+  {
+   "id": "mxm06b427j7",
+   "cat": "livro",
+   "data": "2026-11-10",
+   "desc": "Crédito em conta",
+   "c": 4000,
+   "anexo": false,
+   "k": "nu:544d5dec-9c95-44ef-9bb6-5ae1bc39dd57"
+  },
+  {
+   "id": "mxm06b420pv",
+   "cat": "outras",
+   "data": "2026-11-10",
+   "desc": "Resgate RDB",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:6af2fff6-39ef-4ddd-a850-3ae5a601b9d3"
+  },
+  {
+   "id": "mxm06b42hc7",
+   "cat": "livro",
+   "data": "2026-11-10",
+   "desc": "Compra no débito - DaniloMacielDe",
+   "c": 2100,
+   "anexo": false,
+   "k": "nu:6af300d4-42ae-42e2-bce8-b1cc355997e4"
+  },
+  {
+   "id": "mxm06b42qe9",
+   "cat": "livro",
+   "data": "2026-11-10",
+   "desc": "Compra no débito - Hamiltonaraujodeo",
+   "c": 300,
+   "anexo": false,
+   "k": "nu:6af351f5-ff5f-4d18-b3d4-5a25fafce126"
+  },
+  {
+   "id": "mxm06b425oz",
+   "cat": "livro",
+   "data": "2026-11-10",
+   "desc": "Compra no débito - MariaDasGracas",
+   "c": 250,
+   "anexo": false,
+   "k": "nu:6af35430-2c38-4e0e-bbea-c61cbec56db7"
+  },
+  {
+   "id": "mxm06b42aje",
+   "cat": "livro",
+   "data": "2026-11-11",
+   "desc": "Compra no débito - JoseMonteiroDa",
+   "c": 1750,
+   "anexo": false,
+   "k": "nu:6af4adfb-ade4-4ae2-ba54-d2c1024ed85a"
+  },
+  {
+   "id": "mxm06b421ig",
+   "cat": "livro",
+   "data": "2026-11-13",
+   "desc": "Compra no débito - MG CONVENIENCIA LTDA",
+   "c": 1575,
+   "anexo": false,
+   "k": "nu:6af75748-8bb2-4b27-be91-a575181f28f9"
+  },
+  {
+   "id": "mxm06b42c6c",
+   "cat": "livro",
+   "data": "2026-11-14",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 1200,
+   "anexo": false,
+   "k": "nu:6af8466e-dd04-4605-9a17-921235a2fc05"
+  },
+  {
+   "id": "mxm06b42366",
+   "cat": "livro",
+   "data": "2026-11-17",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6afca83f-f58e-4886-b61e-eb0e9d48f393"
+  },
+  {
+   "id": "mxm06b42wo7",
+   "cat": "livro",
+   "data": "2026-11-18",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 3000,
+   "anexo": false,
+   "k": "nu:6afe2c90-2d83-47a9-9444-f7c3a9cbfad7"
+  },
+  {
+   "id": "mxm06b42hav",
+   "cat": "livro",
+   "data": "2026-11-18",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6afe2cb7-799d-49aa-902a-76382b4aeab5"
+  },
+  {
+   "id": "mxm06b425j8",
+   "cat": "livro",
+   "data": "2026-11-20",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6b0032b9-36ea-4e0f-9074-66f4d9e32dc7"
+  },
+  {
+   "id": "mxm06b4238i",
+   "cat": "outras",
+   "data": "2026-11-24",
+   "desc": "Transferência recebida pelo Pix - WELIA RODRIGUES FERREIRA - •••.060.176-•• - BANCO INTER (0077) Agência: 1 Conta: 6998116-7",
+   "c": 1000,
+   "anexo": false,
+   "k": "nu:6b05cf66-5c96-4e1c-b5d6-c1a8022e7c6e"
+  },
+  {
+   "id": "mxm06b4273j",
+   "cat": "livro",
+   "data": "2026-11-27",
+   "desc": "Compra no débito - IldoMartinsDuarte",
+   "c": 2125,
+   "anexo": false,
+   "k": "nu:6b09c80c-afc9-45ee-92f4-b5873f936c1b"
+  },
+  {
+   "id": "mxm06b42ajh",
+   "cat": "livro",
+   "data": "2026-11-29",
+   "desc": "Compra no débito - PLANALTO POSTO DE SERV",
+   "c": 200,
+   "anexo": false,
+   "k": "nu:6b0c6ca6-f817-40b0-8558-d389a564b30b"
+  },
+  {
+   "id": "mxm07or765z",
+   "cat": "livro",
+   "data": "2026-12-07",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 4000,
+   "anexo": false,
+   "k": "nu:6b174e27-7e79-4b0e-ad9b-cf7b4d87de9b"
+  },
+  {
+   "id": "mxm07or7yyb",
+   "cat": "livro",
+   "data": "2026-12-07",
+   "desc": "Transferência enviada pelo Pix - X QUICKY PAY LTDA - 70.025.370/0001-69 - MAGEN IP LTDA. Agência: 1 Conta: 2042-7",
+   "c": 3990,
+   "anexo": false,
+   "k": "nu:6b174e63-07e6-4977-80ed-239fd844116d"
+  },
+  {
+   "id": "mxm07or7f3r",
+   "cat": "livro",
+   "data": "2026-12-08",
+   "desc": "Transferência Recebida - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 1200,
+   "anexo": false,
+   "k": "nu:6b182290-cdef-4983-8c4f-cee0ff190bda"
+  },
+  {
+   "id": "mxm07or7h6z",
+   "cat": "livro",
+   "data": "2026-12-08",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 1200,
+   "anexo": false,
+   "k": "nu:6b1822b1-9ba1-4e59-a207-34fe54e119ca"
+  },
+  {
+   "id": "mxm07or7i2h",
+   "cat": "livro",
+   "data": "2026-12-10",
+   "desc": "Transferência recebida pelo Pix - A &amp; C COMERCIO, IMPORTACAO, EXPORTACAO E REPRESENTACAO DE PRODUTOS MEDICO HOSPITALAR LTDA - 08.051.684/0001-62 - ITAÚ UNIBANCO S.A. (0341) Agência: 689 Conta: 97295-8",
+   "c": 2095279,
+   "anexo": false,
+   "k": "nu:6b1ac1d8-9502-4741-aedc-a67236cf1d28"
+  },
+  {
+   "id": "mxm07or7v7r",
+   "cat": "livro",
+   "data": "2026-12-10",
+   "desc": "Compra no débito - RESTAURANTE VARANDAO",
+   "c": 2642,
+   "anexo": false,
+   "k": "nu:6b1acb3e-fa7b-48e1-bc3c-383a4259c968"
+  },
+  {
+   "id": "mxm07or75mf",
+   "cat": "livro",
+   "data": "2026-12-10",
+   "desc": "Compra no débito - GALERIA DOS PAES BH",
+   "c": 1575,
+   "anexo": false,
+   "k": "nu:6b1acc61-4744-4e3a-9eab-8860969ff049"
+  },
+  {
+   "id": "mxm07or72en",
+   "cat": "livro",
+   "data": "2026-12-10",
+   "desc": "Débito em conta",
+   "c": 6787,
+   "anexo": false,
+   "k": "nu:6b1aecbf-9a52-4612-afc5-562acf949a3c"
+  },
+  {
+   "id": "mxm07or73sf",
+   "cat": "livro",
+   "data": "2026-12-10",
+   "desc": "Transferência enviada pelo Pix - Maria da Gloria de Lima - •••.686.606-•• - CAIXA ECONOMICA FEDERAL (0104) Agência: 93 Conta: 764551018-9",
+   "c": 68200,
+   "anexo": false,
+   "k": "nu:6b1b01d9-d438-4c4b-b63b-2455fe47f273"
+  },
+  {
+   "id": "mxm07or7wc3",
+   "cat": "livro",
+   "data": "2026-12-10",
+   "desc": "Transferência enviada pelo Pix - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 245800,
+   "anexo": false,
+   "k": "nu:6b1b0360-dc73-481e-a8ce-33b7a21cf04d"
+  },
+  {
+   "id": "mxm07or81sj",
+   "cat": "livro",
+   "data": "2026-12-10",
+   "desc": "Pagamento de fatura",
+   "c": 107911,
+   "anexo": false,
+   "k": "nu:6b1b03b9-6b7c-4daa-a627-f1b742aaad56"
+  },
+  {
+   "id": "mxm07or8t8n",
+   "cat": "livro",
+   "data": "2026-12-10",
+   "desc": "Transferência enviada pelo Pix - CLARO NXT TELECOMUNICACOES S/A - 66.970.229/0001-67 - ITAÚ UNIBANCO S.A. (0341) Agência: 912 Conta: 7085-1",
+   "c": 23379,
+   "anexo": false,
+   "k": "nu:6b1b06a0-c71f-4b57-b430-15c795ebf76e"
+  },
+  {
+   "id": "mxm07or8jqv",
+   "cat": "livro",
+   "data": "2026-12-10",
+   "desc": "Transferência enviada pelo Pix - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 316500,
+   "anexo": false,
+   "k": "nu:6b1b1158-0157-45f0-97bb-1de2ac03d6b7"
+  },
+  {
+   "id": "mxm07or8rd5",
+   "cat": "pensao",
+   "data": "2026-12-11",
+   "desc": "Transferência enviada pelo Pix - Adriana Maria dos Santos - •••.997.806-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 47406802-1",
+   "c": 72500,
+   "anexo": false,
+   "k": "nu:6b1bd6db-af2d-40c4-bf4d-0e3be4cb9a88"
+  },
+  {
+   "id": "mxm07or8lek",
+   "cat": "pensao",
+   "data": "2026-12-11",
+   "desc": "Transferência enviada pelo Pix - Ana Clara Santos Diniz - •••.567.346-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 53451047-2",
+   "c": 20000,
+   "anexo": false,
+   "k": "nu:6b1bd715-108e-44d1-8f45-535d1b5eb538"
+  },
+  {
+   "id": "mxm07or8jhl",
+   "cat": "livro",
+   "data": "2026-12-11",
+   "desc": "Transferência enviada pelo Pix - CAIXA ECONOMICA FEDERAL - 00.360.305/0001-04 - CAIXA ECONOMICA FEDERAL (0104) Agência: 647 Conta: 9999000000309224038-4",
+   "c": 600,
+   "anexo": false,
+   "k": "nu:6b1bdf53-df6d-475a-9b1c-117a1ea91487"
+  },
+  {
+   "id": "mxm07or8jxa",
+   "cat": "livro",
+   "data": "2026-12-11",
+   "desc": "Transferência enviada pelo Pix - Ana Lucia Rocha Bicalho - •••.137.446-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 77801298-2",
+   "c": 35000,
+   "anexo": false,
+   "k": "nu:6b1bdf94-6c4b-4826-97b8-04f7d8b8183f"
+  },
+  {
+   "id": "mxm07or89fi",
+   "cat": "livro",
+   "data": "2026-12-11",
+   "desc": "Compra no débito - ESTACIONAMENTO OI BH",
+   "c": 1500,
+   "anexo": false,
+   "k": "nu:6b1c1450-8149-4769-9cf1-61f76ece4b98"
+  },
+  {
+   "id": "mxm07or861m",
+   "cat": "livro",
+   "data": "2026-12-11",
+   "desc": "Compra no débito - POSTO DUBAI",
+   "c": 10000,
+   "anexo": false,
+   "k": "nu:6b1c1b08-1477-401f-bb09-3563f32d1aa9"
+  },
+  {
+   "id": "mxm07or880s",
+   "cat": "livro",
+   "data": "2026-12-11",
+   "desc": "Compra no débito - POSTO BRUNINHA",
+   "c": 800,
+   "anexo": false,
+   "k": "nu:6b1c2e78-3e1a-4d23-888e-a4abfe7175b8"
+  },
+  {
+   "id": "mxm07or8e3t",
+   "cat": "livro",
+   "data": "2026-12-11",
+   "desc": "Transferência enviada pelo Pix - Marcos Vinicios dos Anjos Oliveira (Transferência enviada)",
+   "c": 35000,
+   "anexo": false,
+   "k": "nu:6b1c428c-1f07-46be-a4e5-4fd04e66736f"
+  },
+  {
+   "id": "mxm07or8l0i",
+   "cat": "livro",
+   "data": "2026-12-11",
+   "desc": "Transferência enviada pelo Pix - Samuel Lima Diniz - •••.507.906-•• - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 41577551-2",
+   "c": 198700,
+   "anexo": false,
+   "k": "nu:6b1c8a8b-717e-4e51-837c-19968a10a427"
+  },
+  {
+   "id": "mxm07or8jbd",
+   "cat": "livro",
+   "data": "2026-12-11",
+   "desc": "Aplicação RDB",
+   "c": 499500,
+   "anexo": false,
+   "k": "nu:6b1c8b6d-92c4-4b23-93f1-367f43cd6b3d"
+  },
+  {
+   "id": "mxm07or8bu9",
+   "cat": "livro",
+   "data": "2026-12-11",
+   "desc": "Transferência enviada pelo Pix - ROGERIO DE PADUA DINIZ 62815652668 - 44.133.191/0001-35 - NU PAGAMENTOS - IP (0260) Agência: 1 Conta: 50784838-7",
+   "c": 420000,
+   "anexo": false,
+   "k": "nu:6b1c8bf5-2ea8-48fa-90c5-7a176b22c3e5"
+  }
+ ],
+ "outros": {}
+}
